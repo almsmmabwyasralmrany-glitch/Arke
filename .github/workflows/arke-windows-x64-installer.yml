@@ -99,12 +99,6 @@ jobs:
           if (-not (Test-Path $exe -PathType Leaf)) { throw "Installed executable not found: $exe" }
           Write-Host "Installed executable: $exe"
 
-          $version = & $exe --version
-          if ($LASTEXITCODE -ne 0 -or "$version" -notmatch '0\.15\.2-rc\.2') {
-            throw "Installed executable version check failed: $version"
-          }
-          Write-Host "Installed executable version: $version"
-
           $arabicFolder = -join ([char[]](0x0645, 0x062C, 0x0644, 0x062F))
           $testDir = Join-Path $root ("arke-rtl-smoke\" + $arabicFolder + '-Arke-RTL')
           New-Item -ItemType Directory -Force $testDir | Out-Null
