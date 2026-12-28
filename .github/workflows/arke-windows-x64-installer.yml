@@ -105,9 +105,11 @@ jobs:
           }
           Write-Host "Installed executable version: $version"
 
-          $testDir = Join-Path $root 'arke-rtl-smoke\مجلد-Arke-RTL'
+          $arabicFolder = -join ([char[]](0x0645, 0x062C, 0x0644, 0x062F))
+          $testDir = Join-Path $root ("arke-rtl-smoke\" + $arabicFolder + '-Arke-RTL')
           New-Item -ItemType Directory -Force $testDir | Out-Null
-          $testFile = Join-Path $testDir 'تقرير-Arke-RTL.txt'
+          $arabicReport = -join ([char[]](0x062A, 0x0642, 0x0631, 0x064A, 0x0631))
+          $testFile = Join-Path $testDir ($arabicReport + '-Arke-RTL.txt')
           [IO.File]::WriteAllText($testFile, 'Arke Arabic RTL filename smoke test', [Text.UTF8Encoding]::new($false))
           if (-not (Test-Path -LiteralPath $testFile)) { throw "Test path was not preserved: $testFile" }
 
@@ -146,8 +148,10 @@ jobs:
             }
             $arabicUi = @($elements | Where-Object { $_.Name -match '[\u0600-\u06FF]' })
             if ($arabicUi.Count -eq 0) { throw 'No Arabic UI text was exposed by the installed application' }
-            $favorite = $elements | Where-Object { $_.Name -eq 'المفضلة' } | Select-Object -First 1
-            $fileRow = $elements | Where-Object { $_.Name -like '*تقرير-Arke-RTL*' } | Select-Object -First 1
+            $favoritesLabel = -join ([char[]](0x0627, 0x0644, 0x0645, 0x0641, 0x0636, 0x0644, 0x0629))
+            $fileNamePattern = '*' + $arabicReport + '-Arke-RTL*'
+            $favorite = $elements | Where-Object { $_.Name -eq $favoritesLabel } | Select-Object -First 1
+            $fileRow = $elements | Where-Object { $_.Name -like $fileNamePattern } | Select-Object -First 1
             if (-not $favorite) { throw 'Arabic Favorites sidebar label was not found in the installed UIA tree' }
             if (-not $fileRow) { throw 'Arabic/mixed filename was not found in the installed UIA tree' }
             $favoriteCenter = ($favorite.Left + $favorite.Right) / 2
