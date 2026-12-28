@@ -1,0 +1,180 @@
+name: Windows x64 Arabic installer
+
+on:
+  push:
+    branches: [feature/arabic-rtl]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: arke-windows-x64-installer-feature-arabic-rtl
+  cancel-in-progress: false
+
+jobs:
+  installer:
+    name: Windows x64 build, install and Arabic UI smoke test
+    runs-on: windows-2022
+    timeout-minutes: 120
+    env:
+      CARGO_PROFILE_DEV_DEBUG: line-tables-only
+      CARGO_TARGET_X86_64_PC_WINDOWS_MSVC_LINKER: rust-lld
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          shared-key: test
+          save-if: false
+
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          shared-key: release-x64
+          workspaces: ". -> target/dist"
+          save-if: false
+
+      - uses: taiki-e/install-action@cfdb7ed4ccc7c7dce37759eae89dc5674b469b39 # v2.90.3
+        with:
+          tool: cargo-nextest
+
+      - uses: taiki-e/install-action@cfdb7ed4ccc7c7dce37759eae89dc5674b469b39 # v2.90.3
+        with:
+          tool: cargo-about
+
+      - name: Windows access-key regression tests only
+        shell: bash
+        run: >-
+          cargo nextest run --locked -p arke-app --lib --profile ci
+          -E 'test(/every_letter_of_a_language_with_keys_in_its_label|no_two_items_of_a_menu_share_an_access_key/)'
+
+      - name: Install pinned Inno Setup
+        uses: ./.github/actions/install-inno-setup
+
+      - name: Build official RC2 Windows x64 installer
+        shell: bash
+        env:
+          ARKE_REQUIRE_SETUP: "1"
+        run: cargo xtask build rc --number 2 --arch x64
+
+      - name: Check the single expected installer
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $setup = Get-ChildItem -Path dist -Filter '*-setup.exe' -File
+          if ($setup.Count -ne 1) { throw "Expected one setup.exe, found $($setup.Count)" }
+          if ($setup[0].Name -ne 'arke-0.15.2-rc.2-setup.exe') {
+            throw "Unexpected installer name: $($setup[0].Name)"
+          }
+          Write-Host "Installer: $($setup[0].FullName) ($($setup[0].Length) bytes)"
+
+      - name: Install and smoke-test the installed Arabic RTL application
+        shell: powershell
+        env:
+          ARKE_LANG: ar
+          ARKE_NO_FOLDER_HANDLER: "1"
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $root = $env:RUNNER_TEMP
+          $installDir = Join-Path $root 'arke-installed'
+          $profile = Join-Path $root 'arke-smoke-profile'
+          $env:APPDATA = Join-Path $profile 'Roaming'
+          $env:LOCALAPPDATA = Join-Path $profile 'Local'
+          New-Item -ItemType Directory -Force $env:APPDATA, $env:LOCALAPPDATA | Out-Null
+          $settingsDir = Join-Path $env:APPDATA 'Arke'
+          New-Item -ItemType Directory -Force $settingsDir | Out-Null
+          $settings = @{ whats_new_auto = $false; keep_running = $false; update_auto = $false
+            open_folders_in_arke = $false; welcome_seen = $true; language = 'system' }
+          $settingsJson = $settings | ConvertTo-Json -Depth 4
+          [IO.File]::WriteAllText((Join-Path $settingsDir 'settings.json'), $settingsJson, [Text.UTF8Encoding]::new($false))
+
+          $installer = (Resolve-Path 'dist/arke-0.15.2-rc.2-setup.exe').Path
+          $install = Start-Process -FilePath $installer -ArgumentList @(
+            '/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART', "/DIR=$installDir"
+          ) -Wait -PassThru
+          if ($install.ExitCode -ne 0) { throw "Installer exited with code $($install.ExitCode)" }
+          $exe = Join-Path $installDir 'arke.exe'
+          if (-not (Test-Path $exe -PathType Leaf)) { throw "Installed executable not found: $exe" }
+          Write-Host "Installed executable: $exe"
+
+          $version = & $exe --version
+          if ($LASTEXITCODE -ne 0 -or "$version" -notmatch '0\.15\.2-rc\.2') {
+            throw "Installed executable version check failed: $version"
+          }
+          Write-Host "Installed executable version: $version"
+
+          $testDir = Join-Path $root 'arke-rtl-smoke\مجلد-Arke-RTL'
+          New-Item -ItemType Directory -Force $testDir | Out-Null
+          $testFile = Join-Path $testDir 'تقرير-Arke-RTL.txt'
+          [IO.File]::WriteAllText($testFile, 'Arke Arabic RTL filename smoke test', [Text.UTF8Encoding]::new($false))
+          if (-not (Test-Path -LiteralPath $testFile)) { throw "Test path was not preserved: $testFile" }
+
+          $app = Start-Process -FilePath $exe -ArgumentList @("`"$testDir`"") -PassThru
+          try {
+            $handle = [IntPtr]::Zero
+            for ($i = 0; $i -lt 120 -and $handle -eq [IntPtr]::Zero; $i++) {
+              Start-Sleep -Milliseconds 500
+              $app.Refresh()
+              if ($app.HasExited) { throw "Installed Arke exited early with code $($app.ExitCode)" }
+              $handle = [IntPtr]$app.MainWindowHandle
+            }
+            if ($handle -eq [IntPtr]::Zero) { throw 'Installed Arke did not create a visible window' }
+            Start-Sleep -Seconds 6
+
+            Add-Type -AssemblyName UIAutomationClient
+            Add-Type -AssemblyName UIAutomationTypes
+            $window = [System.Windows.Automation.AutomationElement]::FromHandle($handle)
+            $all = $window.FindAll(
+              [System.Windows.Automation.TreeScope]::Descendants,
+              [System.Windows.Automation.Condition]::TrueCondition
+            )
+            $elements = @()
+            for ($i = 0; $i -lt $all.Count; $i++) {
+              try {
+                $item = $all[$i]
+                $name = $item.Current.Name
+                if ([string]::IsNullOrWhiteSpace($name)) { continue }
+                $rect = $item.Current.BoundingRectangle
+                $elements += [pscustomobject]@{
+                  Name = $name
+                  Left = [double]$rect.Left
+                  Right = [double]$rect.Right
+                }
+              } catch { }
+            }
+            $arabicUi = @($elements | Where-Object { $_.Name -match '[\u0600-\u06FF]' })
+            if ($arabicUi.Count -eq 0) { throw 'No Arabic UI text was exposed by the installed application' }
+            $favorite = $elements | Where-Object { $_.Name -eq 'المفضلة' } | Select-Object -First 1
+            $fileRow = $elements | Where-Object { $_.Name -like '*تقرير-Arke-RTL*' } | Select-Object -First 1
+            if (-not $favorite) { throw 'Arabic Favorites sidebar label was not found in the installed UIA tree' }
+            if (-not $fileRow) { throw 'Arabic/mixed filename was not found in the installed UIA tree' }
+            $favoriteCenter = ($favorite.Left + $favorite.Right) / 2
+            $fileCenter = ($fileRow.Left + $fileRow.Right) / 2
+            if ($favoriteCenter -le ($fileCenter + 80)) {
+              throw "RTL layout check failed: sidebar center $favoriteCenter is not to the right of file-list center $fileCenter"
+            }
+            Write-Host "Arabic UI labels: $($arabicUi.Count); Favorites bounds center=$favoriteCenter; file-row center=$fileCenter"
+            Write-Host "Arabic/mixed filename preserved in UI: $($fileRow.Name)"
+          } finally {
+            if ($app -and -not $app.HasExited) { Stop-Process -Id $app.Id -Force -ErrorAction SilentlyContinue }
+          }
+
+      - name: Record installer size and SHA-256
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $file = Get-Item 'dist/arke-0.15.2-rc.2-setup.exe'
+          $hash = Get-FileHash $file.FullName -Algorithm SHA256
+          Write-Host "FINAL_INSTALLER=$($file.Name)"
+          Write-Host "SIZE_BYTES=$($file.Length)"
+          Write-Host "SHA256=$($hash.Hash.ToLowerInvariant())"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        name: Upload the installer only
+        with:
+          name: arke-0.15.2-rc.2-setup.exe
+          path: dist/arke-0.15.2-rc.2-setup.exe
+          if-no-files-found: error
+          retention-days: 7

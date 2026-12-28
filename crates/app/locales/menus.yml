@@ -3687,7 +3687,7 @@ access.new_folder:
   uk: Н
   sk: E
   cs: S
-  ar: "م"
+  ar: "ج"
 access.new_sub_folder:
   en: "F"
   zh-TW: "F"
@@ -3861,7 +3861,7 @@ access.fav_file_add:
   uk: Б
   sk: P
   cs: T
-  ar: "ق"
+  ar: "ض"
 access.fav_file_remove:
   en: "Q"
   zh-TW: "Q"
@@ -3880,7 +3880,7 @@ access.fav_file_remove:
   uk: У
   sk: T
   cs: B
-  ar: "ق"
+  ar: "ز"
 access.terminal:
   en: "T"
   zh-TW: "T"
@@ -3899,7 +3899,7 @@ access.terminal:
   uk: Т
   sk: T
   cs: T
-  ar: "ت"
+  ar: "ي"
 access.extract_to:
   en: "T"
   zh-TW: "T"
@@ -3956,7 +3956,7 @@ access.extract_here:
   uk: Т
   sk: S
   cs: S
-  ar: "ا"
+  ar: "س"
 access.set_bg:
   en: "S"
   zh-TW: "S"
@@ -3975,7 +3975,7 @@ access.set_bg:
   uk: Ф
   sk: "N"
   cs: "N"
-  ar: "ض"
+  ar: "ت"
 access.import:
   en: "S"
   zh-TW: "S"
@@ -4108,7 +4108,7 @@ access.link:
   uk: Е
   sk: J
   cs: L
-  ar: "ج"
+  ar: "ى"
 access.file_location:
   en: "E"
   zh-TW: "E"
@@ -4127,7 +4127,7 @@ access.file_location:
   uk: Ф
   sk: S
   cs: S
-  ar: "م"
+  ar: "ت"
 access.choose_app:
   en: "H"
   zh-TW: "H"
@@ -4146,7 +4146,7 @@ access.choose_app:
   uk: Д
   sk: V
   cs: V
-  ar: "خ"
+  ar: "ح"
 # "Choose another app" in a file's "Open with" submenu (#821), C as in File Explorer.
 access.choose_other:
   en: "C"
@@ -4242,7 +4242,7 @@ access.shelf:
   uk: Ю
   sk: I
   cs: I
-  ar: "ض"
+  ar: "إ"
 access.copy_path:
   en: "A"
   zh-TW: "A"
@@ -4280,7 +4280,7 @@ access.copy_rel:
   uk: Л
   sk: L
   cs: R
-  ar: "ڤ"
+  ar: "ن"
 access.reveal:
   en: "X"
   zh-TW: "X"
@@ -4299,7 +4299,7 @@ access.reveal:
   uk: П
   sk: Z
   cs: Z
-  ar: "س"
+  ar: "ه"
 # access.reveal on Linux, where the row names the desktop's file manager: a letter of those words
 # that no other row of the file menus has. English, German, French and Italian have none left and
 # keep File Explorer's X after the text, as "Add to favorites" keeps its Q.
@@ -4359,7 +4359,7 @@ access.more:
   uk: Р
   sk: M
   cs: M
-  ar: "ي"
+  ar: "ر"
 access.keep:
   en: "K"
   zh-TW: "K"
@@ -4378,7 +4378,7 @@ access.keep:
   uk: Г
   sk: Ž
   cs: Ž
-  ar: "ك"
+  ar: "ظ"
 access.free:
   en: "U"
   zh-TW: "U"
@@ -4397,7 +4397,7 @@ access.free:
   uk: З
   sk: U
   cs: U
-  ar: "و"
+  ar: "ء"
 access.cut:
   en: "T"
   zh-TW: "T"
@@ -4532,7 +4532,7 @@ access.paste_shortcut:
   uk: Л
   sk: K
   cs: U
-  ar: "ا"
+  ar: "ص"
 access.paste:
   en: "P"
   zh-TW: "P"
@@ -4627,7 +4627,7 @@ access.refresh:
   uk: О
   sk: B
   cs: O
-  ar: "ت"
+  ar: "ح"
 access.open_explorer:
   en: "X"
   zh-TW: "X"
@@ -4646,7 +4646,7 @@ access.open_explorer:
   uk: У
   sk: W
   cs: R
-  ar: "ف"
+  ar: "ك"
 # access.open_explorer on Linux, as access.reveal_linux.
 access.open_explorer_linux:
   en: "N"
@@ -4818,7 +4818,7 @@ access.asc:
   uk: Р
   sk: V
   cs: V
-  ar: "ت"
+  ar: "ص"
 access.desc:
   en: "D"
   zh-TW: "D"
@@ -4856,7 +4856,7 @@ access.copy_address:
   uk: А
   sk: K
   cs: K
-  ar: "ن"
+  ar: "س"
 access.copy_as_path:
   en: "C"
   zh-TW: "C"
@@ -4875,7 +4875,7 @@ access.copy_as_path:
   uk: К
   sk: A
   cs: J
-  ar: "ج"
+  ar: "ن"
 access.edit_address:
   en: "E"
   zh-TW: "E"
@@ -5008,7 +5008,7 @@ access.drop_copy:
   uk: К
   sk: K
   cs: K
-  ar: "ج"
+  ar: "س"
 access.drop_shortcut:
   en: "S"
   zh-TW: "S"
@@ -5141,7 +5141,7 @@ access.move_list:
   uk: С
   sk: D
   cs: P
-  ar: "ق"
+  ar: "ل"
 access.move_tiles:
   en: "V"
   zh-TW: "V"
@@ -5179,7 +5179,7 @@ access.move_group:
   uk: Г
   sk: U
   cs: Ř
-  ar: "ن"
+  ar: "ق"
 access.change_icon:
   en: "G"
   zh-TW: "G"
@@ -5198,7 +5198,7 @@ access.change_icon:
   uk: А
   sk: I
   cs: I
-  ar: "ت"
+  ar: "غ"
 access.reset_icon:
   en: "F"
   zh-TW: "F"
@@ -5217,7 +5217,7 @@ access.reset_icon:
   uk: Н
   sk: P
   cs: V
-  ar: "إ"
+  ar: "س"
 access.disconnect:
   en: "D"
   zh-TW: "D"
@@ -5236,7 +5236,7 @@ access.disconnect:
   uk: В
   sk: J
   cs: S
-  ar: "ف"
+  ar: "ط"
 access.eject:
   en: "E"
   zh-TW: "E"
@@ -5255,7 +5255,7 @@ access.eject:
   uk: И
   sk: "Y"
   cs: U
-  ar: "خ"
+  ar: "إ"
 access.format:
   en: "O"
   zh-TW: "O"
@@ -5312,7 +5312,7 @@ access.search_net:
   uk: Л
   sk: Z
   cs: Z
-  ar: "ب"
+  ar: "ت"
 access.forget:
   en: "H"
   zh-TW: "H"
@@ -5350,7 +5350,7 @@ access.secure:
   uk: З
   sk: B
   cs: E
-  ar: "أ"
+  ar: "ش"
 access.pin_tab:
   en: "P"
   zh-TW: "P"
@@ -5483,7 +5483,7 @@ access.close_dups:
   uk: Н
   sk: L
   cs: L
-  ar: "ا"
+  ar: "ل"
 access.rename_tab:
   en: "M"
   zh-TW: "M"
@@ -5521,7 +5521,7 @@ access.reopen_tab:
   uk: П
   sk: T
   cs: Z
-  ar: "ر"
+  ar: "د"
 access.unsplit:
   en: "B"
   zh-TW: "B"
@@ -5540,7 +5540,7 @@ access.unsplit:
   uk: Р
   sk: J
   cs: J
-  ar: "ب"
+  ar: "ا"
 access.tab_side:
   en: "S"
   zh-TW: "S"
@@ -5559,7 +5559,7 @@ access.tab_side:
   uk: Б
   sk: E
   cs: "N"
-  ar: "س"
+  ar: "ن"
 access.tab_beside:
   en: "S"
   zh-TW: "S"
@@ -5578,7 +5578,7 @@ access.tab_beside:
   uk: А
   sk: Z
   cs: A
-  ar: "س"
+  ar: "ا"
 access.tab_copy_side:
   en: "N"
   zh-TW: "N"
@@ -5597,7 +5597,7 @@ access.tab_copy_side:
   uk: Ж
   sk: A
   cs: O
-  ar: "ن"
+  ar: "ف"
 access.close_side:
   en: "S"
   zh-TW: "S"
@@ -5616,7 +5616,7 @@ access.close_side:
   uk: С
   sk: Z
   cs: A
-  ar: "س"
+  ar: "غ"
 access.save_ws:
   en: "W"
   zh-TW: "W"
@@ -5788,7 +5788,7 @@ access.purge:
   uk: Е
   sk: "N"
   cs: T
-  ar: "د"
+  ar: "ح"
 # Cut in the bin's item menu (#739): its own key, since the file list's Cut key is taken there
 # in German by Open original location.
 access.recycle_cut:
