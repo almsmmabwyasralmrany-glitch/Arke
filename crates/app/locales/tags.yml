@@ -22,6 +22,7 @@ tag.word:
   uk: "тег"
   sk: štítok
   cs: štítek
+  ar: "وسم"
 tag.between:
   en: ", "
   zh-TW: "、"
@@ -40,6 +41,7 @@ tag.between:
   uk: ", "
   sk: ", "
   cs: ", "
+  ar: ", "
 tag.on_item:
   en: "Tags: %{tags}"
   zh-TW: "標籤：%{tags}"
@@ -58,6 +60,7 @@ tag.on_item:
   uk: "Теги: %{tags}"
   sk: "Štítky: %{tags}"
   cs: "Štítky: %{tags}"
+  ar: "الوسوم: %{tags}"
 tag.holds_named:
   en: "%{count} “%{tag}” inside"
   zh-TW: "裡面有 %{count} 個「%{tag}」"
@@ -76,6 +79,7 @@ tag.holds_named:
   uk: "Усередині з «%{tag}»: %{count}"
   sk: "Vnútri s „%{tag}“: %{count}"
   cs: "Uvnitř „%{tag}“: %{count}"
+  ar: "%{count} «%{tag}» بالداخل"
 tag.holds:
   en: "%{count} inside"
   zh-TW: "內有 %{count} 個"
@@ -94,6 +98,7 @@ tag.holds:
   uk: "Усередині: %{count}"
   sk: "Vnútri: %{count}"
   cs: "Uvnitř: %{count}"
+  ar: "يحتوي على %{count}"
 
 # ─── Colors (the others are `accent.*`)
 tag.color:
@@ -114,6 +119,7 @@ tag.color:
   uk: "Колір"
   sk: Farba
   cs: Barva
+  ar: "اللون"
 tag.orange:
   en: "Orange"
   zh-TW: "橘色"
@@ -132,6 +138,7 @@ tag.orange:
   uk: "Помаранчевий"
   sk: Oranžová
   cs: Oranžová
+  ar: "برتقالي"
 tag.yellow:
   en: "Yellow"
   zh-TW: "黃色"
@@ -150,6 +157,7 @@ tag.yellow:
   uk: "Жовтий"
   sk: Žltá
   cs: Žlutá
+  ar: "أصفر"
 tag.gray:
   en: "Gray"
   zh-TW: "灰色"
@@ -168,6 +176,7 @@ tag.gray:
   uk: "Сірий"
   sk: Sivá
   cs: Šedá
+  ar: "رمادي"
 
 # ─── The list of tags
 tag.list:
@@ -188,6 +197,7 @@ tag.list:
   uk: "Теги"
   sk: Štítky
   cs: Štítky
+  ar: "الوسوم"
 tag.find:
   en: "Find or add a tag"
   zh-TW: "找或新增標籤"
@@ -206,6 +216,7 @@ tag.find:
   uk: "Знайти або додати тег"
   sk: Nájsť alebo pridať štítok
   cs: Najít nebo přidat štítek
+  ar: "ابحث عن وسم أو أضفه"
 tag.empty:
   en: "Type a few letters to make a tag"
   zh-TW: "打幾個字就能建立"
@@ -224,6 +235,7 @@ tag.empty:
   uk: "Почніть вводити, щоб створити тег"
   sk: Zadajte pár písmen na vytvorenie štítka
   cs: Zadejte několik písmen pro vytvoření štítku
+  ar: "اكتب بضعة أحرف لإنشاء وسم"
 tag.make:
   en: "Create “%{name}”"
   zh-TW: "建立「%{name}」"
@@ -242,6 +254,7 @@ tag.make:
   uk: "Створити «%{name}»"
   sk: Vytvoriť „%{name}“
   cs: Vytvořit „%{name}“
+  ar: "إنشاء “%{name}”"
 tag.made:
   en: "Created “%{name}”"
   zh-TW: "已建立「%{name}」"
@@ -260,6 +273,7 @@ tag.made:
   uk: "Створено тег «%{name}»"
   sk: "Vytvorené: „%{name}“"
   cs: "Vytvořeno: „%{name}“"
+  ar: "تم إنشاء “%{name}”"
 tag.taken:
   en: "There is already a tag called “%{name}”"
   zh-TW: "已經有叫「%{name}」的標籤"
@@ -278,6 +292,7 @@ tag.taken:
   uk: "Тег «%{name}» уже є"
   sk: Štítok s názvom „%{name}“ už existuje
   cs: Štítek s názvem „%{name}“ již existuje
+  ar: "توجد بالفعل علامة باسم “%{name}”"
 tag.name:
   en: "Tag name"
   zh-TW: "標籤名稱"
@@ -296,6 +311,7 @@ tag.name:
   uk: "Назва тегу"
   sk: Názov štítka
   cs: Název štítku
+  ar: "اسم العلامة"
 tag.edit:
   en: "Edit tag"
   zh-TW: "編輯標籤"
@@ -314,6 +330,7 @@ tag.edit:
   uk: "Змінити тег"
   sk: Upraviť štítok
   cs: Upravit štítek
+  ar: "تعديل العلامة"
 tag.delete:
   en: "Delete"
   zh-TW: "刪除"
@@ -332,6 +349,7 @@ tag.delete:
   uk: "Видалити"
   sk: Odstrániť
   cs: Odstranit
+  ar: "حذف"
 tag.delete_on_one:
   en: "Delete (on %{count} item)"
   zh-TW: "刪除（貼了 %{count} 個）"
@@ -350,6 +368,7 @@ tag.delete_on_one:
   uk: "Видалити (елементів: %{count})"
   sk: Odstrániť (na %{count} položke)
   cs: Odstranit (u %{count} položky)
+  ar: "حذف (على عنصر واحد %{count})"
 tag.delete_on_other:
   en: "Delete (on %{count} items)"
   zh-TW: "刪除（貼了 %{count} 個）"
@@ -368,6 +387,83 @@ tag.delete_on_other:
   uk: "Видалити (елементів: %{count})"
   sk: "Odstrániť (položky: %{count})"
   cs: "Odstranit (položky: %{count})"
+  ar: "حذف (على %{count} عناصر)"
+tag.delete_on_zero:
+  en: "Delete (on %{count} item)"
+  zh-TW: "刪除（貼了 %{count} 個）"
+  zh-CN: "删除（贴了 %{count} 个）"
+  de: "Löschen (an %{count} Element)"
+  es: "Eliminar (en %{count} elemento)"
+  pt-BR: "Excluir (em %{count} item)"
+  ja: "削除 (%{count} 個に付いています)"
+  ru: "Удалить (объектов: %{count})"
+  fr: "Supprimer (sur %{count} élément)"
+  ko: "삭제 (%{count}개에 있음)"
+  th: "ลบ (อยู่บน %{count} รายการ)"
+  vi: "Xóa (trên %{count} mục)"
+  it: "Elimina (su %{count} elemento)"
+  pl: "Usuń (elementów: %{count})"
+  uk: "Видалити (елементів: %{count})"
+  sk: "Odstrániť (na %{count} položke)"
+  cs: "Odstranit (u %{count} položky)"
+  ar: "%{count} حذف (على ٠ عناصر)"
+tag.delete_on_two:
+  en: "Delete (on %{count} items)"
+  zh-TW: "刪除（貼了 %{count} 個）"
+  zh-CN: "删除（贴了 %{count} 个）"
+  de: "Löschen (an %{count} Elementen)"
+  es: "Eliminar (en %{count} elementos)"
+  pt-BR: "Excluir (em %{count} itens)"
+  ja: "削除 (%{count} 個に付いています)"
+  ru: "Удалить (объектов: %{count})"
+  fr: "Supprimer (sur %{count} éléments)"
+  ko: "삭제 (%{count}개에 있음)"
+  th: "ลบ (อยู่บน %{count} รายการ)"
+  vi: "Xóa (trên %{count} mục)"
+  it: "Elimina (su %{count} elementi)"
+  pl: "Usuń (elementów: %{count})"
+  uk: "Видалити (елементів: %{count})"
+  sk: "Odstrániť (položky: %{count})"
+  cs: "Odstranit (položky: %{count})"
+  ar: "%{count} حذف (على عنصرين)"
+tag.delete_on_few:
+  en: "Delete (on %{count} items)"
+  zh-TW: "刪除（貼了 %{count} 個）"
+  zh-CN: "删除（贴了 %{count} 个）"
+  de: "Löschen (an %{count} Elementen)"
+  es: "Eliminar (en %{count} elementos)"
+  pt-BR: "Excluir (em %{count} itens)"
+  ja: "削除 (%{count} 個に付いています)"
+  ru: "Удалить (объектов: %{count})"
+  fr: "Supprimer (sur %{count} éléments)"
+  ko: "삭제 (%{count}개에 있음)"
+  th: "ลบ (อยู่บน %{count} รายการ)"
+  vi: "Xóa (trên %{count} mục)"
+  it: "Elimina (su %{count} elementi)"
+  pl: "Usuń (elementów: %{count})"
+  uk: "Видалити (елементів: %{count})"
+  sk: "Odstrániť (položky: %{count})"
+  cs: "Odstranit (položky: %{count})"
+  ar: "حذف (على %{count} عناصر)"
+tag.delete_on_many:
+  en: "Delete (on %{count} items)"
+  zh-TW: "刪除（貼了 %{count} 個）"
+  zh-CN: "删除（贴了 %{count} 个）"
+  de: "Löschen (an %{count} Elementen)"
+  es: "Eliminar (en %{count} elementos)"
+  pt-BR: "Excluir (em %{count} itens)"
+  ja: "削除 (%{count} 個に付いています)"
+  ru: "Удалить (объектов: %{count})"
+  fr: "Supprimer (sur %{count} éléments)"
+  ko: "삭제 (%{count}개에 있음)"
+  th: "ลบ (อยู่บน %{count} รายการ)"
+  vi: "Xóa (trên %{count} mục)"
+  it: "Elimina (su %{count} elementi)"
+  pl: "Usuń (elementów: %{count})"
+  uk: "Видалити (елементів: %{count})"
+  sk: "Odstrániť (položky: %{count})"
+  cs: "Odstranit (položky: %{count})"
+  ar: "حذف (على %{count} عنصرًا)"
 tag.deleted:
   en: "Deleted the tag “%{name}”"
   zh-TW: "已刪除標籤「%{name}」"
@@ -386,6 +482,7 @@ tag.deleted:
   uk: "Тег «%{name}» видалено"
   sk: Štítok „%{name}“ bol odstránený
   cs: Štítek „%{name}“ byl odstraněn
+  ar: "تم حذف الوسم “%{name}”"
 tag.show_names:
   en: "Show names"
   zh-TW: "顯示文字"
@@ -404,6 +501,7 @@ tag.show_names:
   uk: "Показувати назви"
   sk: Zobraziť názvy
   cs: Zobrazit názvy
+  ar: "إظهار الأسماء"
 tag.pinned:
   en: "Kept highlighted"
   zh-TW: "已固定亮著"
@@ -422,6 +520,7 @@ tag.pinned:
   uk: "Підсвічення закріплено"
   sk: Ponechané zvýraznené
   cs: Zůstává zvýrazněn
+  ar: "تم الإبقاء عليه مميزًا"
 tag.matches_one:
   en: "%{count} match"
   zh-TW: "%{count} 個符合"
@@ -440,6 +539,7 @@ tag.matches_one:
   uk: "Збігів: %{count}"
   sk: "%{count} zhoda"
   cs: "%{count} shoda"
+  ar: "تطابق واحد (%{count})"
 tag.matches_other:
   en: "%{count} matches"
   zh-TW: "%{count} 個符合"
@@ -458,6 +558,83 @@ tag.matches_other:
   uk: "Збігів: %{count}"
   sk: "Zhody: %{count}"
   cs: "Shody: %{count}"
+  ar: "%{count} تطابقات"
+tag.matches_zero:
+  en: "%{count} match"
+  zh-TW: "%{count} 個符合"
+  zh-CN: "%{count} 个符合"
+  de: "%{count} Treffer"
+  es: "%{count} coincidencia"
+  pt-BR: "%{count} correspondência"
+  ja: "%{count} 個一致"
+  ru: "Совпадений: %{count}"
+  fr: "%{count} correspondance"
+  ko: "%{count}개 일치"
+  th: "ตรงกัน %{count} รายการ"
+  vi: "%{count} mục khớp"
+  it: "%{count} corrispondenza"
+  pl: "Pasujące: %{count}"
+  uk: "Збігів: %{count}"
+  sk: "%{count} zhoda"
+  cs: "%{count} shoda"
+  ar: "%{count} ٠ مطابقات"
+tag.matches_two:
+  en: "%{count} matches"
+  zh-TW: "%{count} 個符合"
+  zh-CN: "%{count} 个符合"
+  de: "%{count} Treffer"
+  es: "%{count} coincidencias"
+  pt-BR: "%{count} correspondências"
+  ja: "%{count} 個一致"
+  ru: "Совпадений: %{count}"
+  fr: "%{count} correspondances"
+  ko: "%{count}개 일치"
+  th: "ตรงกัน %{count} รายการ"
+  vi: "%{count} mục khớp"
+  it: "%{count} corrispondenze"
+  pl: "Pasujące: %{count}"
+  uk: "Збігів: %{count}"
+  sk: "Zhody: %{count}"
+  cs: "Shody: %{count}"
+  ar: "%{count} مطابقتان"
+tag.matches_few:
+  en: "%{count} matches"
+  zh-TW: "%{count} 個符合"
+  zh-CN: "%{count} 个符合"
+  de: "%{count} Treffer"
+  es: "%{count} coincidencias"
+  pt-BR: "%{count} correspondências"
+  ja: "%{count} 個一致"
+  ru: "Совпадений: %{count}"
+  fr: "%{count} correspondances"
+  ko: "%{count}개 일치"
+  th: "ตรงกัน %{count} รายการ"
+  vi: "%{count} mục khớp"
+  it: "%{count} corrispondenze"
+  pl: "Pasujące: %{count}"
+  uk: "Збігів: %{count}"
+  sk: "Zhody: %{count}"
+  cs: "Shody: %{count}"
+  ar: "%{count} مطابقات"
+tag.matches_many:
+  en: "%{count} matches"
+  zh-TW: "%{count} 個符合"
+  zh-CN: "%{count} 个符合"
+  de: "%{count} Treffer"
+  es: "%{count} coincidencias"
+  pt-BR: "%{count} correspondências"
+  ja: "%{count} 個一致"
+  ru: "Совпадений: %{count}"
+  fr: "%{count} correspondances"
+  ko: "%{count}개 일치"
+  th: "ตรงกัน %{count} รายการ"
+  vi: "%{count} mục khớp"
+  it: "%{count} corrispondenze"
+  pl: "Pasujące: %{count}"
+  uk: "Збігів: %{count}"
+  sk: "Zhody: %{count}"
+  cs: "Shody: %{count}"
+  ar: "%{count} مطابقة"
 tag.several_one:
   en: "%{count} tag"
   zh-TW: "%{count} 個標籤"
@@ -476,6 +653,7 @@ tag.several_one:
   uk: "Тегів: %{count}"
   sk: "%{count} štítok"
   cs: "%{count} štítek"
+  ar: "وسم واحد (%{count})"
 tag.several_other:
   en: "%{count} tags"
   zh-TW: "%{count} 個標籤"
@@ -494,6 +672,83 @@ tag.several_other:
   uk: "Тегів: %{count}"
   sk: "Štítky: %{count}"
   cs: "Štítky: %{count}"
+  ar: "%{count} وسوم"
+tag.several_zero:
+  en: "%{count} tag"
+  zh-TW: "%{count} 個標籤"
+  zh-CN: "%{count} 个标签"
+  de: "%{count} Tag"
+  es: "%{count} etiqueta"
+  pt-BR: "%{count} etiqueta"
+  ja: "%{count} 個のタグ"
+  ru: "Тегов: %{count}"
+  fr: "%{count} étiquette"
+  ko: "태그 %{count}개"
+  th: "%{count} แท็ก"
+  vi: "%{count} thẻ"
+  it: "%{count} etichetta"
+  pl: "Etykiet: %{count}"
+  uk: "Тегів: %{count}"
+  sk: "%{count} štítok"
+  cs: "%{count} štítek"
+  ar: "%{count} ٠ وسوم"
+tag.several_two:
+  en: "%{count} tags"
+  zh-TW: "%{count} 個標籤"
+  zh-CN: "%{count} 个标签"
+  de: "%{count} Tags"
+  es: "%{count} etiquetas"
+  pt-BR: "%{count} etiquetas"
+  ja: "%{count} 個のタグ"
+  ru: "Тегов: %{count}"
+  fr: "%{count} étiquettes"
+  ko: "태그 %{count}개"
+  th: "%{count} แท็ก"
+  vi: "%{count} thẻ"
+  it: "%{count} etichette"
+  pl: "Etykiet: %{count}"
+  uk: "Тегів: %{count}"
+  sk: "Štítky: %{count}"
+  cs: "Štítky: %{count}"
+  ar: "%{count} وسمان"
+tag.several_few:
+  en: "%{count} tags"
+  zh-TW: "%{count} 個標籤"
+  zh-CN: "%{count} 个标签"
+  de: "%{count} Tags"
+  es: "%{count} etiquetas"
+  pt-BR: "%{count} etiquetas"
+  ja: "%{count} 個のタグ"
+  ru: "Тегов: %{count}"
+  fr: "%{count} étiquettes"
+  ko: "태그 %{count}개"
+  th: "%{count} แท็ก"
+  vi: "%{count} thẻ"
+  it: "%{count} etichette"
+  pl: "Etykiet: %{count}"
+  uk: "Тегів: %{count}"
+  sk: "Štítky: %{count}"
+  cs: "Štítky: %{count}"
+  ar: "%{count} وسوم"
+tag.several_many:
+  en: "%{count} tags"
+  zh-TW: "%{count} 個標籤"
+  zh-CN: "%{count} 个标签"
+  de: "%{count} Tags"
+  es: "%{count} etiquetas"
+  pt-BR: "%{count} etiquetas"
+  ja: "%{count} 個のタグ"
+  ru: "Тегов: %{count}"
+  fr: "%{count} étiquettes"
+  ko: "태그 %{count}개"
+  th: "%{count} แท็ก"
+  vi: "%{count} thẻ"
+  it: "%{count} etichette"
+  pl: "Etykiet: %{count}"
+  uk: "Тегів: %{count}"
+  sk: "Štítky: %{count}"
+  cs: "Štítky: %{count}"
+  ar: "%{count} وسمًا"
 tag.list_all_one:
   en: "List it"
   zh-TW: "列出全部 %{count} 個"
@@ -512,6 +767,7 @@ tag.list_all_one:
   uk: "Показати"
   sk: Zobraziť
   cs: Zobrazit
+  ar: "إدراجه"
 tag.list_all_other:
   en: "List all %{count}"
   zh-TW: "列出全部 %{count} 個"
@@ -530,6 +786,83 @@ tag.list_all_other:
   uk: "Показати всі: %{count}"
   sk: "Zobraziť všetky: %{count}"
   cs: "Zobrazit vše: %{count}"
+  ar: "عرض الكل %{count}"
+tag.list_all_zero:
+  en: "List it"
+  zh-TW: "列出全部 個"
+  zh-CN: "列出全部 个"
+  de: "Auflisten"
+  es: "Mostrar"
+  pt-BR: "Listar"
+  ja: "個を一覧表示"
+  ru: "Показать"
+  fr: "Lister"
+  ko: "개 모두 보기"
+  th: "แสดงรายการ"
+  vi: "Liệt kê"
+  it: "Elenca"
+  pl: "Pokaż"
+  uk: "Показати"
+  sk: "Zobraziť"
+  cs: "Zobrazit"
+  ar: "اعرضها كلها (٠)"
+tag.list_all_two:
+  en: "List all %{count}"
+  zh-TW: "列出全部 %{count} 個"
+  zh-CN: "列出全部 %{count} 个"
+  de: "Alle %{count} auflisten"
+  es: "Mostrar los %{count}"
+  pt-BR: "Listar os %{count}"
+  ja: "%{count} 個すべてを一覧表示"
+  ru: "Показать все: %{count}"
+  fr: "Lister les %{count}"
+  ko: "%{count}개 모두 보기"
+  th: "แสดงทั้ง %{count} รายการ"
+  vi: "Liệt kê cả %{count}"
+  it: "Elenca tutti i %{count}"
+  pl: "Pokaż wszystkie: %{count}"
+  uk: "Показати всі: %{count}"
+  sk: "Zobraziť všetky: %{count}"
+  cs: "Zobrazit vše: %{count}"
+  ar: "%{count} اعرضهما"
+tag.list_all_few:
+  en: "List all %{count}"
+  zh-TW: "列出全部 %{count} 個"
+  zh-CN: "列出全部 %{count} 个"
+  de: "Alle %{count} auflisten"
+  es: "Mostrar los %{count}"
+  pt-BR: "Listar os %{count}"
+  ja: "%{count} 個すべてを一覧表示"
+  ru: "Показать все: %{count}"
+  fr: "Lister les %{count}"
+  ko: "%{count}개 모두 보기"
+  th: "แสดงทั้ง %{count} รายการ"
+  vi: "Liệt kê cả %{count}"
+  it: "Elenca tutti i %{count}"
+  pl: "Pokaż wszystkie: %{count}"
+  uk: "Показати всі: %{count}"
+  sk: "Zobraziť všetky: %{count}"
+  cs: "Zobrazit vše: %{count}"
+  ar: "اعرضها كلها (%{count})"
+tag.list_all_many:
+  en: "List all %{count}"
+  zh-TW: "列出全部 %{count} 個"
+  zh-CN: "列出全部 %{count} 个"
+  de: "Alle %{count} auflisten"
+  es: "Mostrar los %{count}"
+  pt-BR: "Listar os %{count}"
+  ja: "%{count} 個すべてを一覧表示"
+  ru: "Показать все: %{count}"
+  fr: "Lister les %{count}"
+  ko: "%{count}개 모두 보기"
+  th: "แสดงทั้ง %{count} รายการ"
+  vi: "Liệt kê cả %{count}"
+  it: "Elenca tutti i %{count}"
+  pl: "Pokaż wszystkie: %{count}"
+  uk: "Показати всі: %{count}"
+  sk: "Zobraziť všetky: %{count}"
+  cs: "Zobrazit vše: %{count}"
+  ar: "اعرضها كلها (%{count})"
 tag.unpin:
   en: "Stop highlighting %{tag}"
   zh-TW: "不再亮著 %{tag}"
@@ -548,6 +881,7 @@ tag.unpin:
   uk: "Не підсвічувати %{tag}"
   sk: Prestať zvýrazňovať %{tag}
   cs: "Přestat zvýrazňovat: %{tag}"
+  ar: "إيقاف إبراز %{tag}"
 
 # ─── Putting tags on items
 tag.add:
@@ -568,6 +902,7 @@ tag.add:
   uk: "Додати тег"
   sk: Pridať štítok
   cs: Přidat štítek
+  ar: "إضافة وسم"
 # Read out after a tag's name in the menu when the items already have it.
 tag.has:
   en: "Added"
@@ -587,6 +922,7 @@ tag.has:
   uk: "Додано"
   sk: Pridaný
   cs: Přidáno
+  ar: "تمت الإضافة"
 tag.stick:
   en: "Tag one item after another"
   zh-TW: "連續貼"
@@ -605,6 +941,7 @@ tag.stick:
   uk: "Позначати один за одним"
   sk: Označovať jednu položku za druhou
   cs: Označovat položku po položce
+  ar: "وضع وسم على العناصر واحدًا تلو الآخر"
 tag.sticking:
   en: "Tagging with “%{tag}” · Esc ends"
   zh-TW: "正在貼「%{tag}」· Esc 結束"
@@ -623,6 +960,7 @@ tag.sticking:
   uk: "Ставиться тег «%{tag}» · Esc — завершити"
   sk: Označovanie „%{tag}“ · Esc ukončí
   cs: Označování štítkem „%{tag}“ · Esc ukončí
+  ar: "وضع وسم «%{tag}» · ينهي Esc"
 tag.stuck_one:
   en: "“%{tag}”: %{count} item"
   zh-TW: "「%{tag}」貼了 %{count} 個"
@@ -641,6 +979,7 @@ tag.stuck_one:
   uk: "«%{tag}»: %{count}"
   sk: "„%{tag}“: %{count} položka"
   cs: "„%{tag}“: %{count} položka"
+  ar: "«%{tag}»: عنصر واحد (%{count})"
 tag.stuck_other:
   en: "“%{tag}”: %{count} items"
   zh-TW: "「%{tag}」貼了 %{count} 個"
@@ -659,6 +998,83 @@ tag.stuck_other:
   uk: "«%{tag}»: %{count}"
   sk: "„%{tag}“ – položky: %{count}"
   cs: "„%{tag}“: položky: %{count}"
+  ar: "«%{tag}»: %{count} عناصر"
+tag.stuck_zero:
+  en: "“%{tag}”: %{count} item"
+  zh-TW: "「%{tag}」貼了 %{count} 個"
+  zh-CN: "“%{tag}”贴了 %{count} 个"
+  de: "„%{tag}“: %{count} Element"
+  es: "«%{tag}»: %{count} elemento"
+  pt-BR: "“%{tag}”: %{count} item"
+  ja: "「%{tag}」: %{count} 個"
+  ru: "«%{tag}»: %{count}"
+  fr: "« %{tag} » : %{count} élément"
+  ko: "“%{tag}”: %{count}개"
+  th: "“%{tag}”: %{count} รายการ"
+  vi: "“%{tag}”: %{count} mục"
+  it: "«%{tag}»: %{count} elemento"
+  pl: "„%{tag}”: %{count}"
+  uk: "«%{tag}»: %{count}"
+  sk: "„%{tag}“: %{count} položka"
+  cs: "„%{tag}“: %{count} položka"
+  ar: "“%{tag}”: %{count} عنصر"
+tag.stuck_two:
+  en: "“%{tag}”: %{count} items"
+  zh-TW: "「%{tag}」貼了 %{count} 個"
+  zh-CN: "“%{tag}”贴了 %{count} 个"
+  de: "„%{tag}“: %{count} Elemente"
+  es: "«%{tag}»: %{count} elementos"
+  pt-BR: "“%{tag}”: %{count} itens"
+  ja: "「%{tag}」: %{count} 個"
+  ru: "«%{tag}»: %{count}"
+  fr: "« %{tag} » : %{count} éléments"
+  ko: "“%{tag}”: %{count}개"
+  th: "“%{tag}”: %{count} รายการ"
+  vi: "“%{tag}”: %{count} mục"
+  it: "«%{tag}»: %{count} elementi"
+  pl: "„%{tag}”: %{count}"
+  uk: "«%{tag}»: %{count}"
+  sk: "„%{tag}“ – položky: %{count}"
+  cs: "„%{tag}“: položky: %{count}"
+  ar: "%{count} “%{tag}”: عنصران"
+tag.stuck_few:
+  en: "“%{tag}”: %{count} items"
+  zh-TW: "「%{tag}」貼了 %{count} 個"
+  zh-CN: "“%{tag}”贴了 %{count} 个"
+  de: "„%{tag}“: %{count} Elemente"
+  es: "«%{tag}»: %{count} elementos"
+  pt-BR: "“%{tag}”: %{count} itens"
+  ja: "「%{tag}」: %{count} 個"
+  ru: "«%{tag}»: %{count}"
+  fr: "« %{tag} » : %{count} éléments"
+  ko: "“%{tag}”: %{count}개"
+  th: "“%{tag}”: %{count} รายการ"
+  vi: "“%{tag}”: %{count} mục"
+  it: "«%{tag}»: %{count} elementi"
+  pl: "„%{tag}”: %{count}"
+  uk: "«%{tag}»: %{count}"
+  sk: "„%{tag}“ – položky: %{count}"
+  cs: "„%{tag}“: položky: %{count}"
+  ar: "“%{tag}”: %{count} عناصر"
+tag.stuck_many:
+  en: "“%{tag}”: %{count} items"
+  zh-TW: "「%{tag}」貼了 %{count} 個"
+  zh-CN: "“%{tag}”贴了 %{count} 个"
+  de: "„%{tag}“: %{count} Elemente"
+  es: "«%{tag}»: %{count} elementos"
+  pt-BR: "“%{tag}”: %{count} itens"
+  ja: "「%{tag}」: %{count} 個"
+  ru: "«%{tag}»: %{count}"
+  fr: "« %{tag} » : %{count} éléments"
+  ko: "“%{tag}”: %{count}개"
+  th: "“%{tag}”: %{count} รายการ"
+  vi: "“%{tag}”: %{count} mục"
+  it: "«%{tag}»: %{count} elementi"
+  pl: "„%{tag}”: %{count}"
+  uk: "«%{tag}»: %{count}"
+  sk: "„%{tag}“ – položky: %{count}"
+  cs: "„%{tag}“: položky: %{count}"
+  ar: "“%{tag}”: %{count} عنصرًا"
 tag.unstuck_one:
   en: "“%{tag}” removed from %{count} item"
   zh-TW: "「%{tag}」從 %{count} 個項目拿掉了"
@@ -677,6 +1093,7 @@ tag.unstuck_one:
   uk: "«%{tag}» знято, елементів: %{count}"
   sk: "„%{tag}“ odstránený z %{count} položky"
   cs: Štítek „%{tag}“ odebrán z %{count} položky
+  ar: "تمت إزالة «%{tag}» من %{count} عنصر"
 tag.unstuck_other:
   en: "“%{tag}” removed from %{count} items"
   zh-TW: "「%{tag}」從 %{count} 個項目拿掉了"
@@ -695,6 +1112,83 @@ tag.unstuck_other:
   uk: "«%{tag}» знято, елементів: %{count}"
   sk: "„%{tag}“ odstránený, položky: %{count}"
   cs: "Štítek „%{tag}“ odebrán, položky: %{count}"
+  ar: "تمت إزالة «%{tag}» من %{count} عناصر"
+tag.unstuck_zero:
+  en: "“%{tag}” removed from %{count} item"
+  zh-TW: "「%{tag}」從 %{count} 個項目拿掉了"
+  zh-CN: "“%{tag}”从 %{count} 个项目去掉了"
+  de: "„%{tag}“ von %{count} Element entfernt"
+  es: "«%{tag}» quitada de %{count} elemento"
+  pt-BR: "“%{tag}” removida de %{count} item"
+  ja: "%{count} 個の項目から「%{tag}」を外しました"
+  ru: "«%{tag}» снят, элементов: %{count}"
+  fr: "« %{tag} » retirée de %{count} élément"
+  ko: "%{count}개 항목에서 “%{tag}”을(를) 뗐습니다"
+  th: "เอา “%{tag}” ออกจาก %{count} รายการแล้ว"
+  vi: "Đã gỡ “%{tag}” khỏi %{count} mục"
+  it: "«%{tag}» tolta da %{count} elemento"
+  pl: "Usunięto „%{tag}”, elementów: %{count}"
+  uk: "«%{tag}» знято, елементів: %{count}"
+  sk: "„%{tag}“ odstránený z %{count} položky"
+  cs: "Štítek „%{tag}“ odebrán z %{count} položky"
+  ar: "أُزيلت “%{tag}” من %{count} عنصر"
+tag.unstuck_two:
+  en: "“%{tag}” removed from %{count} items"
+  zh-TW: "「%{tag}」從 %{count} 個項目拿掉了"
+  zh-CN: "“%{tag}”从 %{count} 个项目去掉了"
+  de: "„%{tag}“ von %{count} Elementen entfernt"
+  es: "«%{tag}» quitada de %{count} elementos"
+  pt-BR: "“%{tag}” removida de %{count} itens"
+  ja: "%{count} 個の項目から「%{tag}」を外しました"
+  ru: "«%{tag}» снят, элементов: %{count}"
+  fr: "« %{tag} » retirée de %{count} éléments"
+  ko: "%{count}개 항목에서 “%{tag}”을(를) 뗐습니다"
+  th: "เอา “%{tag}” ออกจาก %{count} รายการแล้ว"
+  vi: "Đã gỡ “%{tag}” khỏi %{count} mục"
+  it: "«%{tag}» tolta da %{count} elementi"
+  pl: "Usunięto „%{tag}”, elementów: %{count}"
+  uk: "«%{tag}» знято, елементів: %{count}"
+  sk: "„%{tag}“ odstránený, položky: %{count}"
+  cs: "Štítek „%{tag}“ odebrán, položky: %{count}"
+  ar: "%{count} أُزيلت “%{tag}” من عنصرين"
+tag.unstuck_few:
+  en: "“%{tag}” removed from %{count} items"
+  zh-TW: "「%{tag}」從 %{count} 個項目拿掉了"
+  zh-CN: "“%{tag}”从 %{count} 个项目去掉了"
+  de: "„%{tag}“ von %{count} Elementen entfernt"
+  es: "«%{tag}» quitada de %{count} elementos"
+  pt-BR: "“%{tag}” removida de %{count} itens"
+  ja: "%{count} 個の項目から「%{tag}」を外しました"
+  ru: "«%{tag}» снят, элементов: %{count}"
+  fr: "« %{tag} » retirée de %{count} éléments"
+  ko: "%{count}개 항목에서 “%{tag}”을(를) 뗐습니다"
+  th: "เอา “%{tag}” ออกจาก %{count} รายการแล้ว"
+  vi: "Đã gỡ “%{tag}” khỏi %{count} mục"
+  it: "«%{tag}» tolta da %{count} elementi"
+  pl: "Usunięto „%{tag}”, elementów: %{count}"
+  uk: "«%{tag}» знято, елементів: %{count}"
+  sk: "„%{tag}“ odstránený, položky: %{count}"
+  cs: "Štítek „%{tag}“ odebrán, položky: %{count}"
+  ar: "أُزيلت “%{tag}” من %{count} عناصر"
+tag.unstuck_many:
+  en: "“%{tag}” removed from %{count} items"
+  zh-TW: "「%{tag}」從 %{count} 個項目拿掉了"
+  zh-CN: "“%{tag}”从 %{count} 个项目去掉了"
+  de: "„%{tag}“ von %{count} Elementen entfernt"
+  es: "«%{tag}» quitada de %{count} elementos"
+  pt-BR: "“%{tag}” removida de %{count} itens"
+  ja: "%{count} 個の項目から「%{tag}」を外しました"
+  ru: "«%{tag}» снят, элементов: %{count}"
+  fr: "« %{tag} » retirée de %{count} éléments"
+  ko: "%{count}개 항목에서 “%{tag}”을(를) 뗐습니다"
+  th: "เอา “%{tag}” ออกจาก %{count} รายการแล้ว"
+  vi: "Đã gỡ “%{tag}” khỏi %{count} mục"
+  it: "«%{tag}» tolta da %{count} elementi"
+  pl: "Usunięto „%{tag}”, elementów: %{count}"
+  uk: "«%{tag}» знято, елементів: %{count}"
+  sk: "„%{tag}“ odstránený, položky: %{count}"
+  cs: "Štítek „%{tag}“ odebrán, položky: %{count}"
+  ar: "أُزيلت “%{tag}” من %{count} عنصرًا"
 tag.not_here:
   en: "Items here can't have tags"
   zh-TW: "這裡的項目不能貼標籤"
@@ -713,6 +1207,7 @@ tag.not_here:
   uk: "Тут не можна ставити теги"
   sk: Položky tu nemôžu mať štítky
   cs: Položky zde nemohou mít štítky
+  ar: "لا يمكن إضافة وسوم إلى العناصر هنا"
 
 # ─── Turning them off and on
 tag.turn_off:
@@ -733,6 +1228,7 @@ tag.turn_off:
   uk: "Вимкнути теги"
   sk: Vypnúť štítky
   cs: Vypnout štítky
+  ar: "إيقاف الوسوم"
 tag.turn_on:
   en: "Turn on tags"
   zh-TW: "開啟標籤功能"
@@ -751,6 +1247,7 @@ tag.turn_on:
   uk: "Увімкнути теги"
   sk: Zapnúť štítky
   cs: Zapnout štítky
+  ar: "تشغيل الوسوم"
 tag.turned_off:
   en: "Tags are off. Right-click the row at the bottom to turn them on again"
   zh-TW: "標籤已關閉。在底部這一列按右鍵可以再打開"
@@ -769,7 +1266,9 @@ tag.turned_off:
   uk: "Теги вимкнено. Клацніть правою кнопкою нижній рядок, щоб увімкнути знову"
   sk: Štítky sú vypnuté. Pravým kliknutím na spodný riadok ich znova zapnete
   cs: Štítky jsou vypnuty. Chcete-li je znovu zapnout, klikněte pravým tlačítkem na řádek dole
+  ar: "الوسوم متوقفة. انقر بزر الفأرة الأيمن على الصف في الأسفل لتشغيلها مجددًا"
 tag.setting_desc:
+  ar: "علامات ملوّنة على الملفات والمجلدات للعثور عليها"
   en: "Colored marks on files and folders that you can find them by"
   zh-TW: "在檔案和資料夾貼上彩色標記，之後用它找"
   zh-CN: "在文件和文件夹上贴彩色标记，之后用它来找"
