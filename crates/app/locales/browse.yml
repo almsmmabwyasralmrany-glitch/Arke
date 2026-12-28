@@ -24,6 +24,7 @@ place.profile:
   uk: Папка користувача
   sk: Používateľský priečinok
   cs: Uživatelská složka
+  ar: "مجلد المستخدم"
 place.desktop:
   en: Desktop
   zh-TW: 桌面
@@ -42,6 +43,7 @@ place.desktop:
   uk: Робочий стіл
   sk: Pracovná plocha
   cs: Plocha
+  ar: "سطح المكتب"
 place.downloads:
   en: Downloads
   zh-TW: 下載
@@ -60,6 +62,7 @@ place.downloads:
   uk: Завантаження
   sk: Stiahnuté súbory
   cs: Stažené soubory
+  ar: "التنزيلات"
 place.documents:
   en: Documents
   zh-TW: 文件
@@ -78,6 +81,7 @@ place.documents:
   uk: Документи
   sk: Dokumenty
   cs: Dokumenty
+  ar: "المستندات"
 place.pictures:
   en: Pictures
   zh-TW: 圖片
@@ -96,6 +100,7 @@ place.pictures:
   uk: Зображення
   sk: Obrázky
   cs: Obrázky
+  ar: "الصور"
 place.music:
   en: Music
   zh-TW: 音樂
@@ -114,6 +119,7 @@ place.music:
   uk: Музика
   sk: Hudba
   cs: Hudba
+  ar: "الموسيقى"
 place.videos:
   en: Videos
   zh-TW: 影片
@@ -132,6 +138,7 @@ place.videos:
   uk: Відео
   sk: Videá
   cs: Videa
+  ar: "مقاطع الفيديو"
 # ─── Top bar
 nav.back:
   en: Back
@@ -151,6 +158,7 @@ nav.back:
   uk: Назад
   sk: Späť
   cs: Zpět
+  ar: "رجوع"
 nav.forward:
   en: Forward
   zh-TW: 前進
@@ -169,6 +177,7 @@ nav.forward:
   uk: Вперед
   sk: Dopredu
   cs: Vpřed
+  ar: "للأمام"
 nav.back_to:
   en: "Back to %{folder}"
   zh-TW: "返回「%{folder}」"
@@ -187,6 +196,7 @@ nav.back_to:
   uk: Назад до «%{folder}»
   sk: "Späť do: „%{folder}“"
   cs: Zpět do složky „%{folder}“
+  ar: "العودة إلى %{folder}"
 nav.forward_to:
   en: "Forward to %{folder}"
   zh-TW: "前進到「%{folder}」"
@@ -205,6 +215,7 @@ nav.forward_to:
   uk: Вперед до «%{folder}»
   sk: "Dopredu do: „%{folder}“"
   cs: Vpřed do složky „%{folder}“
+  ar: "التقدم إلى %{folder}"
 nav.up:
   en: Up
   zh-TW: 上一層
@@ -223,6 +234,7 @@ nav.up:
   pl: W górę
   sk: Nahor
   cs: Nahoru
+  ar: "أعلى"
 nav.refresh:
   en: Refresh
   zh-TW: 重新整理
@@ -241,6 +253,7 @@ nav.refresh:
   uk: Оновити
   sk: Obnoviť
   cs: Aktualizovat
+  ar: "تحديث"
 path.placeholder:
   en: Type a path, e.g. C:\Windows or %USERPROFILE%
   zh-TW: 輸入路徑，例如 C:\Windows 或 %USERPROFILE%
@@ -259,6 +272,7 @@ path.placeholder:
   uk: "Введіть шлях, наприклад C:\\Windows або %USERPROFILE%"
   sk: "Zadajte cestu, napr. C:\\Windows alebo %USERPROFILE%"
   cs: "Zadejte cestu, např. C:\\Windows nebo %USERPROFILE%"
+  ar: "اكتب مسارًا، مثل C:\\Windows أو %USERPROFILE%"
 filter.placeholder:
   en: Search
   zh-TW: 搜尋
@@ -277,6 +291,7 @@ filter.placeholder:
   uk: Пошук
   sk: Hľadať
   cs: Hledat
+  ar: "بحث"
 filter.placeholder_in:
   en: "Search %{folder}"
   zh-TW: "搜尋「%{folder}」"
@@ -295,6 +310,7 @@ filter.placeholder_in:
   uk: Пошук у «%{folder}»
   sk: "Hľadať v: „%{folder}“"
   cs: "Hledat v: „%{folder}“"
+  ar: "البحث في %{folder}"
 filter.chip_tip:
   en: Show this filter in the search box
   zh-TW: 在搜尋框中顯示這個篩選
@@ -313,6 +329,7 @@ filter.chip_tip:
   uk: Показувати цей фільтр у полі пошуку
   sk: Zobraziť tento filter vo vyhľadávacom poli
   cs: Zobrazit tento filtr ve vyhledávacím poli
+  ar: "إظهار عامل التصفية هذا في مربع البحث"
 filter.search_placeholder:
   en: Search subfolders
   zh-TW: 搜尋子資料夾
@@ -331,6 +348,7 @@ filter.search_placeholder:
   uk: Пошук у вкладених папках
   sk: Hľadať v podpriečinkoch
   cs: Hledat v podsložkách
+  ar: "البحث في المجلدات الفرعية"
 filter.search_in_placeholder:
   en: "Search subfolders of %{name}"
   zh-TW: "搜尋「%{name}」的子資料夾"
@@ -349,6 +367,7 @@ filter.search_in_placeholder:
   uk: Пошук у вкладених папках «%{name}»
   sk: "Hľadať v podpriečinkoch: „%{name}“"
   cs: "Hledat v podsložkách: „%{name}“"
+  ar: "البحث في المجلدات الفرعية لـ %{name}"
 filter.computer_placeholder:
   en: Search this PC
   zh-TW: 搜尋整台電腦
@@ -367,6 +386,7 @@ filter.computer_placeholder:
   uk: Пошук на цьому ПК
   sk: Hľadať v tomto počítači
   cs: Hledat v tomto počítači
+  ar: "البحث في هذا الكمبيوتر"
 search.results_in:
   en: "Search results in %{place}"
   zh-TW: "「%{place}」的搜尋結果"
@@ -385,6 +405,7 @@ search.results_in:
   uk: Результати пошуку в «%{place}»
   sk: "Výsledky vyhľadávania v: „%{place}“"
   cs: "Výsledky hledání v: „%{place}“"
+  ar: "نتائج البحث في %{place}"
 scope.here:
   en: This folder
   zh-TW: 這個資料夾
@@ -403,6 +424,7 @@ scope.here:
   uk: Ця папка
   sk: Tento priečinok
   cs: Tato složka
+  ar: "هذا المجلد"
 scope.subfolders:
   en: Subfolders
   zh-TW: 含子資料夾
@@ -421,6 +443,7 @@ scope.subfolders:
   uk: З вкладеними папками
   sk: Podpriečinky
   cs: Podsložky
+  ar: "المجلدات الفرعية"
 scope.computer:
   en: This PC
   zh-TW: 整台電腦
@@ -439,6 +462,7 @@ scope.computer:
   uk: Цей ПК
   sk: Tento počítač
   cs: Tento počítač
+  ar: "هذا الكمبيوتر"
 scope.here_hint:
   en: Filters as you type
   zh-TW: 邊打邊篩選
@@ -457,6 +481,7 @@ scope.here_hint:
   uk: Фільтрує під час введення
   sk: Filtruje počas písania
   cs: Filtruje při psaní
+  ar: "تصفية أثناء الكتابة"
 scope.subfolders_hint:
   en: This folder and everything under it
   zh-TW: 這個資料夾與底下所有資料夾
@@ -475,6 +500,7 @@ scope.subfolders_hint:
   uk: Ця папка й увесь її вміст
   sk: Tento priečinok a všetko v ňom
   cs: Tato složka a vše v ní
+  ar: "هذا المجلد وكل ما بداخله"
 scope.search_in_hint:
   en: "%{name} and everything under it"
   zh-TW: "%{name} 與底下所有資料夾"
@@ -493,6 +519,7 @@ scope.search_in_hint:
   uk: "%{name} і весь вміст"
   sk: "„%{name}“ a všetko v ňom"
   cs: "„%{name}“ a vše v ní"
+  ar: "%{name} وكل ما بداخله"
 scope.chip_tip:
   en: Search options (Alt+↓)
   zh-TW: 搜尋選項（Alt+↓）
@@ -511,6 +538,7 @@ scope.chip_tip:
   uk: Параметри пошуку (Alt+↓)
   sk: Možnosti vyhľadávania (Alt+↓)
   cs: Možnosti hledání (Alt+↓)
+  ar: "خيارات البحث (Alt+↓)"
 scope.open_hint:
   en: Alt+↓ for options
   zh-TW: 按 Alt+↓ 調整選項
@@ -529,6 +557,7 @@ scope.open_hint:
   uk: Alt+↓ — параметри
   sk: Alt+↓ – možnosti
   cs: Alt+↓ pro možnosti
+  ar: "Alt+↓ لعرض الخيارات"
 scope.keys_hint:
   en: "Arrows to move · Enter to choose · Esc to close"
   zh-TW: "方向鍵移動 · Enter 選擇 · Esc 關閉"
@@ -547,6 +576,7 @@ scope.keys_hint:
   uk: Стрілки — переміщення · Enter — вибір · Esc — закрити
   sk: "Šípky: pohyb · Enter: vybrať · Esc: zavrieť"
   cs: "Šipky: pohyb · Enter: výběr · Esc: zavřít"
+  ar: "الأسهم للتنقل · Enter للاختيار · Esc للإغلاق"
 scope.section:
   en: Search in
   zh-TW: 搜尋範圍
@@ -565,6 +595,7 @@ scope.section:
   uk: Де шукати
   sk: Hľadať v
   cs: Hledat v
+  ar: "البحث في"
 search.panel:
   en: Search options
   zh-TW: 搜尋選項
@@ -583,6 +614,7 @@ search.panel:
   uk: Параметри пошуку
   sk: Možnosti vyhľadávania
   cs: Možnosti hledání
+  ar: "خيارات البحث"
 search.in_place:
   en: "Search in %{place}"
   zh-TW: "在「%{place}」中搜尋"
@@ -601,6 +633,7 @@ search.in_place:
   uk: Пошук у «%{place}»
   sk: "Hľadať v: „%{place}“"
   cs: "Hledat v: „%{place}“"
+  ar: "البحث في %{place}"
 search.close_to_path:
   en: Clear the search and show the path
   zh-TW: 清除搜尋並顯示路徑
@@ -619,6 +652,7 @@ search.close_to_path:
   uk: Очистити пошук і показати шлях
   sk: Vymazať vyhľadávanie a zobraziť cestu
   cs: Vymazat hledání a zobrazit cestu
+  ar: "مسح البحث وإظهار المسار"
 scope.computer_off:
   en: Searching this PC is off
   zh-TW: 還沒開啟搜尋整台電腦
@@ -637,6 +671,7 @@ scope.computer_off:
   uk: Пошук на цьому ПК вимкнено
   sk: Vyhľadávanie v tomto počítači je vypnuté
   cs: Hledání v tomto počítači je vypnuto
+  ar: "البحث في هذا الكمبيوتر متوقف"
 scope.enable:
   en: Turn on
   zh-TW: 開啟
@@ -655,6 +690,7 @@ scope.enable:
   uk: Увімкнути
   sk: Zapnúť
   cs: Zapnout
+  ar: "تشغيل"
 scope.computer_prompt:
   en: Type a name to search this PC
   zh-TW: 輸入名稱搜尋整台電腦
@@ -673,6 +709,7 @@ scope.computer_prompt:
   uk: Введіть ім’я для пошуку на цьому ПК
   sk: Zadajte názov na vyhľadávanie v tomto počítači
   cs: Zadejte název pro hledání v tomto počítači
+  ar: "اكتب اسمًا للبحث في هذا الكمبيوتر"
 scope.results_incomplete:
   en: results may be incomplete while indexing
   zh-TW: 索引建立中，結果可能不完整
@@ -691,6 +728,7 @@ scope.results_incomplete:
   uk: під час індексування результати можуть бути неповними
   sk: výsledky môžu byť počas indexovania neúplné
   cs: výsledky mohou být při indexování neúplné
+  ar: "قد تكون النتائج غير مكتملة أثناء الفهرسة"
 scope.building_hint:
   en: "Results appear once the index is ready"
   zh-TW: "索引建好後就會顯示結果"
@@ -709,6 +747,7 @@ scope.building_hint:
   uk: Результати з’являться, коли індекс буде готовий
   sk: Výsledky sa zobrazia, keď bude index pripravený
   cs: Výsledky se zobrazí, jakmile bude index připraven
+  ar: "ستظهر النتائج عندما يصبح الفهرس جاهزًا"
 scope.widen_subfolders:
   en: Search subfolders
   zh-TW: "搜尋子資料夾"
@@ -727,6 +766,7 @@ scope.widen_subfolders:
   uk: Шукати у вкладених папках
   sk: Hľadať v podpriečinkoch
   cs: Hledat v podsložkách
+  ar: "البحث في المجلدات الفرعية"
 scope.top_hits:
   en: Top %{count} matches
   zh-TW: 最符合的 %{count} 個
@@ -745,6 +785,7 @@ scope.top_hits:
   uk: "Найкращі збіги: %{count}"
   sk: "Najlepšie zhody: %{count}"
   cs: "Nejlepší shody: %{count}"
+  ar: "أفضل %{count} تطابقات"
 scope.widen_computer:
   en: Search this PC
   zh-TW: 搜尋整台電腦
@@ -763,6 +804,7 @@ scope.widen_computer:
   uk: Шукати на цьому ПК
   sk: Hľadať v tomto počítači
   cs: Hledat v tomto počítači
+  ar: "البحث في هذا الكمبيوتر"
 scope.search_here:
   en: Search this folder
   zh-TW: 搜尋這個資料夾
@@ -781,6 +823,7 @@ scope.search_here:
   uk: Шукати в цій папці
   sk: Hľadať v tomto priečinku
   cs: Hledat v této složce
+  ar: "البحث في هذا المجلد"
 scope.contents_unavailable:
   en: This PC can't search inside files
   zh-TW: 整台電腦無法搜尋檔案內容
@@ -799,6 +842,7 @@ scope.contents_unavailable:
   uk: На цьому ПК не можна шукати вміст файлів
   sk: Tento počítač nevie prehľadávať obsah súborov
   cs: Tento počítač neumí hledat uvnitř souborů
+  ar: "لا يمكن لهذا الكمبيوتر البحث داخل الملفات"
 scope.contents_unavailable_hint:
   en: "The index only knows names. Search this folder or its subfolders to look inside files."
   zh-TW: "索引只有檔名。要搜尋檔案內容，請改搜這個資料夾或含子資料夾。"
@@ -817,6 +861,7 @@ scope.contents_unavailable_hint:
   uk: Індекс містить лише імена. Щоб шукати вміст файлів, шукайте в цій папці або в її вкладених папках.
   sk: Index pozná iba názvy. Ak chcete hľadať v obsahu súborov, prehľadajte tento priečinok alebo jeho podpriečinky.
   cs: Index zná pouze názvy. Chcete-li hledat uvnitř souborů, prohledejte tuto složku nebo její podsložky.
+  ar: "لا يعرف الفهرس سوى الأسماء. ابحث في هذا المجلد أو مجلداته الفرعية للبحث داخل الملفات."
 filter.type:
   en: Type
   zh-TW: 類型
@@ -835,6 +880,7 @@ filter.type:
   uk: Тип
   sk: Typ
   cs: Typ
+  ar: "النوع"
 filter.size:
   en: Size
   zh-TW: 大小
@@ -853,6 +899,7 @@ filter.size:
   uk: Розмір
   sk: Veľkosť
   cs: Velikost
+  ar: "الحجم"
 filter.date:
   en: Date modified
   zh-TW: 修改日期
@@ -871,6 +918,7 @@ filter.date:
   uk: Дата змінення
   sk: Dátum úpravy
   cs: Datum změny
+  ar: "تاريخ التعديل"
 filter.contents:
   en: Contents
   zh-TW: 內容
@@ -889,6 +937,7 @@ filter.contents:
   uk: Вміст
   sk: Obsah
   cs: Obsah
+  ar: "المحتويات"
 filter.contents_tip:
   en: Search in file contents
   zh-TW: 搜尋檔案內容
@@ -907,6 +956,7 @@ filter.contents_tip:
   uk: Шукати у вмісті файлів
   sk: Hľadať v obsahu súborov
   cs: Hledat v obsahu souborů
+  ar: "البحث في محتويات الملفات"
 filter.contents_unavailable:
   en: "Not available for This PC: the index only knows names"
   zh-TW: "整台電腦無法使用：索引只有檔名"
@@ -925,6 +975,7 @@ filter.contents_unavailable:
   uk: "Недоступно для цього ПК: індекс містить лише імена"
   sk: "Nedostupné pre tento počítač: index pozná iba názvy"
   cs: "Pro tento počítač není k dispozici: index zná pouze názvy"
+  ar: "غير متاح لهذا الكمبيوتر: الفهرس يعرف الأسماء فقط"
 filter.contents_remote:
   en: "Not available on servers: every file would be downloaded"
   zh-TW: "伺服器上無法使用：每個檔案都得先下載"
@@ -943,6 +994,7 @@ filter.contents_remote:
   uk: "Недоступно на серверах: довелося б завантажити кожен файл"
   sk: "Nedostupné na serveroch: bolo by treba stiahnuť každý súbor"
   cs: "Na serverech není k dispozici: bylo by nutné stáhnout každý soubor"
+  ar: "غير متاح على الخوادم: سيتعين تنزيل كل ملف"
 filter.remove:
   en: Remove filter
   zh-TW: 移除篩選
@@ -961,6 +1013,7 @@ filter.remove:
   uk: Вилучити фільтр
   sk: Odstrániť filter
   cs: Odebrat filtr
+  ar: "إزالة عامل التصفية"
 filter.type_folder:
   en: Folders
   zh-TW: 資料夾
@@ -979,6 +1032,7 @@ filter.type_folder:
   uk: Папки
   sk: Priečinky
   cs: Složky
+  ar: "المجلدات"
 filter.type_document:
   en: Documents
   zh-TW: 文件
@@ -997,6 +1051,7 @@ filter.type_document:
   uk: Документи
   sk: Dokumenty
   cs: Dokumenty
+  ar: "المستندات"
 filter.type_image:
   en: Images
   zh-TW: 圖片
@@ -1015,6 +1070,7 @@ filter.type_image:
   uk: Зображення
   sk: Obrázky
   cs: Obrázky
+  ar: "الصور"
 filter.type_audio:
   en: Audio
   zh-TW: 音訊
@@ -1033,6 +1089,7 @@ filter.type_audio:
   uk: Аудіо
   sk: Zvuk
   cs: Zvuk
+  ar: "صوتيات"
 filter.type_video:
   en: Video
   zh-TW: 影片
@@ -1051,6 +1108,7 @@ filter.type_video:
   uk: Відео
   sk: Videá
   cs: Videa
+  ar: "فيديو"
 filter.type_archive:
   en: Archives
   zh-TW: 壓縮檔
@@ -1069,6 +1127,7 @@ filter.type_archive:
   uk: Архіви
   sk: Archívy
   cs: Archivy
+  ar: "أرشيفات"
 filter.type_code:
   en: Code
   zh-TW: 程式碼
@@ -1087,6 +1146,7 @@ filter.type_code:
   uk: Код
   sk: Kód
   cs: Kód
+  ar: "تعليمة برمجية"
 filter.type_app:
   en: Apps
   zh-TW: 應用程式
@@ -1105,6 +1165,7 @@ filter.type_app:
   uk: Застосунки
   sk: Aplikácie
   cs: Aplikace
+  ar: "تطبيقات"
 filter.size_over:
   en: "Over %{size}"
   zh-TW: "大於 %{size}"
@@ -1123,6 +1184,7 @@ filter.size_over:
   uk: Понад %{size}
   sk: Nad %{size}
   cs: Přes %{size}
+  ar: "أكثر من %{size}"
 filter.size_empty:
   en: Empty
   zh-TW: 空白
@@ -1141,6 +1203,7 @@ filter.size_empty:
   uk: Порожні
   sk: Prázdne
   cs: Prázdné
+  ar: "فارغ"
 filter.date_today:
   en: Today
   zh-TW: 今天
@@ -1159,6 +1222,7 @@ filter.date_today:
   uk: Сьогодні
   sk: Dnes
   cs: Dnes
+  ar: "اليوم"
 filter.date_week:
   en: This week
   zh-TW: 本週
@@ -1177,6 +1241,7 @@ filter.date_week:
   uk: Цього тижня
   sk: Tento týždeň
   cs: Tento týden
+  ar: "هذا الأسبوع"
 filter.date_month:
   en: This month
   zh-TW: 本月
@@ -1195,6 +1260,7 @@ filter.date_month:
   uk: Цього місяця
   sk: Tento mesiac
   cs: Tento měsíc
+  ar: "هذا الشهر"
 filter.date_year:
   en: This year
   zh-TW: 今年
@@ -1213,6 +1279,7 @@ filter.date_year:
   uk: Цього року
   sk: Tento rok
   cs: Tento rok
+  ar: "هذا العام"
 filter.section:
   en: Filters
   zh-TW: 篩選條件
@@ -1231,6 +1298,7 @@ filter.section:
   uk: Фільтри
   sk: Filtre
   cs: Filtry
+  ar: "عوامل التصفية"
 filter.clear_all:
   en: Clear filters
   zh-TW: 清除篩選
@@ -1249,6 +1317,7 @@ filter.clear_all:
   uk: Очистити фільтри
   sk: Vymazať filtre
   cs: Vymazat filtry
+  ar: "مسح عوامل التصفية"
 filter.any_type:
   en: Any type
   zh-TW: 所有類型
@@ -1267,6 +1336,7 @@ filter.any_type:
   uk: Будь-який тип
   sk: Ľubovoľný typ
   cs: Libovolný typ
+  ar: "أي نوع"
 filter.any_size:
   en: Any size
   zh-TW: 不限大小
@@ -1285,6 +1355,7 @@ filter.any_size:
   uk: Будь-який розмір
   sk: Ľubovoľná veľkosť
   cs: Libovolná velikost
+  ar: "أي حجم"
 filter.any_date:
   en: Any time
   zh-TW: 不限時間
@@ -1303,6 +1374,7 @@ filter.any_date:
   uk: Будь-коли
   sk: Kedykoľvek
   cs: Kdykoli
+  ar: "أي وقت"
 filter.custom:
   en: "Custom: %{term}"
   zh-TW: "自訂：%{term}"
@@ -1321,6 +1393,7 @@ filter.custom:
   uk: "Власний: %{term}"
   sk: "Vlastné: %{term}"
   cs: "Vlastní: %{term}"
+  ar: "مخصص: %{term}"
 filter.contents_desc:
   en: "Finds text inside files, PDFs and Office documents included, typed after content:"
   zh-TW: "找出檔案裡的文字（含 PDF 和 Office 文件），打在 content: 後面"
@@ -1339,6 +1412,7 @@ filter.contents_desc:
   uk: "Знаходить текст у файлах, зокрема в PDF і документах Office; вводиться після content:"
   sk: "Nájde text v súboroch vrátane súborov PDF a dokumentov balíka Office, zadaný za content:"
   cs: "Najde text uvnitř souborů, včetně PDF a dokumentů Office, zadaný za content:"
+  ar: "يعثر على نص داخل الملفات، بما في ذلك ملفات PDF ومستندات Office، اكتب بعد content:"
 search.content_match:
   en: "Content match: %{line}"
   zh-TW: "內容符合：%{line}"
@@ -1357,6 +1431,7 @@ search.content_match:
   uk: "Збіг у вмісті: %{line}"
   sk: "Zhoda v obsahu: %{line}"
   cs: "Shoda v obsahu: %{line}"
+  ar: "مطابقة المحتوى: %{line}"
 filter.remove_named:
   en: "Remove filter %{name}"
   zh-TW: "移除篩選 %{name}"
@@ -1375,6 +1450,7 @@ filter.remove_named:
   uk: Вилучити фільтр %{name}
   sk: Odstrániť filter %{name}
   cs: Odebrat filtr %{name}
+  ar: "إزالة عامل التصفية %{name}"
 filter.conditions_one:
   en: "1 filter"
   zh-TW: "%{count} 個篩選"
@@ -1393,6 +1469,7 @@ filter.conditions_one:
   uk: 1 фільтр
   sk: 1 filter
   cs: 1 filtr
+  ar: "عامل تصفية واحد"
 filter.conditions_other:
   en: "%{count} filters"
   zh-TW: "%{count} 個篩選"
@@ -1411,6 +1488,83 @@ filter.conditions_other:
   uk: "Фільтри: %{count}"
   sk: "Filtre: %{count}"
   cs: "Filtry: %{count}"
+  ar: "%{count} عوامل تصفية"
+filter.conditions_zero:
+  en: "1 filter"
+  zh-TW: "個篩選"
+  zh-CN: "个筛选"
+  de: "1 Filter"
+  es: "1 filtro"
+  pt-BR: "1 filtro"
+  ja: "フィルター 個"
+  ru: "1 фильтр"
+  fr: "1 filtre"
+  ko: "필터 1개"
+  th: "1 ตัวกรอง"
+  vi: "bộ lọc"
+  it: "1 filtro"
+  pl: "1 filtr"
+  uk: "1 фільтр"
+  sk: "1 filter"
+  cs: "1 filtr"
+  ar: "0 مرشح"
+filter.conditions_two:
+  en: "%{count} filters"
+  zh-TW: "%{count} 個篩選"
+  zh-CN: "%{count} 个筛选"
+  de: "%{count} Filter"
+  es: "%{count} filtros"
+  pt-BR: "%{count} filtros"
+  ja: "フィルター %{count} 個"
+  ru: "Фильтров: %{count}"
+  fr: "%{count} filtres"
+  ko: "필터 %{count}개"
+  th: "%{count} ตัวกรอง"
+  vi: "%{count} bộ lọc"
+  it: "%{count} filtri"
+  pl: "Filtry: %{count}"
+  uk: "Фільтри: %{count}"
+  sk: "Filtre: %{count}"
+  cs: "Filtry: %{count}"
+  ar: "%{count} مرشحان"
+filter.conditions_few:
+  en: "%{count} filters"
+  zh-TW: "%{count} 個篩選"
+  zh-CN: "%{count} 个筛选"
+  de: "%{count} Filter"
+  es: "%{count} filtros"
+  pt-BR: "%{count} filtros"
+  ja: "フィルター %{count} 個"
+  ru: "Фильтров: %{count}"
+  fr: "%{count} filtres"
+  ko: "필터 %{count}개"
+  th: "%{count} ตัวกรอง"
+  vi: "%{count} bộ lọc"
+  it: "%{count} filtri"
+  pl: "Filtry: %{count}"
+  uk: "Фільтри: %{count}"
+  sk: "Filtre: %{count}"
+  cs: "Filtry: %{count}"
+  ar: "%{count} مرشحات"
+filter.conditions_many:
+  en: "%{count} filters"
+  zh-TW: "%{count} 個篩選"
+  zh-CN: "%{count} 个筛选"
+  de: "%{count} Filter"
+  es: "%{count} filtros"
+  pt-BR: "%{count} filtros"
+  ja: "フィルター %{count} 個"
+  ru: "Фильтров: %{count}"
+  fr: "%{count} filtres"
+  ko: "필터 %{count}개"
+  th: "%{count} ตัวกรอง"
+  vi: "%{count} bộ lọc"
+  it: "%{count} filtri"
+  pl: "Filtry: %{count}"
+  uk: "Фільтри: %{count}"
+  sk: "Filtre: %{count}"
+  cs: "Filtry: %{count}"
+  ar: "%{count} مرشحًا"
 view.options:
   en: View options
   zh-TW: 檢視選項
@@ -1429,6 +1583,7 @@ view.options:
   uk: Параметри подання
   sk: Možnosti zobrazenia
   cs: Možnosti zobrazení
+  ar: "خيارات العرض"
 view.sort:
   en: Sort
   zh-TW: 排序
@@ -1447,6 +1602,7 @@ view.sort:
   uk: Сортувати
   sk: Zoradiť
   cs: Řazení
+  ar: "فرز"
 view.layout:
   en: Layout
   zh-TW: 版面配置
@@ -1465,6 +1621,7 @@ view.layout:
   uk: Макет
   sk: Rozloženie
   cs: Rozložení
+  ar: "التخطيط"
 view.icons:
   en: Icons
   zh-TW: 圖示
@@ -1483,6 +1640,7 @@ view.icons:
   uk: Значки
   sk: Ikony
   cs: Ikony
+  ar: "الأيقونات"
 view.icon_size:
   en: Icon size
   zh-TW: 圖示大小
@@ -1501,6 +1659,7 @@ view.icon_size:
   uk: Розмір значків
   sk: Veľkosť ikon
   cs: Velikost ikon
+  ar: "حجم الأيقونة"
 view.icon_px:
   en: "%{px} px"
   zh-TW: "%{px} px"
@@ -1519,6 +1678,7 @@ view.icon_px:
   uk: "%{px} px"
   sk: "%{px} px"
   cs: "%{px} px"
+  ar: "%{px} بكسل"
 # ─── Photo wall (#289)
 view.photos:
   en: "Photos"
@@ -1538,6 +1698,7 @@ view.photos:
   uk: Фотографії
   sk: Fotografie
   cs: Fotografie
+  ar: "الصور"
 view.photo_size:
   en: "Picture size"
   zh-TW: "相片大小"
@@ -1556,6 +1717,7 @@ view.photo_size:
   uk: Розмір фотографій
   sk: Veľkosť obrázkov
   cs: Velikost obrázků
+  ar: "حجم الصورة"
 # ─── List view (#364): small icons and names in columns, scrolled sideways, as File Explorer's
 # "List" (the view switcher, the View menu, Settings' default view).
 view.list:
@@ -1576,6 +1738,7 @@ view.list:
   uk: Список
   sk: Zoznam
   cs: Seznam
+  ar: "قائمة"
 # A month on the photo wall's timeline: %{month} from photos.months.
 photos.month_year:
   en: "%{month} %{year}"
@@ -1595,6 +1758,7 @@ photos.month_year:
   uk: "%{month} %{year}"
   sk: "%{month} %{year}"
   cs: "%{month} %{year}"
+  ar: "%{month} %{year}"
 # A day on the timeline (few pictures): %{month} from photos.months_of.
 photos.day_month_year:
   en: "%{month} %{day}, %{year}"
@@ -1614,6 +1778,7 @@ photos.day_month_year:
   uk: "%{day} %{month} %{year}"
   sk: "%{day}. %{month} %{year}"
   cs: "%{day}. %{month} %{year}"
+  ar: "%{month} %{day}, %{year}"
 # The twelve months, comma-separated, as named alone (with a year).
 photos.months:
   en: "January,February,March,April,May,June,July,August,September,October,November,December"
@@ -1633,6 +1798,7 @@ photos.months:
   uk: Січень,Лютий,Березень,Квітень,Травень,Червень,Липень,Серпень,Вересень,Жовтень,Листопад,Грудень
   sk: Január,Február,Marec,Apríl,Máj,Jún,Júl,August,September,Október,November,December
   cs: Leden,Únor,Březen,Duben,Květen,Červen,Červenec,Srpen,Září,Říjen,Listopad,Prosinec
+  ar: "يناير,فبراير,مارس,أبريل,مايو,يونيو,يوليو,أغسطس,سبتمبر,أكتوبر,نوفمبر,ديسمبر"
 # The twelve months, comma-separated, as named with a day (Russian takes the genitive).
 photos.months_of:
   en: "January,February,March,April,May,June,July,August,September,October,November,December"
@@ -1652,6 +1818,7 @@ photos.months_of:
   uk: січня,лютого,березня,квітня,травня,червня,липня,серпня,вересня,жовтня,листопада,грудня
   sk: januára,februára,marca,apríla,mája,júna,júla,augusta,septembra,októbra,novembra,decembra
   cs: ledna,února,března,dubna,května,června,července,srpna,září,října,listopadu,prosince
+  ar: "يناير,فبراير,مارس,أبريل,مايو,يونيو,يوليو,أغسطس,سبتمبر,أكتوبر,نوفمبر,ديسمبر"
 # The twelve months, short, comma-separated, for the timeline's jump list.
 photos.months_short:
   en: "Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec"
@@ -1671,6 +1838,7 @@ photos.months_short:
   uk: січ,лют,бер,квіт,трав,черв,лип,серп,вер,жовт,лист,груд
   sk: jan,feb,mar,apr,máj,jún,júl,aug,sep,okt,nov,dec
   cs: led,úno,bře,dub,kvě,čvn,čvc,srp,zář,říj,lis,pro
+  ar: "ينا,فبر,مار,أبر,ماي,يون,يول,أغس,سبت,أكت,نوف,ديس"
 photos.undated:
   en: "No date"
   zh-TW: "沒有日期"
@@ -1689,6 +1857,7 @@ photos.undated:
   uk: Без дати
   sk: Bez dátumu
   cs: Bez data
+  ar: "بلا تاريخ"
 photos.jump:
   en: "Go to a month"
   zh-TW: "跳到月份"
@@ -1707,6 +1876,7 @@ photos.jump:
   uk: Перейти до місяця
   sk: Prejsť na mesiac
   cs: Přejít na měsíc
+  ar: "انتقل إلى شهر"
 photos.timeline:
   en: "Timeline"
   zh-TW: "時間軸"
@@ -1725,6 +1895,7 @@ photos.timeline:
   uk: Часова шкала
   sk: Časová os
   cs: Časová osa
+  ar: "الخط الزمني"
 photos.sort_by_date:
   en: "Sort by date for the timeline"
   zh-TW: "依日期排列以顯示時間軸"
@@ -1743,6 +1914,7 @@ photos.sort_by_date:
   uk: Відсортуйте за датою, щоб побачити часову шкалу
   sk: Zoraďte podľa dátumu, aby sa zobrazila časová os
   cs: Seřaďte podle data, aby se zobrazila časová osa
+  ar: "الترتيب حسب التاريخ للخط الزمني"
 view.density:
   en: Density
   zh-TW: 清單密度
@@ -1761,6 +1933,7 @@ view.density:
   uk: Щільність
   sk: Hustota
   cs: Hustota
+  ar: "الكثافة"
 view.tree_desc:
   en: "Click the arrow next to a folder to see its contents here"
   zh-TW: "點資料夾旁的箭頭，直接在下方看內容"
@@ -1779,6 +1952,7 @@ view.tree_desc:
   uk: Клацніть стрілку біля папки, щоб побачити її вміст тут
   sk: Kliknutím na šípku vedľa priečinka tu zobrazíte jeho obsah
   cs: Kliknutím na šipku vedle složky zobrazíte její obsah zde
+  ar: "انقر على السهم بجوار مجلد لعرض محتوياته هنا"
 sel.count:
   en: "%{count} selected"
   zh-TW: 已選取 %{count} 個
@@ -1797,6 +1971,7 @@ sel.count:
   uk: "Вибрано: %{count}"
   sk: "Vybraté: %{count}"
   cs: "Vybráno: %{count}"
+  ar: "تم تحديد %{count}"
 sel.left_out_one:
   en: " (not counting 1 folder)"
   zh-TW: （不含 1 個資料夾）
@@ -1815,6 +1990,7 @@ sel.left_out_one:
   uk: " (крім 1 папки)"
   sk: " (bez 1 priečinka)"
   cs: " (kromě 1 složky)"
+  ar: " (باستثناء مجلد واحد)"
 sel.left_out_other:
   en: " (not counting %{count} folders)"
   zh-TW: （不含 %{count} 個資料夾）
@@ -1833,6 +2009,83 @@ sel.left_out_other:
   uk: " (крім папок: %{count})"
   sk: " (bez priečinkov: %{count})"
   cs: " (kromě složek: %{count})"
+  ar: " (باستثناء %{count} مجلدات)"
+sel.left_out_zero:
+  en: " (not counting 1 folder)"
+  zh-TW: "（不含 1 個資料夾）"
+  zh-CN: "（不含 1 个文件夹）"
+  de: " (ohne 1 Ordner)"
+  es: " (sin contar 1 carpeta)"
+  pt-BR: " (sem contar 1 pasta)"
+  ja: "（1 個のフォルダーを除く）"
+  ru: " (без 1 папки)"
+  fr: " (sans 1 dossier)"
+  ko: " (폴더 1개 제외)"
+  th: " (ไม่รวม 1 โฟลเดอร์)"
+  vi: " (không tính 1 thư mục)"
+  it: " (esclusa 1 cartella)"
+  pl: " (bez 1 folderu)"
+  uk: " (крім 1 папки)"
+  sk: " (bez 1 priečinka)"
+  cs: " (kromě 1 složky)"
+  ar: " (باستثناء 0 مجلد)"
+sel.left_out_two:
+  en: " (not counting %{count} folders)"
+  zh-TW: "（不含 %{count} 個資料夾）"
+  zh-CN: "（不含 %{count} 个文件夹）"
+  de: " (ohne %{count} Ordner)"
+  es: " (sin contar %{count} carpetas)"
+  pt-BR: " (sem contar %{count} pastas)"
+  ja: "（%{count} 個のフォルダーを除く）"
+  ru: " (без папок: %{count})"
+  fr: " (sans %{count} dossiers)"
+  ko: " (폴더 %{count}개 제외)"
+  th: " (ไม่รวม %{count} โฟลเดอร์)"
+  vi: " (không tính %{count} thư mục)"
+  it: " (escluse %{count} cartelle)"
+  pl: " (bez folderów: %{count})"
+  uk: " (крім папок: %{count})"
+  sk: " (bez priečinkov: %{count})"
+  cs: " (kromě složek: %{count})"
+  ar: "%{count}  (باستثناء مجلدين)"
+sel.left_out_few:
+  en: " (not counting %{count} folders)"
+  zh-TW: "（不含 %{count} 個資料夾）"
+  zh-CN: "（不含 %{count} 个文件夹）"
+  de: " (ohne %{count} Ordner)"
+  es: " (sin contar %{count} carpetas)"
+  pt-BR: " (sem contar %{count} pastas)"
+  ja: "（%{count} 個のフォルダーを除く）"
+  ru: " (без папок: %{count})"
+  fr: " (sans %{count} dossiers)"
+  ko: " (폴더 %{count}개 제외)"
+  th: " (ไม่รวม %{count} โฟลเดอร์)"
+  vi: " (không tính %{count} thư mục)"
+  it: " (escluse %{count} cartelle)"
+  pl: " (bez folderów: %{count})"
+  uk: " (крім папок: %{count})"
+  sk: " (bez priečinkov: %{count})"
+  cs: " (kromě složek: %{count})"
+  ar: " (باستثناء %{count} مجلدات)"
+sel.left_out_many:
+  en: " (not counting %{count} folders)"
+  zh-TW: "（不含 %{count} 個資料夾）"
+  zh-CN: "（不含 %{count} 个文件夹）"
+  de: " (ohne %{count} Ordner)"
+  es: " (sin contar %{count} carpetas)"
+  pt-BR: " (sem contar %{count} pastas)"
+  ja: "（%{count} 個のフォルダーを除く）"
+  ru: " (без папок: %{count})"
+  fr: " (sans %{count} dossiers)"
+  ko: " (폴더 %{count}개 제외)"
+  th: " (ไม่รวม %{count} โฟลเดอร์)"
+  vi: " (không tính %{count} thư mục)"
+  it: " (escluse %{count} cartelle)"
+  pl: " (bez folderów: %{count})"
+  uk: " (крім папок: %{count})"
+  sk: " (bez priečinkov: %{count})"
+  cs: " (kromě složek: %{count})"
+  ar: " (باستثناء %{count} مجلدًا)"
 sel.calculate_size:
   en: Calculate size
   zh-TW: 計算大小
@@ -1851,6 +2104,7 @@ sel.calculate_size:
   uk: Обчислити розмір
   sk: Vypočítať veľkosť
   cs: Vypočítat velikost
+  ar: "حساب الحجم"
 sel.calculate:
   en: Calculate
   zh-TW: 計算
@@ -1869,6 +2123,7 @@ sel.calculate:
   uk: Обчислити
   sk: Vypočítať
   cs: Vypočítat
+  ar: "حساب"
 sel.modified:
   en: "Modified %{date}"
   zh-TW: 修改於 %{date}
@@ -1887,6 +2142,7 @@ sel.modified:
   uk: Змінено %{date}
   sk: "Upravené: %{date}"
   cs: "Změněno: %{date}"
+  ar: "عُدّل %{date}"
 sel.created:
   en: "Created %{date}"
   zh-TW: 建立於 %{date}
@@ -1905,6 +2161,7 @@ sel.created:
   uk: Створено %{date}
   sk: "Vytvorené: %{date}"
   cs: "Vytvořeno: %{date}"
+  ar: "تاريخ الإنشاء %{date}"
 sel.copy_to:
   en: Copy to %{name}
   zh-TW: 複製到 %{name}
@@ -1923,6 +2180,7 @@ sel.copy_to:
   uk: "Копіювати до: %{name}"
   sk: "Kopírovať do: %{name}"
   cs: "Kopírovat do: %{name}"
+  ar: "نسخ إلى %{name}"
 sel.move_to:
   en: Move to %{name}
   zh-TW: 移動到 %{name}
@@ -1941,6 +2199,7 @@ sel.move_to:
   uk: "Перемістити до: %{name}"
   sk: "Presunúť do: %{name}"
   cs: "Přesunout do: %{name}"
+  ar: "نقل إلى %{name}"
 sel.open:
   en: Open
   zh-TW: 開啟
@@ -1959,6 +2218,7 @@ sel.open:
   uk: Відкрити
   sk: Otvoriť
   cs: Otevřít
+  ar: "فتح"
 sel.cut:
   en: Cut
   zh-TW: 剪下
@@ -1977,6 +2237,7 @@ sel.cut:
   uk: Вирізати
   sk: Vystrihnúť
   cs: Vyjmout
+  ar: "قص"
 sel.copy:
   en: Copy
   zh-TW: 複製
@@ -1995,6 +2256,7 @@ sel.copy:
   uk: Копіювати
   sk: Kopírovať
   cs: Kopírovat
+  ar: "نسخ"
 sel.rename:
   en: Rename
   zh-TW: 重新命名
@@ -2013,6 +2275,7 @@ sel.rename:
   uk: Перейменувати
   sk: Premenovať
   cs: Přejmenovat
+  ar: "إعادة تسمية"
 sel.more:
   en: More actions
   zh-TW: 更多動作
@@ -2031,6 +2294,7 @@ sel.more:
   uk: Інші дії
   sk: Ďalšie akcie
   cs: Další akce
+  ar: "مزيد من الإجراءات"
 sel.delete:
   en: Delete
   zh-TW: 刪除
@@ -2049,6 +2313,7 @@ sel.delete:
   uk: Видалити
   sk: Odstrániť
   cs: Odstranit
+  ar: "حذف"
 info.matched_one:
   en: "1 match"
   zh-TW: "符合 %{count} 個"
@@ -2067,6 +2332,7 @@ info.matched_one:
   uk: 1 збіг
   sk: 1 zhoda
   cs: 1 shoda
+  ar: "نتيجة واحدة"
 info.matched_other:
   en: "%{count} matches"
   zh-TW: "符合 %{count} 個"
@@ -2085,6 +2351,83 @@ info.matched_other:
   uk: "Збігів: %{count}"
   sk: "Zhody: %{count}"
   cs: "Shody: %{count}"
+  ar: "%{count} نتيجة"
+info.matched_zero:
+  en: "1 match"
+  zh-TW: "符合 個"
+  zh-CN: "匹配 个"
+  de: "1 Treffer"
+  es: "1 coincidencia"
+  pt-BR: "1 resultado"
+  ja: "1 件一致"
+  ru: "1 совпадение"
+  fr: "1 résultat"
+  ko: "1개 일치"
+  th: "ตรงกัน 1 รายการ"
+  vi: "kết quả khớp"
+  it: "1 corrispondenza"
+  pl: "1 dopasowanie"
+  uk: "1 збіг"
+  sk: "1 zhoda"
+  cs: "1 shoda"
+  ar: "0 نتيجة مطابقة"
+info.matched_two:
+  en: "%{count} matches"
+  zh-TW: "符合 %{count} 個"
+  zh-CN: "匹配 %{count} 个"
+  de: "%{count} Treffer"
+  es: "%{count} coincidencias"
+  pt-BR: "%{count} resultados"
+  ja: "%{count} 件一致"
+  ru: "Совпадений: %{count}"
+  fr: "%{count} résultats"
+  ko: "%{count}개 일치"
+  th: "ตรงกัน %{count} รายการ"
+  vi: "%{count} kết quả khớp"
+  it: "%{count} corrispondenze"
+  pl: "Dopasowania: %{count}"
+  uk: "Збігів: %{count}"
+  sk: "Zhody: %{count}"
+  cs: "Shody: %{count}"
+  ar: "%{count} نتيجتان مطابقتان"
+info.matched_few:
+  en: "%{count} matches"
+  zh-TW: "符合 %{count} 個"
+  zh-CN: "匹配 %{count} 个"
+  de: "%{count} Treffer"
+  es: "%{count} coincidencias"
+  pt-BR: "%{count} resultados"
+  ja: "%{count} 件一致"
+  ru: "Совпадений: %{count}"
+  fr: "%{count} résultats"
+  ko: "%{count}개 일치"
+  th: "ตรงกัน %{count} รายการ"
+  vi: "%{count} kết quả khớp"
+  it: "%{count} corrispondenze"
+  pl: "Dopasowania: %{count}"
+  uk: "Збігів: %{count}"
+  sk: "Zhody: %{count}"
+  cs: "Shody: %{count}"
+  ar: "%{count} نتائج مطابقة"
+info.matched_many:
+  en: "%{count} matches"
+  zh-TW: "符合 %{count} 個"
+  zh-CN: "匹配 %{count} 个"
+  de: "%{count} Treffer"
+  es: "%{count} coincidencias"
+  pt-BR: "%{count} resultados"
+  ja: "%{count} 件一致"
+  ru: "Совпадений: %{count}"
+  fr: "%{count} résultats"
+  ko: "%{count}개 일치"
+  th: "ตรงกัน %{count} รายการ"
+  vi: "%{count} kết quả khớp"
+  it: "%{count} corrispondenze"
+  pl: "Dopasowania: %{count}"
+  uk: "Збігів: %{count}"
+  sk: "Zhody: %{count}"
+  cs: "Shody: %{count}"
+  ar: "%{count} نتيجة مطابقة"
 info.showing_first:
   en: " (showing the first %{count})"
   zh-TW: （顯示前 %{count} 個）
@@ -2103,6 +2446,7 @@ info.showing_first:
   uk: " (показано перші: %{count})"
   sk: " (zobrazené prvé: %{count})"
   cs: " (zobrazeno prvních: %{count})"
+  ar: " (عرض أول %{count})"
 info.scanned:
   en: Scanned %{count} items
   zh-TW: 已掃描 %{count} 個項目
@@ -2121,6 +2465,7 @@ info.scanned:
   uk: "Проскановано елементів: %{count}"
   sk: "Skontrolované položky: %{count}"
   cs: "Prohledané položky: %{count}"
+  ar: "تم فحص %{count} عنصرًا"
 info.content_read_one:
   en: "Read 1 file"
   zh-TW: "已讀 %{count} 個檔案"
@@ -2139,6 +2484,7 @@ info.content_read_one:
   uk: Прочитано 1 файл
   sk: Prečítaný 1 súbor
   cs: Přečten 1 soubor
+  ar: "تمت قراءة ملف واحد"
 info.content_read_other:
   en: "Read %{count} files"
   zh-TW: "已讀 %{count} 個檔案"
@@ -2157,6 +2503,83 @@ info.content_read_other:
   uk: "Прочитано файлів: %{count}"
   sk: "Prečítané súbory: %{count}"
   cs: "Přečtené soubory: %{count}"
+  ar: "تمت قراءة %{count} ملفًا"
+info.content_read_zero:
+  en: "Read 1 file"
+  zh-TW: "已讀 個檔案"
+  zh-CN: "已读 个文件"
+  de: "1 Datei gelesen"
+  es: "1 archivo leído"
+  pt-BR: "1 arquivo lido"
+  ja: "1 個のファイルを読み取りました"
+  ru: "Прочитан 1 файл"
+  fr: "1 fichier lu"
+  ko: "파일 1개를 읽었습니다"
+  th: "อ่านแล้ว 1 ไฟล์"
+  vi: "Đã đọc tệp"
+  it: "1 file letto"
+  pl: "Odczytano 1 plik"
+  uk: "Прочитано 1 файл"
+  sk: "Prečítaný 1 súbor"
+  cs: "Přečten 1 soubor"
+  ar: "تمت قراءة 0 ملف"
+info.content_read_two:
+  en: "Read %{count} files"
+  zh-TW: "已讀 %{count} 個檔案"
+  zh-CN: "已读 %{count} 个文件"
+  de: "%{count} Dateien gelesen"
+  es: "%{count} archivos leídos"
+  pt-BR: "%{count} arquivos lidos"
+  ja: "%{count} 個のファイルを読み取りました"
+  ru: "Прочитано файлов: %{count}"
+  fr: "%{count} fichiers lus"
+  ko: "파일 %{count}개를 읽었습니다"
+  th: "อ่านแล้ว %{count} ไฟล์"
+  vi: "Đã đọc %{count} tệp"
+  it: "%{count} file letti"
+  pl: "Odczytane pliki: %{count}"
+  uk: "Прочитано файлів: %{count}"
+  sk: "Prečítané súbory: %{count}"
+  cs: "Přečtené soubory: %{count}"
+  ar: "%{count} تمت قراءة ملفين"
+info.content_read_few:
+  en: "Read %{count} files"
+  zh-TW: "已讀 %{count} 個檔案"
+  zh-CN: "已读 %{count} 个文件"
+  de: "%{count} Dateien gelesen"
+  es: "%{count} archivos leídos"
+  pt-BR: "%{count} arquivos lidos"
+  ja: "%{count} 個のファイルを読み取りました"
+  ru: "Прочитано файлов: %{count}"
+  fr: "%{count} fichiers lus"
+  ko: "파일 %{count}개를 읽었습니다"
+  th: "อ่านแล้ว %{count} ไฟล์"
+  vi: "Đã đọc %{count} tệp"
+  it: "%{count} file letti"
+  pl: "Odczytane pliki: %{count}"
+  uk: "Прочитано файлів: %{count}"
+  sk: "Prečítané súbory: %{count}"
+  cs: "Přečtené soubory: %{count}"
+  ar: "تمت قراءة %{count} ملفات"
+info.content_read_many:
+  en: "Read %{count} files"
+  zh-TW: "已讀 %{count} 個檔案"
+  zh-CN: "已读 %{count} 个文件"
+  de: "%{count} Dateien gelesen"
+  es: "%{count} archivos leídos"
+  pt-BR: "%{count} arquivos lidos"
+  ja: "%{count} 個のファイルを読み取りました"
+  ru: "Прочитано файлов: %{count}"
+  fr: "%{count} fichiers lus"
+  ko: "파일 %{count}개를 읽었습니다"
+  th: "อ่านแล้ว %{count} ไฟล์"
+  vi: "Đã đọc %{count} tệp"
+  it: "%{count} file letti"
+  pl: "Odczytane pliki: %{count}"
+  uk: "Прочитано файлів: %{count}"
+  sk: "Prečítané súbory: %{count}"
+  cs: "Přečtené soubory: %{count}"
+  ar: "تمت قراءة %{count} ملفًا"
 info.content_reading:
   en: "Searching contents… %{read} of %{total} files"
   zh-TW: "搜尋內容中… %{read} / %{total} 個檔案"
@@ -2175,6 +2598,7 @@ info.content_reading:
   uk: "Пошук у вмісті… опрацьовано файлів: %{read} із %{total}"
   sk: Prehľadávanie obsahu… %{read} z %{total} súborov
   cs: Prohledávání obsahu… %{read} z %{total} souborů
+  ar: "جارٍ البحث في المحتويات… تمت قراءة %{read} من أصل %{total} ملف"
 info.searching:
   en: Searching… %{scanned}
   zh-TW: 搜尋中… %{scanned}
@@ -2193,6 +2617,7 @@ info.searching:
   uk: Пошук… %{scanned}
   sk: Vyhľadávanie… %{scanned}
   cs: Hledání… %{scanned}
+  ar: "جارٍ البحث… %{scanned}"
 info.truncated:
   en: "Too many results; narrow the search"
   zh-TW: "結果太多，請縮小範圍"
@@ -2211,6 +2636,7 @@ info.truncated:
   uk: Забагато результатів; звузьте пошук
   sk: Príliš veľa výsledkov; zúžte vyhľadávanie
   cs: Příliš mnoho výsledků; zúžte hledání
+  ar: "عدد كبير جدًا من النتائج؛ ضيّق نطاق البحث"
 info.unreadable_one:
   en: "1 folder couldn't be read"
   zh-TW: "%{count} 個資料夾無法讀取"
@@ -2229,6 +2655,7 @@ info.unreadable_one:
   uk: Не вдалося прочитати 1 папку
   sk: 1 priečinok sa nepodarilo prečítať
   cs: 1 složku se nepodařilo přečíst
+  ar: "تعذرت قراءة مجلد واحد"
 info.unreadable_other:
   en: "%{count} folders couldn't be read"
   zh-TW: "%{count} 個資料夾無法讀取"
@@ -2247,6 +2674,83 @@ info.unreadable_other:
   uk: "Не вдалося прочитати папок: %{count}"
   sk: "Nečitateľné priečinky: %{count}"
   cs: "Složky, které se nepodařilo přečíst: %{count}"
+  ar: "تعذرت قراءة %{count} مجلدات"
+info.unreadable_zero:
+  en: "1 folder couldn't be read"
+  zh-TW: "個資料夾無法讀取"
+  zh-CN: "个文件夹无法读取"
+  de: "1 Ordner konnte nicht gelesen werden"
+  es: "No se pudo leer 1 carpeta"
+  pt-BR: "1 pasta não pôde ser lida"
+  ja: "1 個のフォルダーを読み取れませんでした"
+  ru: "Не удалось прочитать 1 папку"
+  fr: "1 dossier n'a pas pu être lu"
+  ko: "폴더 1개를 읽을 수 없습니다"
+  th: "อ่านโฟลเดอร์ไม่ได้ 1 โฟลเดอร์"
+  vi: "Không thể đọc thư mục"
+  it: "1 cartella non può essere letta"
+  pl: "Nie można odczytać 1 folderu"
+  uk: "Не вдалося прочитати 1 папку"
+  sk: "1 priečinok sa nepodarilo prečítať"
+  cs: "1 složku se nepodařilo přečíst"
+  ar: "تعذّرت قراءة 0 مجلدات"
+info.unreadable_two:
+  en: "%{count} folders couldn't be read"
+  zh-TW: "%{count} 個資料夾無法讀取"
+  zh-CN: "%{count} 个文件夹无法读取"
+  de: "%{count} Ordner konnten nicht gelesen werden"
+  es: "No se pudieron leer %{count} carpetas"
+  pt-BR: "%{count} pastas não puderam ser lidas"
+  ja: "%{count} 個のフォルダーを読み取れませんでした"
+  ru: "Не удалось прочитать папок: %{count}"
+  fr: "%{count} dossiers n'ont pas pu être lus"
+  ko: "폴더 %{count}개를 읽을 수 없습니다"
+  th: "อ่านโฟลเดอร์ไม่ได้ %{count} โฟลเดอร์"
+  vi: "Không thể đọc %{count} thư mục"
+  it: "%{count} cartelle non possono essere lette"
+  pl: "Foldery, których nie można odczytać: %{count}"
+  uk: "Не вдалося прочитати папок: %{count}"
+  sk: "Nečitateľné priečinky: %{count}"
+  cs: "Složky, které se nepodařilo přečíst: %{count}"
+  ar: "%{count} تعذّرت قراءة مجلدين"
+info.unreadable_few:
+  en: "%{count} folders couldn't be read"
+  zh-TW: "%{count} 個資料夾無法讀取"
+  zh-CN: "%{count} 个文件夹无法读取"
+  de: "%{count} Ordner konnten nicht gelesen werden"
+  es: "No se pudieron leer %{count} carpetas"
+  pt-BR: "%{count} pastas não puderam ser lidas"
+  ja: "%{count} 個のフォルダーを読み取れませんでした"
+  ru: "Не удалось прочитать папок: %{count}"
+  fr: "%{count} dossiers n'ont pas pu être lus"
+  ko: "폴더 %{count}개를 읽을 수 없습니다"
+  th: "อ่านโฟลเดอร์ไม่ได้ %{count} โฟลเดอร์"
+  vi: "Không thể đọc %{count} thư mục"
+  it: "%{count} cartelle non possono essere lette"
+  pl: "Foldery, których nie można odczytać: %{count}"
+  uk: "Не вдалося прочитати папок: %{count}"
+  sk: "Nečitateľné priečinky: %{count}"
+  cs: "Složky, které se nepodařilo přečíst: %{count}"
+  ar: "تعذّرت قراءة %{count} مجلدات"
+info.unreadable_many:
+  en: "%{count} folders couldn't be read"
+  zh-TW: "%{count} 個資料夾無法讀取"
+  zh-CN: "%{count} 个文件夹无法读取"
+  de: "%{count} Ordner konnten nicht gelesen werden"
+  es: "No se pudieron leer %{count} carpetas"
+  pt-BR: "%{count} pastas não puderam ser lidas"
+  ja: "%{count} 個のフォルダーを読み取れませんでした"
+  ru: "Не удалось прочитать папок: %{count}"
+  fr: "%{count} dossiers n'ont pas pu être lus"
+  ko: "폴더 %{count}개를 읽을 수 없습니다"
+  th: "อ่านโฟลเดอร์ไม่ได้ %{count} โฟลเดอร์"
+  vi: "Không thể đọc %{count} thư mục"
+  it: "%{count} cartelle non possono essere lette"
+  pl: "Foldery, których nie można odczytać: %{count}"
+  uk: "Не вдалося прочитати папок: %{count}"
+  sk: "Nečitateľné priečinky: %{count}"
+  cs: "Složky, které se nepodařilo přečíst: %{count}"
+  ar: "تعذّرت قراءة %{count} مجلدًا"
 info.filtered:
   en: "%{shown} of %{total} items match"
   zh-TW: 符合 %{shown} 個，共 %{total} 個項目
@@ -2265,6 +2769,7 @@ info.filtered:
   uk: "Відповідає фільтру: %{shown} із %{total}"
   sk: "Zodpovedajúce položky: %{shown} z %{total}"
   cs: "Odpovídající položky: %{shown} z %{total}"
+  ar: "تطابق %{shown} من أصل %{total} عنصرًا"
 info.items_one:
   en: "1 item"
   zh-TW: "%{count} 個項目"
@@ -2283,6 +2788,7 @@ info.items_one:
   uk: 1 елемент
   sk: 1 položka
   cs: 1 položka
+  ar: "عنصر واحد"
 info.items_other:
   en: "%{count} items"
   zh-TW: "%{count} 個項目"
@@ -2301,6 +2807,83 @@ info.items_other:
   uk: "Елементи: %{count}"
   sk: "Položky: %{count}"
   cs: "Položky: %{count}"
+  ar: "‏%{count} عناصر"
+info.items_zero:
+  en: "1 item"
+  zh-TW: "個項目"
+  zh-CN: "个项目"
+  de: "1 Element"
+  es: "1 elemento"
+  pt-BR: "1 item"
+  ja: "1 個の項目"
+  ru: "1 элемент"
+  fr: "1 élément"
+  ko: "1개 항목"
+  th: "1 รายการ"
+  vi: "mục"
+  it: "1 elemento"
+  pl: "1 element"
+  uk: "1 елемент"
+  sk: "1 položka"
+  cs: "1 položka"
+  ar: "0 عناصر"
+info.items_two:
+  en: "%{count} items"
+  zh-TW: "%{count} 個項目"
+  zh-CN: "%{count} 个项目"
+  de: "%{count} Elemente"
+  es: "%{count} elementos"
+  pt-BR: "%{count} itens"
+  ja: "%{count} 個の項目"
+  ru: "Элементов: %{count}"
+  fr: "%{count} éléments"
+  ko: "%{count}개 항목"
+  th: "%{count} รายการ"
+  vi: "%{count} mục"
+  it: "%{count} elementi"
+  pl: "Elementy: %{count}"
+  uk: "Елементи: %{count}"
+  sk: "Položky: %{count}"
+  cs: "Položky: %{count}"
+  ar: "%{count} عنصران"
+info.items_few:
+  en: "%{count} items"
+  zh-TW: "%{count} 個項目"
+  zh-CN: "%{count} 个项目"
+  de: "%{count} Elemente"
+  es: "%{count} elementos"
+  pt-BR: "%{count} itens"
+  ja: "%{count} 個の項目"
+  ru: "Элементов: %{count}"
+  fr: "%{count} éléments"
+  ko: "%{count}개 항목"
+  th: "%{count} รายการ"
+  vi: "%{count} mục"
+  it: "%{count} elementi"
+  pl: "Elementy: %{count}"
+  uk: "Елементи: %{count}"
+  sk: "Položky: %{count}"
+  cs: "Položky: %{count}"
+  ar: "%{count} عناصر"
+info.items_many:
+  en: "%{count} items"
+  zh-TW: "%{count} 個項目"
+  zh-CN: "%{count} 个项目"
+  de: "%{count} Elemente"
+  es: "%{count} elementos"
+  pt-BR: "%{count} itens"
+  ja: "%{count} 個の項目"
+  ru: "Элементов: %{count}"
+  fr: "%{count} éléments"
+  ko: "%{count}개 항목"
+  th: "%{count} รายการ"
+  vi: "%{count} mục"
+  it: "%{count} elementi"
+  pl: "Elementy: %{count}"
+  uk: "Елементи: %{count}"
+  sk: "Položky: %{count}"
+  cs: "Položky: %{count}"
+  ar: "%{count} عنصرًا"
 time.today:
   en: "Today %{time}"
   zh-TW: 今天 %{time}
@@ -2319,6 +2902,7 @@ time.today:
   uk: Сьогодні, %{time}
   sk: Dnes %{time}
   cs: Dnes %{time}
+  ar: "اليوم %{time}"
 time.yesterday:
   en: "Yesterday %{time}"
   zh-TW: 昨天 %{time}
@@ -2337,6 +2921,7 @@ time.yesterday:
   uk: Учора, %{time}
   sk: Včera %{time}
   cs: Včera %{time}
+  ar: "أمس %{time}"
 time.this_year:
   en: "%{month}/%{day}"
   zh-TW: "%{month} 月 %{day} 日"
@@ -2355,6 +2940,7 @@ time.this_year:
   uk: "%{day}.%{month}"
   sk: "%{day}. %{month}."
   cs: "%{day}. %{month}"
+  ar: "%{month}/%{day}"
 time.date:
   en: "%{year}/%{month}/%{day}"
   zh-TW: "%{year}/%{month}/%{day}"
@@ -2373,6 +2959,7 @@ time.date:
   uk: "%{day}.%{month}.%{year}"
   sk: "%{day}. %{month}. %{year}"
   cs: "%{day}. %{month}. %{year}"
+  ar: "%{year}/%{month}/%{day}"
 path.edit_tip:
   en: Click to type a path
   zh-TW: 按一下以輸入路徑
@@ -2391,6 +2978,7 @@ path.edit_tip:
   uk: Клацніть, щоб ввести шлях
   sk: Kliknutím zadáte cestu
   cs: Kliknutím zadáte cestu
+  ar: "انقر لكتابة مسار"
 path.no_folders:
   en: No folders
   zh-TW: 沒有資料夾
@@ -2409,6 +2997,7 @@ path.no_folders:
   uk: Немає папок
   sk: Žiadne priečinky
   cs: Žádné složky
+  ar: "لا توجد مجلدات"
 path.history:
   en: Recent locations
   zh-TW: 最近的位置
@@ -2427,6 +3016,7 @@ path.history:
   uk: Недавні розташування
   sk: Nedávne umiestnenia
   cs: Nedávná umístění
+  ar: "المواقع الأخيرة"
 path.no_history:
   en: No recent locations
   zh-TW: 沒有最近的位置
@@ -2445,6 +3035,7 @@ path.no_history:
   uk: Немає недавніх розташувань
   sk: Žiadne nedávne umiestnenia
   cs: Žádná nedávná umístění
+  ar: "لا توجد مواقع أخيرة"
 path.suggest_hint:
   en: "↑↓ choose · Tab complete · Enter go"
   zh-TW: ↑↓ 選擇 · Tab 補完 · Enter 前往
@@ -2463,6 +3054,7 @@ path.suggest_hint:
   uk: "↑↓ вибір · Tab — доповнити · Enter — перейти"
   sk: "↑↓ vybrať · Tab dokončiť · Enter prejsť"
   cs: "↑↓ výběr · Tab doplnit · Enter přejít"
+  ar: "↑↓ للاختيار · Tab للإكمال · Enter للانتقال"
 group.today:
   en: Today
   zh-TW: 今天
@@ -2481,6 +3073,7 @@ group.today:
   uk: Сьогодні
   sk: Dnes
   cs: Dnes
+  ar: "اليوم"
 group.yesterday:
   en: Yesterday
   zh-TW: 昨天
@@ -2499,6 +3092,7 @@ group.yesterday:
   uk: Учора
   sk: Včera
   cs: Včera
+  ar: "أمس"
 group.this_week:
   en: Earlier this week
   zh-TW: 本週稍早
@@ -2517,6 +3111,7 @@ group.this_week:
   uk: Раніше цього тижня
   sk: Skôr tento týždeň
   cs: Dříve tento týden
+  ar: "في وقت سابق من هذا الأسبوع"
 group.last_week:
   en: Last week
   zh-TW: 上週
@@ -2535,6 +3130,7 @@ group.last_week:
   uk: Минулого тижня
   sk: Minulý týždeň
   cs: Minulý týden
+  ar: "الأسبوع الماضي"
 group.this_month:
   en: Earlier this month
   zh-TW: 本月稍早
@@ -2553,6 +3149,7 @@ group.this_month:
   uk: Раніше цього місяця
   sk: Skôr tento mesiac
   cs: Dříve tento měsíc
+  ar: "في وقت سابق من هذا الشهر"
 group.last_month:
   en: Last month
   zh-TW: 上個月
@@ -2571,6 +3168,7 @@ group.last_month:
   uk: Минулого місяця
   sk: Minulý mesiac
   cs: Minulý měsíc
+  ar: "الشهر الماضي"
 group.this_year:
   en: Earlier this year
   zh-TW: 今年稍早
@@ -2589,6 +3187,7 @@ group.this_year:
   uk: Раніше цього року
   sk: Skôr tento rok
   cs: Dříve letos
+  ar: "في وقت سابق من هذا العام"
 group.year:
   en: "%{year}"
   zh-TW: "%{year} 年"
@@ -2607,6 +3206,7 @@ group.year:
   uk: "%{year}"
   sk: "%{year}"
   cs: "%{year}"
+  ar: "%{year}"
 group.future:
   en: In the future
   zh-TW: 未來
@@ -2625,6 +3225,7 @@ group.future:
   uk: У майбутньому
   sk: V budúcnosti
   cs: V budoucnosti
+  ar: "في المستقبل"
 group.unknown:
   en: Unknown
   zh-TW: 不明
@@ -2643,6 +3244,7 @@ group.unknown:
   uk: Невідомо
   sk: Neznáme
   cs: Neznámé
+  ar: "غير معروف"
 group.other:
   en: Other
   zh-TW: 其他
@@ -2661,6 +3263,7 @@ group.other:
   uk: Other
   sk: Iné
   cs: Ostatní
+  ar: "أخرى"
 group.no_extension:
   en: No extension
   zh-TW: 沒有副檔名
@@ -2679,6 +3282,7 @@ group.no_extension:
   uk: Без розширення
   sk: Bez prípony
   cs: Bez přípony
+  ar: "بلا امتداد"
 group.no_attributes:
   en: No attributes
   zh-TW: 沒有屬性
@@ -2697,6 +3301,7 @@ group.no_attributes:
   uk: Без атрибутів
   sk: Bez atribútov
   cs: Bez atributů
+  ar: "بلا سمات"
 group.size_empty:
   en: Empty (0 KB)
   zh-TW: 空的（0 KB）
@@ -2715,6 +3320,7 @@ group.size_empty:
   uk: Порожній (0 КБ)
   sk: Prázdne (0 KB)
   cs: Prázdné (0 KB)
+  ar: "فارغ (0 KB)"
 group.size_tiny:
   en: Tiny (0 – 16 KB)
   zh-TW: 極小（0 – 16 KB）
@@ -2733,6 +3339,7 @@ group.size_tiny:
   uk: Крихітний (0 – 16 КБ)
   sk: Drobné (0 – 16 KB)
   cs: Drobné (0 – 16 KB)
+  ar: "ضئيل (0 – 16 KB)"
 group.size_small:
   en: Small (16 KB – 1 MB)
   zh-TW: 小（16 KB – 1 MB）
@@ -2751,6 +3358,7 @@ group.size_small:
   uk: Малий (16 КБ – 1 МБ)
   sk: Malé (16 KB – 1 MB)
   cs: Malé (16 KB – 1 MB)
+  ar: "صغير (16 KB – 1 MB)"
 group.size_medium:
   en: Medium (1 – 128 MB)
   zh-TW: 中（1 – 128 MB）
@@ -2769,6 +3377,7 @@ group.size_medium:
   uk: Середній (1 – 128 МБ)
   sk: Stredné (1 – 128 MB)
   cs: Střední (1 – 128 MB)
+  ar: "متوسط (1 – 128 MB)"
 group.size_large:
   en: Large (128 MB – 1 GB)
   zh-TW: 大（128 MB – 1 GB）
@@ -2787,6 +3396,7 @@ group.size_large:
   uk: Великий (128 МБ – 1 ГБ)
   sk: Veľké (128 MB – 1 GB)
   cs: Velké (128 MB – 1 GB)
+  ar: "كبير (128 MB – 1 GB)"
 group.size_huge:
   en: Huge (1 – 4 GB)
   zh-TW: 非常大（1 – 4 GB）
@@ -2805,6 +3415,7 @@ group.size_huge:
   uk: Величезний (1 – 4 ГБ)
   sk: Obrovské (1 – 4 GB)
   cs: Obrovské (1 – 4 GB)
+  ar: "ضخم (1 – 4 GB)"
 group.size_gigantic:
   en: Gigantic (> 4 GB)
   zh-TW: 巨大（超過 4 GB）
@@ -2823,6 +3434,7 @@ group.size_gigantic:
   uk: Гігантський (> 4 ГБ)
   sk: Gigantické (> 4 GB)
   cs: Gigantické (> 4 GB)
+  ar: "هائل (> 4 GB)"
 key.with:
   en: "%{label} (%{shortcut})"
   zh-TW: "%{label}（%{shortcut}）"
@@ -2841,6 +3453,7 @@ key.with:
   uk: "%{label} (%{shortcut})"
   sk: "%{label} (%{shortcut})"
   cs: "%{label} (%{shortcut})"
+  ar: "%{label} (%{shortcut})"
 info.hidden:
   en: "%{count} hidden (%{shortcut} to show)"
   zh-TW: 另有 %{count} 個隱藏（%{shortcut} 顯示）
@@ -2859,6 +3472,7 @@ info.hidden:
   uk: "Приховано: %{count} (%{shortcut} — показати)"
   sk: "Skryté: %{count} (%{shortcut} – zobraziť)"
   cs: "Skryto: %{count} (%{shortcut} pro zobrazení)"
+  ar: "‏%{count} مخفي (%{shortcut} للإظهار)"
 info.hidden_short:
   en: "%{count} hidden"
   zh-TW: "%{count} 個隱藏"
@@ -2877,6 +3491,7 @@ info.hidden_short:
   uk: "Приховано: %{count}"
   sk: "Skryté: %{count}"
   cs: "Skryto: %{count}"
+  ar: "‏%{count} مخفي"
 info.size_files:
   en: "%{size} in files"
   zh-TW: "檔案共 %{size}"
@@ -2895,6 +3510,7 @@ info.size_files:
   uk: "У файлах: %{size}"
   sk: "%{size} v súboroch"
   cs: "%{size} v souborech"
+  ar: "‏%{size} في الملفات"
 info.size_total:
   en: "%{size} with subfolders"
   zh-TW: "含子資料夾共 %{size}"
@@ -2913,6 +3529,7 @@ info.size_total:
   uk: "З вкладеними папками: %{size}"
   sk: "%{size} s podpriečinkami"
   cs: "%{size} s podsložkami"
+  ar: "‏%{size} مع المجلدات الفرعية"
 info.size_show:
   en: Show the folder's size
   zh-TW: 顯示資料夾大小
@@ -2931,6 +3548,7 @@ info.size_show:
   uk: Показувати розмір папки
   sk: Zobraziť veľkosť priečinka
   cs: Zobrazit velikost složky
+  ar: "إظهار حجم المجلد"
 info.size_hide:
   en: Hide the folder's size
   zh-TW: 隱藏資料夾大小
@@ -2949,6 +3567,7 @@ info.size_hide:
   uk: Не показувати розмір папки
   sk: Skryť veľkosť priečinka
   cs: Skrýt velikost složky
+  ar: "إخفاء حجم المجلد"
 info.loading:
   en: Loading…
   zh-TW: 載入中…
@@ -2967,6 +3586,7 @@ info.loading:
   uk: Завантаження…
   sk: Načítava sa…
   cs: Načítání…
+  ar: "جارٍ التحميل…"
 # A phone or other portable device answers nothing while Windows' driver reads all of it again
 # (`explorer/held_up.rs`).
 info.device_rereading:
@@ -2987,6 +3607,7 @@ info.device_rereading:
   uk: Windows повторно зчитує пристрій, це може тривати кілька хвилин
   sk: Windows znova číta zariadenie, čo môže trvať niekoľko minút
   cs: Windows znovu čte zařízení, což může trvat několik minut
+  ar: "يعيد Windows قراءة الجهاز، وقد يستغرق ذلك بضع دقائق"
 # ─── List
 col.name:
   en: Name
@@ -3006,6 +3627,7 @@ col.name:
   uk: Ім’я
   sk: Názov
   cs: Název
+  ar: "الاسم"
 col.location:
   en: Location
   zh-TW: 位置
@@ -3024,6 +3646,7 @@ col.location:
   uk: Розташування
   sk: Umiestnenie
   cs: Umístění
+  ar: "الموقع"
 col.created:
   en: Date created
   zh-TW: 建立日期
@@ -3042,6 +3665,7 @@ col.created:
   uk: Дата створення
   sk: Dátum vytvorenia
   cs: Datum vytvoření
+  ar: "تاريخ الإنشاء"
 col.modified:
   en: Date modified
   zh-TW: 修改日期
@@ -3060,6 +3684,7 @@ col.modified:
   uk: Дата змінення
   sk: Dátum úpravy
   cs: Datum změny
+  ar: "تاريخ التعديل"
 col.type:
   en: Type
   zh-TW: 類型
@@ -3078,6 +3703,7 @@ col.type:
   uk: Тип
   sk: Typ
   cs: Typ
+  ar: "النوع"
 col.size:
   en: Size
   zh-TW: 大小
@@ -3096,6 +3722,7 @@ col.size:
   uk: Розмір
   sk: Veľkosť
   cs: Velikost
+  ar: "الحجم"
 col.extension:
   en: Extension
   zh-TW: 副檔名
@@ -3114,6 +3741,7 @@ col.extension:
   uk: Розширення
   sk: Prípona
   cs: Přípona
+  ar: "الامتداد"
 col.attributes:
   en: Attributes
   zh-TW: 屬性
@@ -3132,6 +3760,7 @@ col.attributes:
   uk: "Атрибути:"
   sk: Atribúty
   cs: Atributy
+  ar: "السمات"
 # The same column on Linux, where it shows the Unix permissions (rwxr-xr-x).
 col.permissions:
   en: Permissions
@@ -3151,6 +3780,7 @@ col.permissions:
   uk: Дозволи
   sk: Oprávnenia
   cs: Oprávnění
+  ar: "الأذونات"
 col.link_target:
   en: Link target
   zh-TW: 連結目標
@@ -3169,6 +3799,7 @@ col.link_target:
   uk: Ціль посилання
   sk: Cieľ prepojenia
   cs: Cíl odkazu
+  ar: "هدف الرابط"
 col.dimensions:
   en: Dimensions
   zh-TW: 影像尺寸
@@ -3187,6 +3818,7 @@ col.dimensions:
   uk: Розміри
   sk: Rozmery
   cs: Rozměry
+  ar: "الأبعاد"
 col.packed:
   en: Compressed size
   zh-TW: 壓縮後大小
@@ -3205,6 +3837,7 @@ col.packed:
   uk: Стиснутий розмір
   sk: Komprimovaná veľkosť
   cs: Komprimovaná velikost
+  ar: "الحجم بعد الضغط"
 col.ratio:
   en: Ratio
   zh-TW: 比例
@@ -3223,6 +3856,7 @@ col.ratio:
   uk: Ступінь стиснення
   sk: Pomer
   cs: Poměr
+  ar: "النسبة"
 ctx.extract:
   en: Extract
   zh-TW: 解壓縮
@@ -3241,6 +3875,7 @@ ctx.extract:
   uk: Видобути
   sk: Extrahovať
   cs: Extrahovat
+  ar: "استخراج"
 props.method:
   en: Compression method
   zh-TW: 壓縮方法
@@ -3259,6 +3894,7 @@ props.method:
   uk: Метод стиснення
   sk: Metóda kompresie
   cs: Metoda komprese
+  ar: "طريقة الضغط"
 archive.locked:
   en: Needs the password
   zh-TW: 需要密碼
@@ -3277,6 +3913,7 @@ archive.locked:
   uk: Потрібен пароль
   sk: Vyžaduje heslo
   cs: Vyžaduje heslo
+  ar: "يتطلب كلمة المرور"
 col.sort_hint:
   en: "Shift+click to also sort by this"
   zh-TW: "Shift+按一下：同時依此排序"
@@ -3295,6 +3932,7 @@ col.sort_hint:
   uk: Shift+клацання — також сортувати за цим стовпцем
   sk: "Shift+kliknutie: zoradiť aj podľa tohto stĺpca"
   cs: "Shift+kliknutí: řadit také podle tohoto sloupce"
+  ar: "انقر مع الضغط على Shift للفرز حسب هذا أيضًا"
 list.here:
   en: (this folder)
   zh-TW: "（這個資料夾）"
@@ -3313,6 +3951,7 @@ list.here:
   uk: "(ця папка)"
   sk: "(tento priečinok)"
   cs: "(tato složka)"
+  ar: "(هذا المجلد)"
 list.search_prompt:
   en: "Type a name to search this folder and its subfolders"
   zh-TW: "輸入名稱搜尋這個資料夾與子資料夾"
@@ -3331,6 +3970,7 @@ list.search_prompt:
   uk: Введіть ім’я для пошуку в цій папці та її вкладених папках
   sk: Zadajte názov na vyhľadávanie v tomto priečinku a jeho podpriečinkoch
   cs: Zadejte název pro hledání v této složce a jejích podsložkách
+  ar: "اكتب اسمًا للبحث في هذا المجلد ومجلداته الفرعية"
 list.search_in_prompt:
   en: "Type a name to search %{name} and its subfolders"
   zh-TW: "輸入名稱搜尋 %{name} 與子資料夾"
@@ -3349,6 +3989,7 @@ list.search_in_prompt:
   uk: Введіть ім’я для пошуку в «%{name}» і його вкладених папках
   sk: "Zadajte názov na vyhľadávanie v: „%{name}“ a jeho podpriečinkoch"
   cs: "Zadejte název pro hledání v: „%{name}“ a jeho podsložkách"
+  ar: "اكتب اسمًا للبحث في %{name} ومجلداته الفرعية"
 list.no_match:
   en: No matching items
   zh-TW: 沒有符合的項目
@@ -3367,6 +4008,7 @@ list.no_match:
   uk: Немає відповідних елементів
   sk: Žiadne zodpovedajúce položky
   cs: Žádné odpovídající položky
+  ar: "لا توجد عناصر مطابقة"
 # The folder searched couldn't be listed at all: gone, not connected, or refused.
 list.search_failed:
   en: "Couldn't search “%{name}”"
@@ -3386,6 +4028,7 @@ list.search_failed:
   uk: "Не вдалося виконати пошук у «%{name}»"
   sk: "Nepodarilo sa prehľadať „%{name}“"
   cs: "Nelze prohledat „%{name}“"
+  ar: "تعذّر البحث عن “%{name}”"
 list.search_failed_hint:
   en: "The folder was moved or deleted, its drive or server isn't connected, or you don't have access to it"
   zh-TW: "資料夾已移動或刪除、所在的磁碟機或伺服器沒有連線，或你沒有存取權限"
@@ -3404,6 +4047,7 @@ list.search_failed_hint:
   uk: "Папку переміщено або видалено, її диск чи сервер не підключено, або у вас немає до неї доступу"
   sk: "Priečinok bol presunutý alebo odstránený, jeho jednotka alebo server nie je pripojený, alebo k nemu nemáte prístup"
   cs: "Složka byla přesunuta nebo odstraněna, její jednotka nebo server není připojen, nebo k ní nemáte přístup"
+  ar: "تم نقل المجلد أو حذفه، أو أن محرك الأقراص أو الخادم غير متصل، أو ليس لديك إذن بالوصول إليه"
 list.similar:
   en: Similar results
   zh-TW: 相近結果
@@ -3422,6 +4066,7 @@ list.similar:
   uk: Схожі результати
   sk: Podobné výsledky
   cs: Podobné výsledky
+  ar: "نتائج مشابهة"
 list.similar_only:
   en: No exact matches; showing similar results
   zh-TW: 沒有完全符合的項目，改為顯示相近結果
@@ -3440,6 +4085,7 @@ list.similar_only:
   uk: Точних збігів немає; показано схожі результати
   sk: Žiadne presné zhody; zobrazené sú podobné výsledky
   cs: Žádné přesné shody; zobrazeny podobné výsledky
+  ar: "لا توجد تطابقات تامة؛ يتم عرض نتائج مشابهة"
 list.searching:
   en: Searching…
   zh-TW: 搜尋中…
@@ -3458,6 +4104,7 @@ list.searching:
   uk: Пошук…
   sk: Vyhľadávanie…
   cs: Hledání…
+  ar: "جارٍ البحث…"
 list.searching_contents:
   en: Searching file contents…
   zh-TW: 正在搜尋檔案內容…
@@ -3476,6 +4123,7 @@ list.searching_contents:
   uk: Пошук у вмісті файлів…
   sk: Prehľadávanie obsahu súborov…
   cs: Hledání v obsahu souborů…
+  ar: "جارٍ البحث في محتويات الملفات…"
 list.no_filter_match:
   en: No items match the filter
   zh-TW: 沒有符合篩選的項目
@@ -3494,6 +4142,7 @@ list.no_filter_match:
   uk: Жоден елемент не відповідає фільтру
   sk: Filtru nezodpovedá žiadna položka
   cs: Filtru neodpovídá žádná položka
+  ar: "لا توجد عناصر تطابق عامل التصفية"
 list.no_filter_hint:
   en: Press Esc to clear the filter
   zh-TW: 按 Esc 清除篩選
@@ -3512,6 +4161,7 @@ list.no_filter_hint:
   uk: Натисніть Esc, щоб очистити фільтр
   sk: Filter vymažete stlačením klávesu Esc
   cs: Filtr vymažete stisknutím Esc
+  ar: "اضغط على Esc لمسح عامل التصفية"
 list.empty:
   en: This folder is empty
   zh-TW: 這個資料夾是空的
@@ -3530,6 +4180,7 @@ list.empty:
   uk: Ця папка порожня
   sk: Tento priečinok je prázdny
   cs: Tato složka je prázdná
+  ar: "هذا المجلد فارغ"
 list.blank_disc:
   en: This disc is blank
   zh-TW: 這張光碟是空白的
@@ -3548,6 +4199,7 @@ list.blank_disc:
   uk: Цей диск порожній
   sk: Tento disk je prázdny
   cs: Tento disk je prázdný
+  ar: "هذا القرص فارغ"
 list.blank_disc_hint:
   en: Arke can't burn discs yet.
   zh-TW: Arke 還不能燒錄光碟。
@@ -3566,6 +4218,7 @@ list.blank_disc_hint:
   uk: Arke поки що не вміє записувати диски.
   sk: Arke zatiaľ nevie napaľovať disky.
   cs: Arke zatím neumí vypalovat disky.
+  ar: "لا يستطيع Arke نسخ الأقراص بعد"
 list.burn_in_explorer:
   en: Burn with File Explorer
   zh-TW: 用檔案總管燒錄
@@ -3584,6 +4237,7 @@ list.burn_in_explorer:
   uk: Записати у Провіднику
   sk: Napáliť v Prieskumníkovi
   cs: Vypálit v Průzkumníku souborů
+  ar: "النسخ باستخدام مستكشف الملفات"
 list.no_shares:
   en: No shared folders
   zh-TW: 沒有共用資料夾
@@ -3602,6 +4256,7 @@ list.no_shares:
   uk: Немає спільних папок
   sk: Žiadne zdieľané priečinky
   cs: Žádné sdílené složky
+  ar: "لا توجد مجلدات مشتركة"
 list.empty_archive:
   en: This archive is empty
   zh-TW: 這個壓縮檔是空的
@@ -3620,6 +4275,7 @@ list.empty_archive:
   uk: Цей архів порожній
   sk: Tento archív je prázdny
   cs: Tento archiv je prázdný
+  ar: "هذا الأرشيف فارغ"
 list.archive_left_out:
   en: It only has links, or items whose names are unsafe to extract
   zh-TW: 裡面只有連結，或名稱解壓縮時不安全的項目
@@ -3638,6 +4294,7 @@ list.archive_left_out:
   uk: У ньому лише посилання або елементи, імена яких небезпечно видобувати
   sk: Obsahuje iba prepojenia alebo položky, ktorých názvy je nebezpečné extrahovať
   cs: Obsahuje pouze odkazy nebo položky, jejichž názvy není bezpečné extrahovat
+  ar: "يحتوي فقط على روابط أو عناصر ذات أسماء غير آمنة للاستخراج"
 list.empty_hint:
   en: "Drag files here, or press %{shortcut} for a new folder"
   zh-TW: "把檔案拖進來，或按 %{shortcut} 新增資料夾"
@@ -3656,6 +4313,7 @@ list.empty_hint:
   uk: Перетягніть сюди файли або натисніть %{shortcut}, щоб створити папку
   sk: Presuňte sem súbory alebo stlačením %{shortcut} vytvorte nový priečinok
   cs: Přetáhněte sem soubory nebo stisknutím %{shortcut} vytvořte novou složku
+  ar: "اسحب الملفات إلى هنا، أو اضغط %{shortcut} لإنشاء مجلد جديد"
 list.empty_drop:
   en: Drag files here
   zh-TW: 把檔案拖進來
@@ -3674,6 +4332,7 @@ list.empty_drop:
   uk: Перетягніть сюди файли
   sk: Presuňte sem súbory
   cs: Přetáhněte sem soubory
+  ar: "اسحب الملفات إلى هنا"
 list.failed_title:
   en: "Couldn't open “%{name}”"
   zh-TW: 無法開啟「%{name}」
@@ -3692,6 +4351,7 @@ list.failed_title:
   uk: Не вдалося відкрити «%{name}»
   sk: Nepodarilo sa otvoriť „%{name}“
   cs: Nelze otevřít „%{name}“
+  ar: "تعذّر فتح “%{name}”"
 # Under why a folder couldn't be opened, in a tab that came back with a search.
 list.search_waits:
   en: "The search for “%{query}” runs once the folder opens"
@@ -3711,6 +4371,7 @@ list.search_waits:
   uk: "Пошук «%{query}» почнеться, коли папка відкриється"
   sk: "Vyhľadávanie „%{query}“ sa spustí po otvorení priečinka"
   cs: "Hledání „%{query}“ se spustí po otevření složky"
+  ar: "سيبدأ البحث عن “%{query}” بمجرد فتح المجلد"
 list.failed_edit:
   en: Edit path
   zh-TW: 修改路徑
@@ -3729,6 +4390,7 @@ list.failed_edit:
   uk: Редагувати шлях
   sk: Upraviť cestu
   cs: Upravit cestu
+  ar: "تعديل المسار"
 # A folder whose permissions refuse the user: adds the user to them for good, after the system's
 # permission prompt, as File Explorer's Continue does (#1085). Also the error toast's button.
 list.get_access:
@@ -3749,6 +4411,7 @@ list.get_access:
   uk: Отримати постійний доступ…
   sk: Získať trvalý prístup…
   cs: Získat trvalý přístup…
+  ar: "الحصول على صلاحية الوصول بشكل دائم…"
 list.access_title:
   en: "You need permission to open “%{name}”"
   zh-TW: 需要權限才能開啟「%{name}」
@@ -3767,6 +4430,7 @@ list.access_title:
   uk: Щоб відкрити «%{name}», потрібен дозвіл
   sk: Na otvorenie „%{name}“ potrebujete oprávnenie
   cs: K otevření „%{name}“ potřebujete oprávnění
+  ar: "تحتاج إلى إذن لفتح “%{name}”"
 list.access_continue:
   en: Continue
   zh-TW: 繼續
@@ -3785,6 +4449,7 @@ list.access_continue:
   uk: Продовжити
   sk: Pokračovať
   cs: Pokračovat
+  ar: "متابعة"
 list.access_body:
   en: "You don't have access to this folder yet. Continue to get access to it permanently; Windows asks for administrator approval first."
   zh-TW: 你目前沒有這個資料夾的存取權限。按「繼續」可以永久取得存取權，Windows 會先要求系統管理員確認。
@@ -3803,6 +4468,7 @@ list.access_body:
   uk: У вас поки що немає доступу до цієї папки. Натисніть «Продовжити», щоб отримати постійний доступ; спершу Windows попросить підтвердження адміністратора.
   sk: K tomuto priečinku zatiaľ nemáte prístup. Výberom možnosti Pokračovať ho získate natrvalo; Windows najprv požiada o schválenie správcom.
   cs: K této složce zatím nemáte přístup. Volbou Pokračovat k ní získáte trvalý přístup; Windows nejprve požádá o schválení správce.
+  ar: "لا تملك حق الوصول إلى هذا المجلد بعد. تابع للحصول على حق الوصول إليه بشكل دائم؛ سيطلب Windows موافقة المسؤول أولاً."
 list.cannot_show:
   en: This location can't be shown
   zh-TW: 無法顯示這個位置
@@ -3821,6 +4487,7 @@ list.cannot_show:
   uk: Не вдалося показати це розташування
   sk: Toto umiestnenie sa nedá zobraziť
   cs: Toto umístění nelze zobrazit
+  ar: "يتعذر عرض هذا الموقع"
 preview.encoding:
   en: Encoding
   zh-TW: 編碼
@@ -3839,6 +4506,7 @@ preview.encoding:
   uk: Кодування
   sk: Kódovanie
   cs: Kódování
+  ar: "الترميز"
 preview.encoding_legacy:
   en: System default (ANSI)
   zh-TW: 系統預設（Big5 等）
@@ -3857,6 +4525,7 @@ preview.encoding_legacy:
   uk: Системна (ANSI)
   sk: Predvolené systémové (ANSI)
   cs: Výchozí v systému (ANSI)
+  ar: "الافتراضي للنظام (ANSI)"
 preview.archive_summary:
   en: "%{files}, %{dirs} · %{size} unpacked"
   zh-TW: "%{files}、%{dirs} · 解開後 %{size}"
@@ -3875,6 +4544,7 @@ preview.archive_summary:
   uk: "%{files}, %{dirs} · розпаковано: %{size}"
   sk: "%{files}, %{dirs} · %{size} po rozbalení"
   cs: "%{files}, %{dirs} · %{size} po rozbalení"
+  ar: "%{files}، %{dirs} · %{size} بعد فك الضغط"
 preview.archive_partial:
   en: " (first part only)"
   zh-TW: "（只讀取了開頭部分）"
@@ -3893,6 +4563,7 @@ preview.archive_partial:
   uk: " (лише початок)"
   sk: " (iba prvá časť)"
   cs: " (pouze první část)"
+  ar: " (الجزء الأول فقط)"
 preview.more_unknown:
   en: More items not shown
   zh-TW: 還有更多項目沒有列出
@@ -3911,6 +4582,7 @@ preview.more_unknown:
   uk: Інші елементи не показано
   sk: Ďalšie položky sa nezobrazujú
   cs: Další položky nejsou zobrazeny
+  ar: "عناصر إضافية غير معروضة"
 preview.taken:
   en: Taken
   zh-TW: 拍攝時間
@@ -3929,6 +4601,7 @@ preview.taken:
   uk: Дата зйомки
   sk: Zhotovené
   cs: Pořízeno
+  ar: "التاريخ"
 preview.camera:
   en: Camera
   zh-TW: 相機
@@ -3947,6 +4620,7 @@ preview.camera:
   uk: Камера
   sk: Fotoaparát
   cs: Fotoaparát
+  ar: "الكاميرا"
 preview.lens:
   en: Lens
   zh-TW: 鏡頭
@@ -3965,6 +4639,7 @@ preview.lens:
   uk: Об’єктив
   sk: Objektív
   cs: Objektiv
+  ar: "العدسة"
 preview.exposure:
   en: Exposure
   zh-TW: 曝光
@@ -3983,6 +4658,7 @@ preview.exposure:
   uk: Експозиція
   sk: Expozícia
   cs: Expozice
+  ar: "التعريض"
 preview.range:
   en: "%{from} – %{to}"
   zh-TW: "%{from} ～ %{to}"
@@ -4001,6 +4677,7 @@ preview.range:
   uk: "%{from} – %{to}"
   sk: "%{from} – %{to}"
   cs: "%{from} – %{to}"
+  ar: "%{from} – %{to}"
 preview.selected_one:
   en: "1 item selected"
   zh-TW: "已選取 %{count} 項"
@@ -4019,6 +4696,7 @@ preview.selected_one:
   uk: Вибрано 1 елемент
   sk: Vybratá 1 položka
   cs: Vybrána 1 položka
+  ar: "عنصر واحد محدد"
 preview.selected_other:
   en: "%{count} items selected"
   zh-TW: "已選取 %{count} 項"
@@ -4037,6 +4715,83 @@ preview.selected_other:
   uk: "Вибрано елементів: %{count}"
   sk: "Vybraté položky: %{count}"
   cs: "Vybrané položky: %{count}"
+  ar: "تم تحديد %{count} عناصر"
+preview.selected_zero:
+  en: "1 item selected"
+  zh-TW: "已選取 項"
+  zh-CN: "已选择 项"
+  de: "1 Element ausgewählt"
+  es: "1 elemento seleccionado"
+  pt-BR: "1 item selecionado"
+  ja: "1 個の項目を選択"
+  ru: "Выбран 1 элемент"
+  fr: "1 élément sélectionné"
+  ko: "항목 1개 선택됨"
+  th: "เลือก 1 รายการ"
+  vi: "Đã chọn mục"
+  it: "1 elemento selezionato"
+  pl: "Zaznaczono 1 element"
+  uk: "Вибрано 1 елемент"
+  sk: "Vybratá 1 položka"
+  cs: "Vybrána 1 položka"
+  ar: "تم تحديد 0 عناصر"
+preview.selected_two:
+  en: "%{count} items selected"
+  zh-TW: "已選取 %{count} 項"
+  zh-CN: "已选择 %{count} 项"
+  de: "%{count} Elemente ausgewählt"
+  es: "%{count} elementos seleccionados"
+  pt-BR: "%{count} itens selecionados"
+  ja: "%{count} 個の項目を選択"
+  ru: "Выбрано элементов: %{count}"
+  fr: "%{count} éléments sélectionnés"
+  ko: "항목 %{count}개 선택됨"
+  th: "เลือก %{count} รายการ"
+  vi: "Đã chọn %{count} mục"
+  it: "%{count} elementi selezionati"
+  pl: "Zaznaczone elementy: %{count}"
+  uk: "Вибрано елементів: %{count}"
+  sk: "Vybraté položky: %{count}"
+  cs: "Vybrané položky: %{count}"
+  ar: "%{count} تم تحديد عنصرين"
+preview.selected_few:
+  en: "%{count} items selected"
+  zh-TW: "已選取 %{count} 項"
+  zh-CN: "已选择 %{count} 项"
+  de: "%{count} Elemente ausgewählt"
+  es: "%{count} elementos seleccionados"
+  pt-BR: "%{count} itens selecionados"
+  ja: "%{count} 個の項目を選択"
+  ru: "Выбрано элементов: %{count}"
+  fr: "%{count} éléments sélectionnés"
+  ko: "항목 %{count}개 선택됨"
+  th: "เลือก %{count} รายการ"
+  vi: "Đã chọn %{count} mục"
+  it: "%{count} elementi selezionati"
+  pl: "Zaznaczone elementy: %{count}"
+  uk: "Вибрано елементів: %{count}"
+  sk: "Vybraté položky: %{count}"
+  cs: "Vybrané položky: %{count}"
+  ar: "تم تحديد %{count} عناصر"
+preview.selected_many:
+  en: "%{count} items selected"
+  zh-TW: "已選取 %{count} 項"
+  zh-CN: "已选择 %{count} 项"
+  de: "%{count} Elemente ausgewählt"
+  es: "%{count} elementos seleccionados"
+  pt-BR: "%{count} itens selecionados"
+  ja: "%{count} 個の項目を選択"
+  ru: "Выбрано элементов: %{count}"
+  fr: "%{count} éléments sélectionnés"
+  ko: "항목 %{count}개 선택됨"
+  th: "เลือก %{count} รายการ"
+  vi: "Đã chọn %{count} mục"
+  it: "%{count} elementi selezionati"
+  pl: "Zaznaczone elementy: %{count}"
+  uk: "Вибрано елементів: %{count}"
+  sk: "Vybraté položky: %{count}"
+  cs: "Vybrané položky: %{count}"
+  ar: "تم تحديد %{count} عنصرًا"
 preview.selected_parts:
   en: "%{files}, %{dirs}"
   zh-TW: "%{files}、%{dirs}"
@@ -4055,6 +4810,7 @@ preview.selected_parts:
   uk: "%{files}, %{dirs}"
   sk: "%{files}, %{dirs}"
   cs: "%{files}, %{dirs}"
+  ar: "%{files}، %{dirs}"
 preview.files_only_one:
   en: "1 file"
   zh-TW: "%{count} 個檔案"
@@ -4073,6 +4829,7 @@ preview.files_only_one:
   uk: 1 файл
   sk: 1 súbor
   cs: 1 soubor
+  ar: "ملف واحد"
 preview.files_only_other:
   en: "%{count} files"
   zh-TW: "%{count} 個檔案"
@@ -4091,6 +4848,83 @@ preview.files_only_other:
   uk: "Файли: %{count}"
   sk: "Súbory: %{count}"
   cs: "Soubory: %{count}"
+  ar: "%{count} ملفات"
+preview.files_only_zero:
+  en: "1 file"
+  zh-TW: "個檔案"
+  zh-CN: "个文件"
+  de: "1 Datei"
+  es: "1 archivo"
+  pt-BR: "1 arquivo"
+  ja: "1 個のファイル"
+  ru: "1 файл"
+  fr: "1 fichier"
+  ko: "파일 1개"
+  th: "1 ไฟล์"
+  vi: "tệp"
+  it: "1 file"
+  pl: "1 plik"
+  uk: "1 файл"
+  sk: "1 súbor"
+  cs: "1 soubor"
+  ar: "0 ملف"
+preview.files_only_two:
+  en: "%{count} files"
+  zh-TW: "%{count} 個檔案"
+  zh-CN: "%{count} 个文件"
+  de: "%{count} Dateien"
+  es: "%{count} archivos"
+  pt-BR: "%{count} arquivos"
+  ja: "%{count} 個のファイル"
+  ru: "Файлов: %{count}"
+  fr: "%{count} fichiers"
+  ko: "파일 %{count}개"
+  th: "%{count} ไฟล์"
+  vi: "%{count} tệp"
+  it: "%{count} file"
+  pl: "Pliki: %{count}"
+  uk: "Файли: %{count}"
+  sk: "Súbory: %{count}"
+  cs: "Soubory: %{count}"
+  ar: "%{count} ملفان"
+preview.files_only_few:
+  en: "%{count} files"
+  zh-TW: "%{count} 個檔案"
+  zh-CN: "%{count} 个文件"
+  de: "%{count} Dateien"
+  es: "%{count} archivos"
+  pt-BR: "%{count} arquivos"
+  ja: "%{count} 個のファイル"
+  ru: "Файлов: %{count}"
+  fr: "%{count} fichiers"
+  ko: "파일 %{count}개"
+  th: "%{count} ไฟล์"
+  vi: "%{count} tệp"
+  it: "%{count} file"
+  pl: "Pliki: %{count}"
+  uk: "Файли: %{count}"
+  sk: "Súbory: %{count}"
+  cs: "Soubory: %{count}"
+  ar: "%{count} ملفات"
+preview.files_only_many:
+  en: "%{count} files"
+  zh-TW: "%{count} 個檔案"
+  zh-CN: "%{count} 个文件"
+  de: "%{count} Dateien"
+  es: "%{count} archivos"
+  pt-BR: "%{count} arquivos"
+  ja: "%{count} 個のファイル"
+  ru: "Файлов: %{count}"
+  fr: "%{count} fichiers"
+  ko: "파일 %{count}개"
+  th: "%{count} ไฟล์"
+  vi: "%{count} tệp"
+  it: "%{count} file"
+  pl: "Pliki: %{count}"
+  uk: "Файли: %{count}"
+  sk: "Súbory: %{count}"
+  cs: "Soubory: %{count}"
+  ar: "%{count} ملفًا"
 preview.dirs_only_one:
   en: "1 folder"
   zh-TW: "%{count} 個資料夾"
@@ -4109,6 +4943,7 @@ preview.dirs_only_one:
   uk: 1 папка
   sk: 1 priečinok
   cs: 1 složka
+  ar: "مجلد واحد"
 preview.dirs_only_other:
   en: "%{count} folders"
   zh-TW: "%{count} 個資料夾"
@@ -4127,6 +4962,83 @@ preview.dirs_only_other:
   uk: "Папки: %{count}"
   sk: "Priečinky: %{count}"
   cs: "Složky: %{count}"
+  ar: "%{count} مجلدات"
+preview.dirs_only_zero:
+  en: "1 folder"
+  zh-TW: "個資料夾"
+  zh-CN: "个文件夹"
+  de: "1 Ordner"
+  es: "1 carpeta"
+  pt-BR: "1 pasta"
+  ja: "1 個のフォルダー"
+  ru: "1 папка"
+  fr: "1 dossier"
+  ko: "폴더 1개"
+  th: "1 โฟลเดอร์"
+  vi: "thư mục"
+  it: "1 cartella"
+  pl: "1 folder"
+  uk: "1 папка"
+  sk: "1 priečinok"
+  cs: "1 složka"
+  ar: "0 مجلدات"
+preview.dirs_only_two:
+  en: "%{count} folders"
+  zh-TW: "%{count} 個資料夾"
+  zh-CN: "%{count} 个文件夹"
+  de: "%{count} Ordner"
+  es: "%{count} carpetas"
+  pt-BR: "%{count} pastas"
+  ja: "%{count} 個のフォルダー"
+  ru: "Папок: %{count}"
+  fr: "%{count} dossiers"
+  ko: "폴더 %{count}개"
+  th: "%{count} โฟลเดอร์"
+  vi: "%{count} thư mục"
+  it: "%{count} cartelle"
+  pl: "Foldery: %{count}"
+  uk: "Папки: %{count}"
+  sk: "Priečinky: %{count}"
+  cs: "Složky: %{count}"
+  ar: "%{count} مجلدان"
+preview.dirs_only_few:
+  en: "%{count} folders"
+  zh-TW: "%{count} 個資料夾"
+  zh-CN: "%{count} 个文件夹"
+  de: "%{count} Ordner"
+  es: "%{count} carpetas"
+  pt-BR: "%{count} pastas"
+  ja: "%{count} 個のフォルダー"
+  ru: "Папок: %{count}"
+  fr: "%{count} dossiers"
+  ko: "폴더 %{count}개"
+  th: "%{count} โฟลเดอร์"
+  vi: "%{count} thư mục"
+  it: "%{count} cartelle"
+  pl: "Foldery: %{count}"
+  uk: "Папки: %{count}"
+  sk: "Priečinky: %{count}"
+  cs: "Složky: %{count}"
+  ar: "%{count} مجلدات"
+preview.dirs_only_many:
+  en: "%{count} folders"
+  zh-TW: "%{count} 個資料夾"
+  zh-CN: "%{count} 个文件夹"
+  de: "%{count} Ordner"
+  es: "%{count} carpetas"
+  pt-BR: "%{count} pastas"
+  ja: "%{count} 個のフォルダー"
+  ru: "Папок: %{count}"
+  fr: "%{count} dossiers"
+  ko: "폴더 %{count}개"
+  th: "%{count} โฟลเดอร์"
+  vi: "%{count} thư mục"
+  it: "%{count} cartelle"
+  pl: "Foldery: %{count}"
+  uk: "Папки: %{count}"
+  sk: "Priečinky: %{count}"
+  cs: "Složky: %{count}"
+  ar: "%{count} مجلدًا"
 preview.total_size:
   en: Total size
   zh-TW: 總大小
@@ -4145,6 +5057,7 @@ preview.total_size:
   uk: Загальний розмір
   sk: Celková veľkosť
   cs: Celková velikost
+  ar: "الحجم الإجمالي"
 preview.modified_range:
   en: Modified
   zh-TW: 修改日期
@@ -4163,6 +5076,7 @@ preview.modified_range:
   uk: Змінено
   sk: Upravené
   cs: Změněno
+  ar: "تاريخ التعديل"
 preview.by_type:
   en: By type
   zh-TW: 類型
@@ -4181,6 +5095,7 @@ preview.by_type:
   uk: За типом
   sk: Podľa typu
   cs: Podle typu
+  ar: "حسب النوع"
 preview.other_types:
   en: "Other types: %{count}"
   zh-TW: 其他類型 %{count} 項
@@ -4199,6 +5114,7 @@ preview.other_types:
   uk: "Інші типи: %{count}"
   sk: "Iné typy: %{count}"
   cs: "Další typy: %{count}"
+  ar: "أنواع أخرى: %{count}"
 preview.too_many:
   en: Too many to summarize
   zh-TW: "項目太多，只顯示數量"
@@ -4217,6 +5133,7 @@ preview.too_many:
   uk: Забагато для підсумку
   sk: Príliš veľa na zhrnutie
   cs: Příliš mnoho pro shrnutí
+  ar: "عدد كبير جدًا لتلخيصه"
 preview.more_items:
   en: "%{count} more"
   zh-TW: 還有 %{count} 項
@@ -4235,6 +5152,7 @@ preview.more_items:
   uk: "Ще: %{count}"
   sk: "Ďalšie: %{count}"
   cs: "Dalších: %{count}"
+  ar: "%{count} أخرى"
 search.index_network_total_one:
   en: "Network: 1 item"
   zh-TW: "網路位置 %{count} 項"
@@ -4253,6 +5171,7 @@ search.index_network_total_one:
   uk: "Мережа: 1 елемент"
   sk: "Sieť: 1 položka"
   cs: "Síť: 1 položka"
+  ar: "الشبكة: عنصر واحد"
 search.index_network_total_other:
   en: "Network: %{count} items"
   zh-TW: "網路位置 %{count} 項"
@@ -4271,6 +5190,83 @@ search.index_network_total_other:
   uk: "Мережа, елементи: %{count}"
   sk: "Sieť: položky: %{count}"
   cs: "Síť: položky: %{count}"
+  ar: "الشبكة: %{count} عناصر"
+search.index_network_total_zero:
+  en: "Network: 1 item"
+  zh-TW: "網路位置 項"
+  zh-CN: "网络位置 项"
+  de: "Netzwerk: 1 Element"
+  es: "Red: 1 elemento"
+  pt-BR: "Rede: 1 item"
+  ja: "ネットワーク: 1 個の項目"
+  ru: "Сеть: 1 элемент"
+  fr: "Réseau : 1 élément"
+  ko: "네트워크: 항목 1개"
+  th: "เครือข่าย: 1 รายการ"
+  vi: "Mạng: mục"
+  it: "Rete: 1 elemento"
+  pl: "Sieć: 1 element"
+  uk: "Мережа: 1 елемент"
+  sk: "Sieť: 1 položka"
+  cs: "Síť: 1 položka"
+  ar: "الشبكة: 0 عناصر"
+search.index_network_total_two:
+  en: "Network: %{count} items"
+  zh-TW: "網路位置 %{count} 項"
+  zh-CN: "网络位置 %{count} 项"
+  de: "Netzwerk: %{count} Elemente"
+  es: "Red: %{count} elementos"
+  pt-BR: "Rede: %{count} itens"
+  ja: "ネットワーク: %{count} 個の項目"
+  ru: "Сеть: элементов — %{count}"
+  fr: "Réseau : %{count} éléments"
+  ko: "네트워크: 항목 %{count}개"
+  th: "เครือข่าย: %{count} รายการ"
+  vi: "Mạng: %{count} mục"
+  it: "Rete: %{count} elementi"
+  pl: "Sieć: elementy: %{count}"
+  uk: "Мережа, елементи: %{count}"
+  sk: "Sieť: položky: %{count}"
+  cs: "Síť: položky: %{count}"
+  ar: "%{count} الشبكة: عنصران"
+search.index_network_total_few:
+  en: "Network: %{count} items"
+  zh-TW: "網路位置 %{count} 項"
+  zh-CN: "网络位置 %{count} 项"
+  de: "Netzwerk: %{count} Elemente"
+  es: "Red: %{count} elementos"
+  pt-BR: "Rede: %{count} itens"
+  ja: "ネットワーク: %{count} 個の項目"
+  ru: "Сеть: элементов — %{count}"
+  fr: "Réseau : %{count} éléments"
+  ko: "네트워크: 항목 %{count}개"
+  th: "เครือข่าย: %{count} รายการ"
+  vi: "Mạng: %{count} mục"
+  it: "Rete: %{count} elementi"
+  pl: "Sieć: elementy: %{count}"
+  uk: "Мережа, елементи: %{count}"
+  sk: "Sieť: položky: %{count}"
+  cs: "Síť: položky: %{count}"
+  ar: "الشبكة: %{count} عناصر"
+search.index_network_total_many:
+  en: "Network: %{count} items"
+  zh-TW: "網路位置 %{count} 項"
+  zh-CN: "网络位置 %{count} 项"
+  de: "Netzwerk: %{count} Elemente"
+  es: "Red: %{count} elementos"
+  pt-BR: "Rede: %{count} itens"
+  ja: "ネットワーク: %{count} 個の項目"
+  ru: "Сеть: элементов — %{count}"
+  fr: "Réseau : %{count} éléments"
+  ko: "네트워크: 항목 %{count}개"
+  th: "เครือข่าย: %{count} รายการ"
+  vi: "Mạng: %{count} mục"
+  it: "Rete: %{count} elementi"
+  pl: "Sieć: elementy: %{count}"
+  uk: "Мережа, елементи: %{count}"
+  sk: "Sieť: položky: %{count}"
+  cs: "Síť: položky: %{count}"
+  ar: "الشبكة: %{count} عنصرًا"
 search.index_network_items_one:
   en: "1 item indexed"
   zh-TW: "已建立索引 %{count} 項"
@@ -4289,6 +5285,7 @@ search.index_network_items_one:
   uk: Проіндексовано 1 елемент
   sk: Indexovaná 1 položka
   cs: Indexována 1 položka
+  ar: "تمت فهرسة عنصر واحد"
 search.index_network_items_other:
   en: "%{count} items indexed"
   zh-TW: "已建立索引 %{count} 項"
@@ -4307,6 +5304,83 @@ search.index_network_items_other:
   uk: "Проіндексовано елементів: %{count}"
   sk: "Indexované položky: %{count}"
   cs: "Indexované položky: %{count}"
+  ar: "تمت فهرسة %{count} عناصر"
+search.index_network_items_zero:
+  en: "1 item indexed"
+  zh-TW: "已建立索引 項"
+  zh-CN: "已建立索引 项"
+  de: "1 Element indiziert"
+  es: "1 elemento indexado"
+  pt-BR: "1 item indexado"
+  ja: "1 個の項目をインデックス化済み"
+  ru: "Проиндексирован 1 элемент"
+  fr: "1 élément indexé"
+  ko: "항목 1개 인덱싱됨"
+  th: "จัดทำดัชนี 1 รายการแล้ว"
+  vi: "Đã lập chỉ mục mục"
+  it: "1 elemento indicizzato"
+  pl: "Zaindeksowano 1 element"
+  uk: "Проіндексовано 1 елемент"
+  sk: "Indexovaná 1 položka"
+  cs: "Indexována 1 položka"
+  ar: "تمت فهرسة 0 عناصر"
+search.index_network_items_two:
+  en: "%{count} items indexed"
+  zh-TW: "已建立索引 %{count} 項"
+  zh-CN: "已建立索引 %{count} 项"
+  de: "%{count} Elemente indiziert"
+  es: "%{count} elementos indexados"
+  pt-BR: "%{count} itens indexados"
+  ja: "%{count} 個の項目をインデックス化済み"
+  ru: "Проиндексировано элементов: %{count}"
+  fr: "%{count} éléments indexés"
+  ko: "항목 %{count}개 인덱싱됨"
+  th: "จัดทำดัชนี %{count} รายการแล้ว"
+  vi: "Đã lập chỉ mục %{count} mục"
+  it: "%{count} elementi indicizzati"
+  pl: "Zaindeksowane elementy: %{count}"
+  uk: "Проіндексовано елементів: %{count}"
+  sk: "Indexované položky: %{count}"
+  cs: "Indexované položky: %{count}"
+  ar: "%{count} تمت فهرسة عنصرين"
+search.index_network_items_few:
+  en: "%{count} items indexed"
+  zh-TW: "已建立索引 %{count} 項"
+  zh-CN: "已建立索引 %{count} 项"
+  de: "%{count} Elemente indiziert"
+  es: "%{count} elementos indexados"
+  pt-BR: "%{count} itens indexados"
+  ja: "%{count} 個の項目をインデックス化済み"
+  ru: "Проиндексировано элементов: %{count}"
+  fr: "%{count} éléments indexés"
+  ko: "항목 %{count}개 인덱싱됨"
+  th: "จัดทำดัชนี %{count} รายการแล้ว"
+  vi: "Đã lập chỉ mục %{count} mục"
+  it: "%{count} elementi indicizzati"
+  pl: "Zaindeksowane elementy: %{count}"
+  uk: "Проіндексовано елементів: %{count}"
+  sk: "Indexované položky: %{count}"
+  cs: "Indexované položky: %{count}"
+  ar: "تمت فهرسة %{count} عناصر"
+search.index_network_items_many:
+  en: "%{count} items indexed"
+  zh-TW: "已建立索引 %{count} 項"
+  zh-CN: "已建立索引 %{count} 项"
+  de: "%{count} Elemente indiziert"
+  es: "%{count} elementos indexados"
+  pt-BR: "%{count} itens indexados"
+  ja: "%{count} 個の項目をインデックス化済み"
+  ru: "Проиндексировано элементов: %{count}"
+  fr: "%{count} éléments indexés"
+  ko: "항목 %{count}개 인덱싱됨"
+  th: "จัดทำดัชนี %{count} รายการแล้ว"
+  vi: "Đã lập chỉ mục %{count} mục"
+  it: "%{count} elementi indicizzati"
+  pl: "Zaindeksowane elementy: %{count}"
+  uk: "Проіндексовано елементів: %{count}"
+  sk: "Indexované položky: %{count}"
+  cs: "Indexované položky: %{count}"
+  ar: "تمت فهرسة %{count} عنصرًا"
 search.index_network_building:
   en: Indexing…
   zh-TW: 建立索引中…
@@ -4325,6 +5399,7 @@ search.index_network_building:
   uk: Індексування…
   sk: Indexovanie…
   cs: Indexování…
+  ar: "جارٍ الفهرسة…"
 search.index_network_offline:
   en: " (%{count} offline, showing the last results)"
   zh-TW: "（%{count} 個無法連線，顯示上次的結果）"
@@ -4343,6 +5418,7 @@ search.index_network_offline:
   uk: " (недоступно: %{count}, показано останні результати)"
   sk: " (offline: %{count}, zobrazené posledné výsledky)"
   cs: " (offline: %{count}, zobrazeny poslední výsledky)"
+  ar: " (%{count} غير متصل، مع عرض النتائج الأخيرة)"
 search.index_network_unreachable:
   en: " (offline, showing the last results)"
   zh-TW: "（無法連線，顯示上次的結果）"
@@ -4361,6 +5437,7 @@ search.index_network_unreachable:
   uk: " (офлайн, показано останні результати)"
   sk: " (offline, zobrazené posledné výsledky)"
   cs: " (offline, zobrazeny poslední výsledky)"
+  ar: " (غير متصل، تُعرض النتائج الأخيرة)"
 search.index_waiting:
   en: " · Low on resources, updating later"
   zh-TW: " · 系統資源不足，稍後再更新"
@@ -4379,6 +5456,7 @@ search.index_waiting:
   uk: " · Мало ресурсів, оновлення пізніше"
   sk: " · Nedostatok zdrojov, aktualizácia neskôr"
   cs: " · Nedostatek prostředků, aktualizace proběhne později"
+  ar: " · الموارد منخفضة، سيُحدَّث لاحقًا"
 search.index_partial:
   en: " · Too many folders to follow them all; the rest updates daily"
   zh-TW: " · 資料夾太多，無法全部即時追蹤；其餘每天更新"
@@ -4397,6 +5475,7 @@ search.index_partial:
   uk: " · Забагато папок, щоб стежити за всіма; решта оновлюється щодня"
   sk: " · Príliš veľa priečinkov na sledovanie všetkých; zvyšok sa aktualizuje denne"
   cs: " · Příliš mnoho složek ke sledování všech; ostatní se aktualizují denně"
+  ar: " · عدد المجلدات كبير جدًا لتتبّعها كلها؛ يُحدَّث الباقي يوميًا"
 search.index_network_large:
   en: "Very large: consider adding only the folders you use"
   zh-TW: "項目很多，建議只加入常用的資料夾"
@@ -4415,6 +5494,7 @@ search.index_network_large:
   uk: "Дуже великий: додайте лише папки, якими користуєтеся"
   sk: "Veľmi veľké: zvážte pridanie iba priečinkov, ktoré používate"
   cs: "Velmi rozsáhlé: zvažte přidání pouze složek, které používáte"
+  ar: "كبير جدًا: فكّر في إضافة المجلدات التي تستخدمها فقط"
 search.index_network_dormant:
   en: last results; updates after you open it
   zh-TW: "上次的結果，開啟後才更新"
@@ -4433,6 +5513,7 @@ search.index_network_dormant:
   uk: останні результати; оновлюється після відкриття
   sk: posledné výsledky; aktualizuje sa po otvorení
   cs: poslední výsledky; aktualizace po otevření
+  ar: "النتائج الأخيرة؛ يُحدَّث بعد فتحه"
 search.index_network_waiting:
   en: "Indexed after you open it once"
   zh-TW: "開啟過一次後才建立索引"
@@ -4451,6 +5532,7 @@ search.index_network_waiting:
   uk: Індексується після першого відкриття
   sk: Zaindexuje sa po jednorazovom otvorení
   cs: Indexováno po jednom otevření
+  ar: "تتم فهرسته بعد فتحه مرة واحدة"
 props.items_one:
   en: "%{count} item"
   zh-TW: "%{count} 個項目"
@@ -4469,6 +5551,7 @@ props.items_one:
   uk: "%{count} елемент"
   sk: "%{count} položka"
   cs: "%{count} položka"
+  ar: "%{count} عنصر"
 props.items_other:
   en: "%{count} items"
   zh-TW: "%{count} 個項目"
@@ -4487,6 +5570,83 @@ props.items_other:
   uk: "Елементи: %{count}"
   sk: "Položky: %{count}"
   cs: "Položky: %{count}"
+  ar: "%{count} عنصر"
+props.items_zero:
+  en: "%{count} item"
+  zh-TW: "%{count} 個項目"
+  zh-CN: "%{count} 个项目"
+  de: "%{count} Element"
+  es: "%{count} elemento"
+  pt-BR: "%{count} item"
+  ja: "%{count} 個の項目"
+  ru: "%{count} элемент"
+  fr: "%{count} élément"
+  ko: "항목 %{count}개"
+  th: "%{count} รายการ"
+  vi: "%{count} mục"
+  it: "%{count} elemento"
+  pl: "%{count} element"
+  uk: "%{count} елемент"
+  sk: "%{count} položka"
+  cs: "%{count} položka"
+  ar: "%{count} عناصر"
+props.items_two:
+  en: "%{count} items"
+  zh-TW: "%{count} 個項目"
+  zh-CN: "%{count} 个项目"
+  de: "%{count} Elemente"
+  es: "%{count} elementos"
+  pt-BR: "%{count} itens"
+  ja: "%{count} 個の項目"
+  ru: "Элементов: %{count}"
+  fr: "%{count} éléments"
+  ko: "항목 %{count}개"
+  th: "%{count} รายการ"
+  vi: "%{count} mục"
+  it: "%{count} elementi"
+  pl: "Elementy: %{count}"
+  uk: "Елементи: %{count}"
+  sk: "Položky: %{count}"
+  cs: "Položky: %{count}"
+  ar: "%{count} عنصران"
+props.items_few:
+  en: "%{count} items"
+  zh-TW: "%{count} 個項目"
+  zh-CN: "%{count} 个项目"
+  de: "%{count} Elemente"
+  es: "%{count} elementos"
+  pt-BR: "%{count} itens"
+  ja: "%{count} 個の項目"
+  ru: "Элементов: %{count}"
+  fr: "%{count} éléments"
+  ko: "항목 %{count}개"
+  th: "%{count} รายการ"
+  vi: "%{count} mục"
+  it: "%{count} elementi"
+  pl: "Elementy: %{count}"
+  uk: "Елементи: %{count}"
+  sk: "Položky: %{count}"
+  cs: "Položky: %{count}"
+  ar: "%{count} عناصر"
+props.items_many:
+  en: "%{count} items"
+  zh-TW: "%{count} 個項目"
+  zh-CN: "%{count} 个项目"
+  de: "%{count} Elemente"
+  es: "%{count} elementos"
+  pt-BR: "%{count} itens"
+  ja: "%{count} 個の項目"
+  ru: "Элементов: %{count}"
+  fr: "%{count} éléments"
+  ko: "항목 %{count}개"
+  th: "%{count} รายการ"
+  vi: "%{count} mục"
+  it: "%{count} elementi"
+  pl: "Elementy: %{count}"
+  uk: "Елементи: %{count}"
+  sk: "Položky: %{count}"
+  cs: "Položky: %{count}"
+  ar: "%{count} عنصرًا"
 props.n_files_one:
   en: "%{count} file"
   zh-TW: "%{count} 個檔案"
@@ -4505,6 +5665,7 @@ props.n_files_one:
   uk: "%{count} файл"
   sk: "%{count} súbor"
   cs: "%{count} soubor"
+  ar: "%{count} ملف"
 props.n_files_other:
   en: "%{count} files"
   zh-TW: "%{count} 個檔案"
@@ -4523,6 +5684,83 @@ props.n_files_other:
   uk: "Файли: %{count}"
   sk: "Súbory: %{count}"
   cs: "Soubory: %{count}"
+  ar: "%{count} ملفات"
+props.n_files_zero:
+  en: "%{count} file"
+  zh-TW: "%{count} 個檔案"
+  zh-CN: "%{count} 个文件"
+  de: "%{count} Datei"
+  es: "%{count} archivo"
+  pt-BR: "%{count} arquivo"
+  ja: "%{count} 個のファイル"
+  ru: "%{count} файл"
+  fr: "%{count} fichier"
+  ko: "파일 %{count}개"
+  th: "%{count} ไฟล์"
+  vi: "%{count} tệp"
+  it: "%{count} file"
+  pl: "%{count} plik"
+  uk: "%{count} файл"
+  sk: "%{count} súbor"
+  cs: "%{count} soubor"
+  ar: "%{count} ملفات"
+props.n_files_two:
+  en: "%{count} files"
+  zh-TW: "%{count} 個檔案"
+  zh-CN: "%{count} 个文件"
+  de: "%{count} Dateien"
+  es: "%{count} archivos"
+  pt-BR: "%{count} arquivos"
+  ja: "%{count} 個のファイル"
+  ru: "Файлов: %{count}"
+  fr: "%{count} fichiers"
+  ko: "파일 %{count}개"
+  th: "%{count} ไฟล์"
+  vi: "%{count} tệp"
+  it: "%{count} file"
+  pl: "Pliki: %{count}"
+  uk: "Файли: %{count}"
+  sk: "Súbory: %{count}"
+  cs: "Soubory: %{count}"
+  ar: "%{count} ملفان"
+props.n_files_few:
+  en: "%{count} files"
+  zh-TW: "%{count} 個檔案"
+  zh-CN: "%{count} 个文件"
+  de: "%{count} Dateien"
+  es: "%{count} archivos"
+  pt-BR: "%{count} arquivos"
+  ja: "%{count} 個のファイル"
+  ru: "Файлов: %{count}"
+  fr: "%{count} fichiers"
+  ko: "파일 %{count}개"
+  th: "%{count} ไฟล์"
+  vi: "%{count} tệp"
+  it: "%{count} file"
+  pl: "Pliki: %{count}"
+  uk: "Файли: %{count}"
+  sk: "Súbory: %{count}"
+  cs: "Soubory: %{count}"
+  ar: "%{count} ملفات"
+props.n_files_many:
+  en: "%{count} files"
+  zh-TW: "%{count} 個檔案"
+  zh-CN: "%{count} 个文件"
+  de: "%{count} Dateien"
+  es: "%{count} archivos"
+  pt-BR: "%{count} arquivos"
+  ja: "%{count} 個のファイル"
+  ru: "Файлов: %{count}"
+  fr: "%{count} fichiers"
+  ko: "파일 %{count}개"
+  th: "%{count} ไฟล์"
+  vi: "%{count} tệp"
+  it: "%{count} file"
+  pl: "Pliki: %{count}"
+  uk: "Файли: %{count}"
+  sk: "Súbory: %{count}"
+  cs: "Soubory: %{count}"
+  ar: "%{count} ملفًا"
 props.n_folders_one:
   en: "%{count} folder"
   zh-TW: "%{count} 個資料夾"
@@ -4541,6 +5779,7 @@ props.n_folders_one:
   uk: "%{count} папка"
   sk: "%{count} priečinok"
   cs: "%{count} složka"
+  ar: "%{count} مجلد"
 props.n_folders_other:
   en: "%{count} folders"
   zh-TW: "%{count} 個資料夾"
@@ -4559,6 +5798,83 @@ props.n_folders_other:
   uk: "Папки: %{count}"
   sk: "Priečinky: %{count}"
   cs: "Složky: %{count}"
+  ar: "%{count} مجلدات"
+props.n_folders_zero:
+  en: "%{count} folder"
+  zh-TW: "%{count} 個資料夾"
+  zh-CN: "%{count} 个文件夹"
+  de: "%{count} Ordner"
+  es: "%{count} carpeta"
+  pt-BR: "%{count} pasta"
+  ja: "%{count} 個のフォルダー"
+  ru: "%{count} папка"
+  fr: "%{count} dossier"
+  ko: "폴더 %{count}개"
+  th: "%{count} โฟลเดอร์"
+  vi: "%{count} thư mục"
+  it: "%{count} cartella"
+  pl: "%{count} folder"
+  uk: "%{count} папка"
+  sk: "%{count} priečinok"
+  cs: "%{count} složka"
+  ar: "%{count} مجلدات"
+props.n_folders_two:
+  en: "%{count} folders"
+  zh-TW: "%{count} 個資料夾"
+  zh-CN: "%{count} 个文件夹"
+  de: "%{count} Ordner"
+  es: "%{count} carpetas"
+  pt-BR: "%{count} pastas"
+  ja: "%{count} 個のフォルダー"
+  ru: "Папок: %{count}"
+  fr: "%{count} dossiers"
+  ko: "폴더 %{count}개"
+  th: "%{count} โฟลเดอร์"
+  vi: "%{count} thư mục"
+  it: "%{count} cartelle"
+  pl: "Foldery: %{count}"
+  uk: "Папки: %{count}"
+  sk: "Priečinky: %{count}"
+  cs: "Složky: %{count}"
+  ar: "%{count} مجلدان"
+props.n_folders_few:
+  en: "%{count} folders"
+  zh-TW: "%{count} 個資料夾"
+  zh-CN: "%{count} 个文件夹"
+  de: "%{count} Ordner"
+  es: "%{count} carpetas"
+  pt-BR: "%{count} pastas"
+  ja: "%{count} 個のフォルダー"
+  ru: "Папок: %{count}"
+  fr: "%{count} dossiers"
+  ko: "폴더 %{count}개"
+  th: "%{count} โฟลเดอร์"
+  vi: "%{count} thư mục"
+  it: "%{count} cartelle"
+  pl: "Foldery: %{count}"
+  uk: "Папки: %{count}"
+  sk: "Priečinky: %{count}"
+  cs: "Složky: %{count}"
+  ar: "%{count} مجلدات"
+props.n_folders_many:
+  en: "%{count} folders"
+  zh-TW: "%{count} 個資料夾"
+  zh-CN: "%{count} 个文件夹"
+  de: "%{count} Ordner"
+  es: "%{count} carpetas"
+  pt-BR: "%{count} pastas"
+  ja: "%{count} 個のフォルダー"
+  ru: "Папок: %{count}"
+  fr: "%{count} dossiers"
+  ko: "폴더 %{count}개"
+  th: "%{count} โฟลเดอร์"
+  vi: "%{count} thư mục"
+  it: "%{count} cartelle"
+  pl: "Foldery: %{count}"
+  uk: "Папки: %{count}"
+  sk: "Priečinky: %{count}"
+  cs: "Složky: %{count}"
+  ar: "%{count} مجلدًا"
 props.contains:
   en: "%{files}, %{folders}"
   zh-TW: "%{files}、%{folders}"
@@ -4577,6 +5893,7 @@ props.contains:
   uk: "%{files}, %{folders}"
   sk: "%{files}, %{folders}"
   cs: "%{files}, %{folders}"
+  ar: "%{files}، %{folders}"
 props.contains_label:
   en: Contains
   zh-TW: 內含
@@ -4595,6 +5912,7 @@ props.contains_label:
   uk: Містить
   sk: Obsahuje
   cs: Obsahuje
+  ar: "يحتوي على"
 props.unreadable_one:
   en: "%{count} item could not be read"
   zh-TW: "無法讀取 %{count} 個項目"
@@ -4613,6 +5931,7 @@ props.unreadable_one:
   uk: Не вдалося прочитати %{count} елемент
   sk: "%{count} položku sa nepodarilo prečítať"
   cs: "%{count} položku se nepodařilo přečíst"
+  ar: "تعذرت قراءة %{count} عنصر"
 props.unreadable_other:
   en: "%{count} items could not be read"
   zh-TW: "無法讀取 %{count} 個項目"
@@ -4631,6 +5950,83 @@ props.unreadable_other:
   uk: "Не вдалося прочитати елементів: %{count}"
   sk: "Nečitateľné položky: %{count}"
   cs: "Položky, které se nepodařilo přečíst: %{count}"
+  ar: "تعذرت قراءة %{count} عناصر"
+props.unreadable_zero:
+  en: "%{count} item could not be read"
+  zh-TW: "無法讀取 %{count} 個項目"
+  zh-CN: "无法读取 %{count} 个项目"
+  de: "%{count} Element konnte nicht gelesen werden"
+  es: "No se pudo leer %{count} elemento"
+  pt-BR: "%{count} item não pôde ser lido"
+  ja: "%{count} 個の項目を読み取れませんでした"
+  ru: "Не удалось прочитать %{count} элемент"
+  fr: "%{count} élément n'a pas pu être lu"
+  ko: "항목 %{count}개를 읽을 수 없습니다"
+  th: "อ่าน %{count} รายการไม่ได้"
+  vi: "Không thể đọc %{count} mục"
+  it: "Impossibile leggere %{count} elemento"
+  pl: "Nie można odczytać %{count} elementu"
+  uk: "Не вдалося прочитати %{count} елемент"
+  sk: "%{count} položku sa nepodarilo prečítať"
+  cs: "%{count} položku se nepodařilo přečíst"
+  ar: "تعذرت قراءة %{count} عناصر"
+props.unreadable_two:
+  en: "%{count} items could not be read"
+  zh-TW: "無法讀取 %{count} 個項目"
+  zh-CN: "无法读取 %{count} 个项目"
+  de: "%{count} Elemente konnten nicht gelesen werden"
+  es: "No se pudieron leer %{count} elementos"
+  pt-BR: "%{count} itens não puderam ser lidos"
+  ja: "%{count} 個の項目を読み取れませんでした"
+  ru: "Не удалось прочитать элементов: %{count}"
+  fr: "%{count} éléments n'ont pas pu être lus"
+  ko: "항목 %{count}개를 읽을 수 없습니다"
+  th: "อ่าน %{count} รายการไม่ได้"
+  vi: "Không thể đọc %{count} mục"
+  it: "Impossibile leggere %{count} elementi"
+  pl: "Elementy, których nie można odczytać: %{count}"
+  uk: "Не вдалося прочитати елементів: %{count}"
+  sk: "Nečitateľné položky: %{count}"
+  cs: "Položky, které se nepodařilo přečíst: %{count}"
+  ar: "%{count} تعذرت قراءة عنصرين"
+props.unreadable_few:
+  en: "%{count} items could not be read"
+  zh-TW: "無法讀取 %{count} 個項目"
+  zh-CN: "无法读取 %{count} 个项目"
+  de: "%{count} Elemente konnten nicht gelesen werden"
+  es: "No se pudieron leer %{count} elementos"
+  pt-BR: "%{count} itens não puderam ser lidos"
+  ja: "%{count} 個の項目を読み取れませんでした"
+  ru: "Не удалось прочитать элементов: %{count}"
+  fr: "%{count} éléments n'ont pas pu être lus"
+  ko: "항목 %{count}개를 읽을 수 없습니다"
+  th: "อ่าน %{count} รายการไม่ได้"
+  vi: "Không thể đọc %{count} mục"
+  it: "Impossibile leggere %{count} elementi"
+  pl: "Elementy, których nie można odczytać: %{count}"
+  uk: "Не вдалося прочитати елементів: %{count}"
+  sk: "Nečitateľné položky: %{count}"
+  cs: "Položky, které se nepodařilo přečíst: %{count}"
+  ar: "تعذرت قراءة %{count} عناصر"
+props.unreadable_many:
+  en: "%{count} items could not be read"
+  zh-TW: "無法讀取 %{count} 個項目"
+  zh-CN: "无法读取 %{count} 个项目"
+  de: "%{count} Elemente konnten nicht gelesen werden"
+  es: "No se pudieron leer %{count} elementos"
+  pt-BR: "%{count} itens não puderam ser lidos"
+  ja: "%{count} 個の項目を読み取れませんでした"
+  ru: "Не удалось прочитать элементов: %{count}"
+  fr: "%{count} éléments n'ont pas pu être lus"
+  ko: "항목 %{count}개를 읽을 수 없습니다"
+  th: "อ่าน %{count} รายการไม่ได้"
+  vi: "Không thể đọc %{count} mục"
+  it: "Impossibile leggere %{count} elementi"
+  pl: "Elementy, których nie można odczytać: %{count}"
+  uk: "Не вдалося прочитати елементів: %{count}"
+  sk: "Nečitateľné položky: %{count}"
+  cs: "Položky, které se nepodařilo přečíst: %{count}"
+  ar: "تعذرت قراءة %{count} عنصرًا"
 props.bytes:
   en: "%{size} (%{bytes} bytes)"
   zh-TW: "%{size}（%{bytes} 位元組）"
@@ -4649,6 +6045,7 @@ props.bytes:
   uk: "%{size} (%{bytes} байт)"
   sk: "%{size} (%{bytes} bajtov)"
   cs: "%{size} (bajtů: %{bytes})"
+  ar: "%{size} (%{bytes} بايت)"
 props.bytes_only:
   en: "%{bytes} bytes"
   zh-TW: "%{bytes} 位元組"
@@ -4667,6 +6064,7 @@ props.bytes_only:
   uk: "%{bytes} байт"
   sk: "%{bytes} bajtov"
   cs: "Bajtů: %{bytes}"
+  ar: "%{bytes} بايت"
 props.at_least:
   en: "%{size}, at least"
   zh-TW: "%{size}，至少"
@@ -4685,6 +6083,7 @@ props.at_least:
   uk: "%{size}, щонайменше"
   sk: "%{size}, minimálne"
   cs: "%{size}, minimálně"
+  ar: "%{size}، على الأقل"
 props.size_on_disk:
   en: Size on disk
   zh-TW: 磁碟大小
@@ -4703,6 +6102,7 @@ props.size_on_disk:
   uk: Розмір на диску
   sk: Veľkosť na disku
   cs: Velikost na disku
+  ar: "الحجم على القرص"
 props.accessed:
   en: Date accessed
   zh-TW: 存取日期
@@ -4721,6 +6121,7 @@ props.accessed:
   uk: Дата доступу
   sk: Dátum prístupu
   cs: Datum přístupu
+  ar: "تاريخ الوصول"
 props.calculating:
   en: Calculating…
   zh-TW: 計算中…
@@ -4739,6 +6140,7 @@ props.calculating:
   uk: Обчислення…
   sk: Výpočet…
   cs: Výpočet…
+  ar: "جارٍ الحساب…"
 props.stop:
   en: Stop
   zh-TW: 停止
@@ -4757,6 +6159,7 @@ props.stop:
   uk: Зупинити
   sk: Zastaviť
   cs: Zastavit
+  ar: "إيقاف"
 props.read_only:
   en: Read-only
   zh-TW: 唯讀
@@ -4775,6 +6178,7 @@ props.read_only:
   uk: Лише для читання
   sk: Iba na čítanie
   cs: Jen pro čtení
+  ar: "للقراءة فقط"
 props.hidden:
   en: Hidden
   zh-TW: 隱藏
@@ -4793,6 +6197,7 @@ props.hidden:
   uk: Прихований
   sk: Skrytý
   cs: Skrytý
+  ar: "مخفي"
 props.attr_failed:
   en: "Could not change the attribute: %{error}"
   zh-TW: "無法變更屬性：%{error}"
@@ -4811,6 +6216,7 @@ props.attr_failed:
   uk: "Не вдалося змінити атрибут: %{error}"
   sk: "Atribút sa nepodarilo zmeniť: %{error}"
   cs: "Atribut se nepodařilo změnit: %{error}"
+  ar: "تعذّر تغيير السمة: %{error}"
 props.rename_failed:
   en: "Could not rename: %{error}"
   zh-TW: "無法重新命名：%{error}"
@@ -4829,6 +6235,7 @@ props.rename_failed:
   uk: "Не вдалося перейменувати: %{error}"
   sk: "Premenovanie sa nepodarilo: %{error}"
   cs: "Přejmenování se nezdařilo: %{error}"
+  ar: "تعذّرت إعادة التسمية: %{error}"
 props.opens_with:
   en: Opens with
   zh-TW: 開啟方式
@@ -4847,6 +6254,7 @@ props.opens_with:
   uk: Відкривається в
   sk: Otvára sa v programe
   cs: Otevírá se v programu
+  ar: "يفتح باستخدام"
 props.no_app:
   en: No program
   zh-TW: 沒有程式
@@ -4865,6 +6273,7 @@ props.no_app:
   uk: Немає застосунку
   sk: Žiadny program
   cs: Žádný program
+  ar: "لا يوجد برنامج"
 props.change:
   en: Change…
   zh-TW: 變更…
@@ -4883,6 +6292,7 @@ props.change:
   uk: Змінити…
   sk: Zmeniť…
   cs: Změnit…
+  ar: "تغيير…"
 props.network_sharing:
   en: Network sharing
   zh-TW: 網路共用
@@ -4901,6 +6311,7 @@ props.network_sharing:
   uk: Спільний доступ у мережі
   sk: Zdieľanie v sieti
   cs: Sdílení v síti
+  ar: "مشاركة الشبكة"
 props.shared:
   en: Shared
   zh-TW: 已共用
@@ -4919,6 +6330,7 @@ props.shared:
   uk: Спільний доступ відкрито
   sk: Zdieľané
   cs: Sdíleno
+  ar: "مشترك"
 props.not_shared:
   en: Not shared
   zh-TW: 未共用
@@ -4937,6 +6349,7 @@ props.not_shared:
   uk: Немає спільного доступу
   sk: Nezdieľané
   cs: Nesdíleno
+  ar: "غير مشترَك"
 props.share:
   en: Share…
   zh-TW: 共用…
@@ -4955,6 +6368,7 @@ props.share:
   uk: Надати доступ…
   sk: Zdieľať…
   cs: Sdílet…
+  ar: "مشاركة…"
 props.shortcut_target:
   en: Target
   zh-TW: 目標
@@ -4973,6 +6387,7 @@ props.shortcut_target:
   uk: Ціль
   sk: Cieľ
   cs: Cíl
+  ar: "الهدف"
 props.used:
   en: Used
   zh-TW: 已使用
@@ -4991,6 +6406,7 @@ props.used:
   uk: Використано
   sk: Využité
   cs: Využito
+  ar: "مستخدَم"
 props.free:
   en: Free
   zh-TW: 可用
@@ -5009,6 +6425,7 @@ props.free:
   uk: Вільно
   sk: Voľné
   cs: Volné
+  ar: "متاح"
 props.capacity:
   en: Capacity
   zh-TW: 容量
@@ -5027,6 +6444,7 @@ props.capacity:
   uk: Ємність
   sk: Kapacita
   cs: Kapacita
+  ar: "السعة"
 props.file_system:
   en: File system
   zh-TW: 檔案系統
@@ -5045,6 +6463,7 @@ props.file_system:
   uk: Файлова система
   sk: Systém súborov
   cs: Systém souborů
+  ar: "نظام الملفات"
 props.windows_properties:
   en: Windows properties…
   zh-TW: Windows 內容…
@@ -5063,6 +6482,7 @@ props.windows_properties:
   uk: Властивості Windows…
   sk: Vlastnosti systému Windows…
   cs: Vlastnosti systému Windows…
+  ar: "خصائص Windows…"
 props.used_of:
   en: "%{used} used of %{total}"
   zh-TW: "已使用 %{used}，共 %{total}"
@@ -5081,6 +6501,7 @@ props.used_of:
   uk: Використано %{used} із %{total}
   sk: "Využité: %{used} z %{total}"
   cs: Využito %{used} z %{total}
+  ar: "المستخدم من %{total}: %{used}"
 props.taken:
   en: Date taken
   zh-TW: 拍攝日期
@@ -5099,6 +6520,7 @@ props.taken:
   uk: Дата зйомки
   sk: Dátum vytvorenia snímky
   cs: Datum pořízení
+  ar: "تاريخ الالتقاط"
 props.act_open:
   en: Open
   zh-TW: 開啟
@@ -5117,6 +6539,7 @@ props.act_open:
   uk: Відкрити
   sk: Otvoriť
   cs: Otevřít
+  ar: "فتح"
 props.act_open_with:
   en: Open with…
   zh-TW: 開啟方式…
@@ -5135,6 +6558,7 @@ props.act_open_with:
   uk: Відкрити за допомогою…
   sk: Otvoriť v programe…
   cs: Otevřít v programu…
+  ar: "فتح باستخدام…"
 props.act_favorite:
   en: Add to favorites
   zh-TW: 加入最愛
@@ -5153,6 +6577,7 @@ props.act_favorite:
   uk: Додати до вибраного
   sk: Pridať do obľúbených
   cs: Přidat do oblíbených
+  ar: "إضافة إلى المفضلة"
 props.act_unfavorite:
   en: Remove from favorites
   zh-TW: 從最愛移除
@@ -5171,6 +6596,7 @@ props.act_unfavorite:
   uk: Вилучити з вибраного
   sk: Odstrániť z obľúbených
   cs: Odebrat z oblíbených
+  ar: "إزالة من المفضلة"
 props.act_show:
   en: Show in folder
   zh-TW: 在資料夾中顯示
@@ -5189,6 +6615,7 @@ props.act_show:
   uk: Показати в папці
   sk: Zobraziť v priečinku
   cs: Zobrazit ve složce
+  ar: "إظهار في المجلد"
 props.general:
   en: General
   zh-TW: 一般
@@ -5207,6 +6634,7 @@ props.general:
   uk: Основні
   sk: Všeobecné
   cs: Obecné
+  ar: "عام"
 props.times:
   en: Time
   zh-TW: 時間
@@ -5225,6 +6653,7 @@ props.times:
   uk: Час
   sk: Čas
   cs: Čas
+  ar: "الوقت"
 props.attributes:
   en: Attributes and security
   zh-TW: 屬性與安全性
@@ -5243,6 +6672,7 @@ props.attributes:
   uk: Атрибути та безпека
   sk: Atribúty a zabezpečenie
   cs: Atributy a zabezpečení
+  ar: "السمات والأمان"
 props.apply_inside:
   en: Apply to items inside
   zh-TW: 套用到內含項目
@@ -5261,6 +6691,7 @@ props.apply_inside:
   uk: Застосувати до вкладених елементів
   sk: Použiť na položky vnútri
   cs: Použít na položky uvnitř
+  ar: "تطبيق على العناصر الموجودة بالداخل"
 props.downloaded:
   en: Downloaded from the internet
   zh-TW: 來自網際網路
@@ -5279,6 +6710,7 @@ props.downloaded:
   uk: Завантажено з інтернету
   sk: Stiahnuté z internetu
   cs: Staženo z internetu
+  ar: "تم التنزيل من الإنترنت"
 props.unblock:
   en: Unblock
   zh-TW: 解除封鎖
@@ -5297,6 +6729,7 @@ props.unblock:
   uk: Розблокувати
   sk: Odblokovať
   cs: Odblokovat
+  ar: "إلغاء الحظر"
 props.hash_calculate:
   en: Calculate
   zh-TW: 計算
@@ -5315,6 +6748,7 @@ props.hash_calculate:
   uk: Обчислити
   sk: Vypočítať
   cs: Vypočítat
+  ar: "حساب"
 props.hash_copy:
   en: Copy
   zh-TW: 複製
@@ -5333,6 +6767,7 @@ props.hash_copy:
   uk: Копіювати
   sk: Kopírovať
   cs: Kopírovat
+  ar: "نسخ"
 props.cancel:
   en: Cancel
   zh-TW: 取消
@@ -5351,6 +6786,7 @@ props.cancel:
   uk: Скасувати
   sk: Zrušiť
   cs: Zrušit
+  ar: "إلغاء"
 props.space:
   en: Where the space goes
   zh-TW: 空間用在哪裡
@@ -5369,6 +6805,7 @@ props.space:
   uk: Куди йде місце
   sk: Kam ide miesto
   cs: Kam mizí místo
+  ar: "أين تُستهلك المساحة"
 props.cat_code:
   en: Code and build
   zh-TW: 程式碼與建置
@@ -5387,6 +6824,7 @@ props.cat_code:
   uk: Код і збірка
   sk: Kód a zostavenie
   cs: Kód a sestavení
+  ar: "البرمجة والبناء"
 props.cat_video:
   en: Video
   zh-TW: 影片
@@ -5405,6 +6843,7 @@ props.cat_video:
   uk: Відео
   sk: Videá
   cs: Videa
+  ar: "الفيديو"
 props.cat_images:
   en: Images
   zh-TW: 圖片
@@ -5423,6 +6862,7 @@ props.cat_images:
   uk: Зображення
   sk: Obrázky
   cs: Obrázky
+  ar: "الصور"
 props.cat_documents:
   en: Documents
   zh-TW: 文件
@@ -5441,6 +6881,7 @@ props.cat_documents:
   uk: Документи
   sk: Dokumenty
   cs: Dokumenty
+  ar: "المستندات"
 props.cat_audio:
   en: Audio
   zh-TW: 音訊
@@ -5459,6 +6900,7 @@ props.cat_audio:
   uk: Аудіо
   sk: Zvuk
   cs: Zvuk
+  ar: "الصوت"
 props.cat_archives:
   en: Archives
   zh-TW: 壓縮檔
@@ -5477,6 +6919,7 @@ props.cat_archives:
   uk: Архіви
   sk: Archívy
   cs: Archivy
+  ar: "الأرشيفات"
 props.cat_other:
   en: Other
   zh-TW: 其他
@@ -5495,6 +6938,7 @@ props.cat_other:
   uk: Other
   sk: Iné
   cs: Ostatní
+  ar: "أخرى"
 props.close:
   en: Close
   zh-TW: 關閉
@@ -5513,6 +6957,7 @@ props.close:
   uk: Закрити
   sk: Zavrieť
   cs: Zavřít
+  ar: "إغلاق"
 # The two sides of a split window, each with its own row of tabs (screen readers).
 split.left_side:
   en: Left side
@@ -5532,6 +6977,7 @@ split.left_side:
   uk: Лівий бік
   sk: Ľavá strana
   cs: Levá strana
+  ar: "الجانب الأيسر"
 split.right_side:
   en: Right side
   zh-TW: 右側
@@ -5550,6 +6996,7 @@ split.right_side:
   uk: Правий бік
   sk: Pravá strana
   cs: Pravá strana
+  ar: "الجانب الأيمن"
 # ─── Tab dragging
 split.drop_here:
   en: Drop to open “%{name}” side by side
@@ -5569,6 +7016,7 @@ split.drop_here:
   uk: Відпустіть, щоб відкрити «%{name}» поруч
   sk: Pustením otvoríte „%{name}“ vedľa seba
   cs: Uvolněním otevřete „%{name}“ vedle sebe
+  ar: "أفلِت لفتح «%{name}» جنبًا إلى جنب"
 preview.dimensions:
   en: Dimensions
   zh-TW: 尺寸
@@ -5587,6 +7035,7 @@ preview.dimensions:
   uk: Розміри
   sk: Rozmery
   cs: Rozměry
+  ar: "الأبعاد"
 preview.duration:
   en: Length
   zh-TW: 長度
@@ -5605,6 +7054,7 @@ preview.duration:
   uk: Тривалість
   sk: Dĺžka
   cs: Délka
+  ar: "المدة"
 preview.bitrate:
   en: Bit rate
   zh-TW: 位元速率
@@ -5623,6 +7073,7 @@ preview.bitrate:
   uk: Бітрейт
   sk: Dátový tok
   cs: Přenosová rychlost
+  ar: "معدل البت"
 preview.frame_rate:
   en: Frame rate
   zh-TW: 畫面播放速率
@@ -5641,6 +7092,7 @@ preview.frame_rate:
   uk: Частота кадрів
   sk: Snímková frekvencia
   cs: Snímková frekvence
+  ar: "معدل الإطارات"
 preview.program:
   en: Description
   zh-TW: 檔案描述
@@ -5659,6 +7111,7 @@ preview.program:
   uk: Опис
   sk: Popis
   cs: Popis
+  ar: "الوصف"
 preview.version:
   en: Version
   zh-TW: 版本
@@ -5677,6 +7130,7 @@ preview.version:
   uk: Версія
   sk: Verzia
   cs: Verze
+  ar: "الإصدار"
 preview.company:
   en: Company
   zh-TW: 公司
@@ -5695,6 +7149,7 @@ preview.company:
   uk: Компанія
   sk: Spoločnosť
   cs: Společnost
+  ar: "الشركة"
 preview.nothing_selected:
   en: Select an item to preview it
   zh-TW: "選取要預覽的項目"
@@ -5713,6 +7168,7 @@ preview.nothing_selected:
   uk: Виберіть елемент, щоб переглянути його
   sk: Vyberte položku, aby sa zobrazila jej ukážka
   cs: Vyberte položku pro zobrazení náhledu
+  ar: "حدّد عنصرًا لمعاينته"
 preview.info:
   en: Info
   zh-TW: 資訊
@@ -5731,6 +7187,7 @@ preview.info:
   uk: Інформація
   sk: Informácie
   cs: Informace
+  ar: "معلومات"
 preview.hide_info:
   en: Hide details
   zh-TW: 隱藏詳細資料
@@ -5749,6 +7206,7 @@ preview.hide_info:
   uk: Сховати подробиці
   sk: Skryť podrobnosti
   cs: Skrýt podrobnosti
+  ar: "إخفاء التفاصيل"
 preview.show_info:
   en: Show details
   zh-TW: 顯示詳細資料
@@ -5767,6 +7225,7 @@ preview.show_info:
   uk: Показати подробиці
   sk: Zobraziť podrobnosti
   cs: Zobrazit podrobnosti
+  ar: "إظهار التفاصيل"
 preview.md_link_tip:
   en: "%{url}\nCtrl+click to open"
   zh-TW: "%{url}\nCtrl+點擊開啟"
@@ -5785,6 +7244,7 @@ preview.md_link_tip:
   uk: "%{url}\nCtrl+клацання — відкрити"
   sk: "%{url}\nCtrl+kliknutie – otvoriť"
   cs: "%{url}\nCtrl+kliknutí pro otevření"
+  ar: "%{url}\nCtrl+click to open"
 preview.md_image:
   en: "[image]"
   zh-TW: "[圖片]"
@@ -5803,6 +7263,7 @@ preview.md_image:
   uk: "[зображення]"
   sk: "[obrázok]"
   cs: "[obrázek]"
+  ar: "[صورة]"
 preview.in_last_column:
   en: Previewed in the last column
   zh-TW: "預覽顯示在最後一欄"
@@ -5821,6 +7282,7 @@ preview.in_last_column:
   uk: Попередній перегляд — в останньому стовпці
   sk: Ukážka v poslednom stĺpci
   cs: Náhled v posledním sloupci
+  ar: "تمت المعاينة في العمود الأخير"
 preview.cloud:
   en: "Online-only file; it downloads when opened"
   zh-TW: "這個檔案只在雲端，開啟時會下載"
@@ -5839,6 +7301,7 @@ preview.cloud:
   uk: Файл лише в хмарі; завантажиться під час відкриття
   sk: Súbor len online; stiahne sa po otvorení
   cs: Soubor pouze online; po otevření se stáhne
+  ar: "ملف متاح عبر الإنترنت فقط؛ يتم تنزيله عند فتحه"
 preview.locked:
   en: A password is needed to see this file
   zh-TW: 需要密碼才能看到這個檔案
@@ -5857,6 +7320,7 @@ preview.locked:
   uk: Щоб побачити цей файл, потрібен пароль
   sk: Na zobrazenie tohto súboru je potrebné heslo
   cs: K zobrazení tohoto souboru je potřeba heslo
+  ar: "يلزم إدخال كلمة مرور لعرض هذا الملف"
 # ─── Whole-computer search (search box scope)
 search.index_enable_tip:
   en: "Index file names on local drives"
@@ -5876,6 +7340,7 @@ search.index_enable_tip:
   uk: Індексувати імена файлів на локальних дисках
   sk: Indexovať názvy súborov na lokálnych jednotkách
   cs: Indexovat názvy souborů na místních discích
+  ar: "فهرسة أسماء الملفات على محركات الأقراص المحلية"
 search.index_building:
   en: Indexing… %{count} found
   zh-TW: 建立索引中… 已找到 %{count} 項
@@ -5894,6 +7359,7 @@ search.index_building:
   uk: "Індексування… знайдено: %{count}"
   sk: "Indexovanie… nájdené: %{count}"
   cs: "Indexování… nalezeno: %{count}"
+  ar: "جارٍ الفهرسة… تم العثور على %{count}"
 search.index_updating:
   en: "This PC: %{count} items · updating"
   zh-TW: 整台電腦 %{count} 項 · 更新中
@@ -5912,6 +7378,7 @@ search.index_updating:
   uk: "Цей ПК, елементи: %{count} · оновлення"
   sk: "Tento počítač: položky: %{count} · aktualizuje sa"
   cs: "Tento počítač: položky: %{count} · aktualizace"
+  ar: "هذا الكمبيوتر: %{count} عنصر · جارٍ التحديث"
 search.index_ready:
   en: "This PC: %{count} items"
   zh-TW: 整台電腦 %{count} 項
@@ -5930,6 +7397,7 @@ search.index_ready:
   uk: "Цей ПК, елементи: %{count}"
   sk: "Tento počítač: položky: %{count}"
   cs: "Tento počítač: položky: %{count}"
+  ar: "هذا الكمبيوتر: %{count} عنصر"
 search.syntax:
   en: "ext:pdf  size:>10mb  dm:today"
   zh-TW: "ext:pdf  size:>10mb  dm:今天"
@@ -5948,6 +7416,7 @@ search.syntax:
   uk: ext:pdf  size:>10mb  dm:сьогодні
   sk: ext:pdf  size:>10mb  dm:dnes
   cs: ext:pdf  size:>10mb  dm:dnes
+  ar: "ext:pdf  size:>10mb  dm:today"
 search.index_rebuild:
   en: "Rebuild the index now"
   zh-TW: "重新建立索引"
@@ -5966,6 +7435,7 @@ search.index_rebuild:
   uk: Перебудувати індекс зараз
   sk: Znova zostaviť index teraz
   cs: Znovu vytvořit index
+  ar: "إعادة بناء الفهرس الآن"
 search.index_rebuild_live:
   en: Rescan now
   zh-TW: "立即重新掃描"
@@ -5984,6 +7454,7 @@ search.index_rebuild_live:
   uk: Сканувати знову
   sk: Znova skenovať teraz
   cs: Prohledat znovu
+  ar: "إعادة الفحص الآن"
 search.index_live:
   en: "This PC: %{count} items · live"
   zh-TW: 整台電腦 %{count} 項 · 即時更新
@@ -6002,6 +7473,7 @@ search.index_live:
   uk: "Цей ПК, елементи: %{count} · наживо"
   sk: "Tento počítač: položky: %{count} · naživo"
   cs: "Tento počítač: položky: %{count} · živě"
+  ar: "هذا الكمبيوتر: %{count} عنصر · مباشر"
 search.service_install:
   en: "Live updates: install a background service so changes made while Arke is closed are picked up too (needs administrator approval)"
   zh-TW: "即時更新：安裝背景服務，Arke 關閉期間的變更也能補上（需要系統管理員同意）"
@@ -6020,6 +7492,7 @@ search.service_install:
   uk: "Оновлення наживо: установіть фонову службу, щоб зміни, внесені, коли Arke закрито, теж враховувалися (потрібне підтвердження адміністратора)"
   sk: "Aktualizácie naživo: nainštalujte službu na pozadí, aby sa zachytili aj zmeny vykonané, keď je Arke zatvorený (vyžaduje schválenie správcom)"
   cs: "Živé aktualizace: nainstalujte službu na pozadí, aby se zachytily i změny provedené při zavřeném Arke (vyžaduje schválení správce)"
+  ar: "التحديثات المباشرة: ثبّت خدمة تعمل في الخلفية ليتم التقاط التغييرات التي أُجريت أثناء إغلاق Arke أيضًا (تتطلب موافقة المسؤول)"
 search.service_live:
   en: "Updating live. Click to remove the background service."
   zh-TW: "即時更新中。按一下移除背景服務。"
@@ -6038,6 +7511,7 @@ search.service_live:
   uk: Оновлення наживо. Клацніть, щоб вилучити фонову службу.
   sk: Aktualizuje sa naživo. Kliknutím odstránite službu na pozadí.
   cs: Aktualizace probíhají živě. Kliknutím odeberete službu na pozadí.
+  ar: "جارٍ التحديث مباشرة. انقر لإزالة الخدمة التي تعمل في الخلفية."
 search.service_building:
   en: Building the index; live updates start when it's done. Click to remove the background service.
   zh-TW: 正在建立索引，建好後開始即時更新。按一下移除背景服務。
@@ -6056,6 +7530,7 @@ search.service_building:
   uk: Триває створення індексу; оновлення наживо почнуться після його завершення. Клацніть, щоб вилучити фонову службу.
   sk: Index sa vytvára; aktualizácie naživo sa spustia po dokončení. Kliknutím odstránite službu na pozadí.
   cs: Index se vytváří; živé aktualizace začnou po dokončení. Kliknutím odeberete službu na pozadí.
+  ar: "جارٍ بناء الفهرس؛ ستبدأ التحديثات المباشرة عند اكتماله. انقر لإزالة الخدمة التي تعمل في الخلفية."
 search.service_offline:
   en: "The background service isn't connected; using normal updates for now. Click to remove it."
   zh-TW: "背景服務沒有連上，暫時用一般方式更新。按一下移除。"
@@ -6074,6 +7549,7 @@ search.service_offline:
   uk: Фонова служба не підключена; поки що використовується звичайне оновлення. Клацніть, щоб вилучити її.
   sk: Služba na pozadí nie je pripojená; zatiaľ sa používajú bežné aktualizácie. Kliknutím ju odstránite.
   cs: Služba na pozadí není připojena; zatím se používají běžné aktualizace. Kliknutím ji odeberete.
+  ar: "الخدمة التي تعمل في الخلفية غير متصلة؛ يجري استخدام التحديثات العادية حاليًا. انقر لإزالتها."
 search.service_busy:
   en: Waiting for administrator approval…
   zh-TW: 等待系統管理員同意…
@@ -6092,6 +7568,7 @@ search.service_busy:
   uk: Очікування підтвердження адміністратора…
   sk: Čaká sa na schválenie správcom…
   cs: Čekání na schválení správcem…
+  ar: "في انتظار موافقة المسؤول…"
 info.cached_refreshing:
   en: Showing last contents, refreshing…
   zh-TW: 先顯示上次的內容，更新中…
@@ -6110,6 +7587,7 @@ info.cached_refreshing:
   uk: Показано останній вміст, оновлення…
   sk: Zobrazuje sa posledný obsah, obnovuje sa…
   cs: Zobrazen poslední obsah, aktualizace…
+  ar: "عرض المحتويات الأخيرة، جارٍ التحديث…"
 info.cached_offline:
   en: Showing last contents (server unreachable)
   zh-TW: "顯示的是上次的內容（無法連線到伺服器）"
@@ -6128,6 +7606,7 @@ info.cached_offline:
   uk: Показано останній вміст (сервер недоступний)
   sk: Zobrazuje sa posledný obsah (server je nedostupný)
   cs: Zobrazen poslední obsah (server je nedostupný)
+  ar: "عرض المحتويات الأخيرة (الخادم لا يمكن الوصول إليه)"
 compare.sync_tip:
   en: Synchronized browsing
   zh-TW: 同步瀏覽
@@ -6146,6 +7625,7 @@ compare.sync_tip:
   uk: Синхронний перегляд
   sk: Synchronizované prehliadanie
   cs: Synchronizované procházení
+  ar: "التصفح المتزامن"
 compare.compare_tip:
   en: Compare folders
   zh-TW: 比較資料夾
@@ -6164,6 +7644,7 @@ compare.compare_tip:
   uk: Порівняти папки
   sk: Porovnať priečinky
   cs: Porovnat složky
+  ar: "مقارنة المجلدات"
 compare.working:
   en: Comparing…
   zh-TW: 比較中…
@@ -6182,6 +7663,7 @@ compare.working:
   uk: Порівняння…
   sk: Porovnávanie…
   cs: Porovnávání…
+  ar: "جارٍ المقارنة…"
 compare.same:
   en: Same items
   zh-TW: 內容相同
@@ -6200,6 +7682,7 @@ compare.same:
   uk: Однакові елементи
   sk: Rovnaké položky
   cs: Stejné položky
+  ar: "العناصر متطابقة"
 compare.differ_one:
   en: 1 differs
   zh-TW: "%{count} 項不同"
@@ -6218,6 +7701,7 @@ compare.differ_one:
   uk: 1 відрізняється
   sk: 1 sa líši
   cs: 1 se liší
+  ar: "عنصر واحد مختلف"
 compare.differ_other:
   en: "%{count} differ"
   zh-TW: "%{count} 項不同"
@@ -6236,6 +7720,83 @@ compare.differ_other:
   uk: "Відмінностей: %{count}"
   sk: "Líšia sa: %{count}"
   cs: "Liší se: %{count}"
+  ar: "يختلف %{count}"
+compare.differ_zero:
+  en: "1 differs"
+  zh-TW: "項不同"
+  zh-CN: "项不同"
+  de: "1 abweichend"
+  es: "1 difiere"
+  pt-BR: "1 diferente"
+  ja: "1 個が異なります"
+  ru: "Отличается 1"
+  fr: "1 diffère"
+  ko: "1개가 다름"
+  th: "ต่างกัน 1 รายการ"
+  vi: "mục khác nhau"
+  it: "1 diverso"
+  pl: "1 różni się"
+  uk: "1 відрізняється"
+  sk: "1 sa líši"
+  cs: "1 se liší"
+  ar: "لا اختلافات"
+compare.differ_two:
+  en: "%{count} differ"
+  zh-TW: "%{count} 項不同"
+  zh-CN: "%{count} 项不同"
+  de: "%{count} abweichend"
+  es: "%{count} difieren"
+  pt-BR: "%{count} diferentes"
+  ja: "%{count} 個が異なります"
+  ru: "Отличаются: %{count}"
+  fr: "%{count} diffèrent"
+  ko: "%{count}개가 다름"
+  th: "ต่างกัน %{count} รายการ"
+  vi: "%{count} mục khác nhau"
+  it: "%{count} diversi"
+  pl: "Różnią się: %{count}"
+  uk: "Відмінностей: %{count}"
+  sk: "Líšia sa: %{count}"
+  cs: "Liší se: %{count}"
+  ar: "%{count} يختلف عنصران"
+compare.differ_few:
+  en: "%{count} differ"
+  zh-TW: "%{count} 項不同"
+  zh-CN: "%{count} 项不同"
+  de: "%{count} abweichend"
+  es: "%{count} difieren"
+  pt-BR: "%{count} diferentes"
+  ja: "%{count} 個が異なります"
+  ru: "Отличаются: %{count}"
+  fr: "%{count} diffèrent"
+  ko: "%{count}개가 다름"
+  th: "ต่างกัน %{count} รายการ"
+  vi: "%{count} mục khác nhau"
+  it: "%{count} diversi"
+  pl: "Różnią się: %{count}"
+  uk: "Відмінностей: %{count}"
+  sk: "Líšia sa: %{count}"
+  cs: "Liší se: %{count}"
+  ar: "يختلف %{count} عناصر"
+compare.differ_many:
+  en: "%{count} differ"
+  zh-TW: "%{count} 項不同"
+  zh-CN: "%{count} 项不同"
+  de: "%{count} abweichend"
+  es: "%{count} difieren"
+  pt-BR: "%{count} diferentes"
+  ja: "%{count} 個が異なります"
+  ru: "Отличаются: %{count}"
+  fr: "%{count} diffèrent"
+  ko: "%{count}개가 다름"
+  th: "ต่างกัน %{count} รายการ"
+  vi: "%{count} mục khác nhau"
+  it: "%{count} diversi"
+  pl: "Różnią się: %{count}"
+  uk: "Відмінностей: %{count}"
+  sk: "Líšia sa: %{count}"
+  cs: "Liší se: %{count}"
+  ar: "يختلف %{count} عنصرًا"
 compare.select:
   en: Select
   zh-TW: 選取
@@ -6254,6 +7815,7 @@ compare.select:
   uk: Виділити
   sk: Vybrať
   cs: Vybrat
+  ar: "تحديد"
 compare.select_tip:
   en: Select the differences in both panes
   zh-TW: 在兩個窗格選取不同的項目
@@ -6272,6 +7834,7 @@ compare.select_tip:
   uk: Виділити відмінності в обох панелях
   sk: Vybrať rozdiely v oboch paneloch
   cs: Vybrat rozdíly v obou panelech
+  ar: "تحديد الاختلافات في اللوحتين"
 compare.only_here:
   en: Only here
   zh-TW: 僅此側
@@ -6290,6 +7853,7 @@ compare.only_here:
   uk: Лише тут
   sk: Iba tu
   cs: Pouze zde
+  ar: "هنا فقط"
 compare.newer:
   en: Newer
   zh-TW: 較新
@@ -6308,6 +7872,7 @@ compare.newer:
   uk: Новіші
   sk: Novšie
   cs: Novější
+  ar: "أحدث"
 compare.older:
   en: Older
   zh-TW: 較舊
@@ -6326,6 +7891,7 @@ compare.older:
   uk: Старіші
   sk: Staršie
   cs: Starší
+  ar: "أقدم"
 compare.differs:
   en: Differs
   zh-TW: 不同
@@ -6344,6 +7910,7 @@ compare.differs:
   uk: Відрізняється
   sk: Líši sa
   cs: Liší se
+  ar: "مختلف"
 # ─── PDF preview
 preview.pdf_unreadable:
   en: "This PDF can't be previewed (it may be protected or damaged)"
@@ -6363,6 +7930,7 @@ preview.pdf_unreadable:
   uk: Цей PDF не можна переглянути (він може бути захищений або пошкоджений)
   sk: Ukážku tohto súboru PDF nie je možné zobraziť (môže byť chránený alebo poškodený)
   cs: Náhled tohoto PDF nelze zobrazit (může být chráněné nebo poškozené)
+  ar: "لا يمكن معاينة ملف PDF هذا (قد يكون محميًا أو تالفًا)"
 preview.pdf_missing:
   en: "This PC's Windows has no PDF preview component"
   zh-TW: "這台電腦的 Windows 沒有 PDF 預覽元件"
@@ -6381,6 +7949,7 @@ preview.pdf_missing:
   uk: У Windows на цьому ПК немає компонента попереднього перегляду PDF
   sk: Windows v tomto počítači nemá súčasť na ukážku súborov PDF
   cs: Windows v tomto počítači nemá komponentu pro náhled PDF
+  ar: "لا يحتوي Windows على هذا الكمبيوتر على مكوّن لمعاينة ملفات PDF"
 preview.pages:
   en: Pages
   zh-TW: 頁數
@@ -6399,6 +7968,7 @@ preview.pages:
   uk: Сторінки
   sk: Stránky
   cs: Stránky
+  ar: "الصفحات"
 preview.gzip_name:
   en: Contains
   zh-TW: 內含檔案
@@ -6417,6 +7987,7 @@ preview.gzip_name:
   uk: Вміст
   sk: Obsahuje
   cs: Obsahuje
+  ar: "يحتوي على"
 preview.gzip_size:
   en: Original size
   zh-TW: 原始大小
@@ -6435,6 +8006,7 @@ preview.gzip_size:
   uk: Початковий розмір
   sk: Pôvodná veľkosť
   cs: Původní velikost
+  ar: "الحجم الأصلي"
 preview.page_of:
   en: "Page %{page} of %{pages}"
   zh-TW: "第 %{page} 頁，共 %{pages} 頁"
@@ -6453,6 +8025,7 @@ preview.page_of:
   uk: Сторінка %{page} із %{pages}
   sk: Strana %{page} z %{pages}
   cs: Stránka %{page} z %{pages}
+  ar: "الصفحة %{page} من %{pages}"
 preview.prev_page:
   en: Previous page
   zh-TW: 上一頁
@@ -6471,6 +8044,7 @@ preview.prev_page:
   uk: Попередня сторінка
   sk: Predchádzajúca strana
   cs: Předchozí stránka
+  ar: "الصفحة السابقة"
 preview.next_page:
   en: Next page
   zh-TW: 下一頁
@@ -6489,6 +8063,7 @@ preview.next_page:
   uk: Наступна сторінка
   sk: Nasledujúca strana
   cs: Další stránka
+  ar: "الصفحة التالية"
 # ─── Office preview (.docx, .xlsx, .pptx)
 preview.office_unreadable:
   en: "Can't preview this file"
@@ -6508,6 +8083,7 @@ preview.office_unreadable:
   uk: Не вдається переглянути цей файл
   sk: Ukážku tohto súboru nie je možné zobraziť
   cs: Náhled tohoto souboru nelze zobrazit
+  ar: "يتعذّر معاينة هذا الملف"
 preview.office_protected:
   en: This file is password-protected
   zh-TW: 這個檔案受密碼保護
@@ -6526,6 +8102,7 @@ preview.office_protected:
   uk: Цей файл захищено паролем
   sk: Tento súbor je chránený heslom
   cs: Tento soubor je chráněn heslem
+  ar: "هذا الملف محمي بكلمة مرور"
 preview.office_too_large:
   en: Too large to preview
   zh-TW: 檔案太大，無法預覽
@@ -6544,6 +8121,7 @@ preview.office_too_large:
   uk: Завеликий для перегляду
   sk: Príliš veľký na ukážku
   cs: Příliš velký pro náhled
+  ar: "الملف كبير جدًا لمعاينته"
 preview.office_truncated:
   en: Preview truncated
   zh-TW: 預覽內容已截斷
@@ -6562,6 +8140,7 @@ preview.office_truncated:
   uk: Попередній перегляд обрізано
   sk: Ukážka je skrátená
   cs: Náhled byl zkrácen
+  ar: "تم اقتطاع المعاينة"
 preview.office_image:
   en: Image
   zh-TW: 圖片
@@ -6580,6 +8159,7 @@ preview.office_image:
   uk: Зображення
   sk: Obrázok
   cs: Obrázek
+  ar: "صورة"
 preview.sheet_partial:
   en: "Showing the first %{rows} rows and %{cols} columns"
   zh-TW: "只顯示前 %{rows} 列、%{cols} 欄"
@@ -6598,6 +8178,7 @@ preview.sheet_partial:
   uk: Показано лише перші рядки (%{rows}) і стовпці (%{cols})
   sk: "Zobrazené sú prvé riadky: %{rows} a stĺpce: %{cols}"
   cs: "Zobrazeno prvních řádků: %{rows} a sloupců: %{cols}"
+  ar: "عرض أول %{rows} صفوف و%{cols} أعمدة"
 preview.sheet_more_rows:
   en: "Showing the first %{rows} rows"
   zh-TW: "只顯示前 %{rows} 列"
@@ -6616,6 +8197,7 @@ preview.sheet_more_rows:
   uk: "Показано лише перші рядки: %{rows}"
   sk: "Zobrazené sú prvé riadky: %{rows}"
   cs: "Zobrazeno prvních řádků: %{rows}"
+  ar: "عرض أول %{rows} صفوف"
 preview.sheet_more_cols:
   en: "Showing the first %{cols} columns"
   zh-TW: "只顯示前 %{cols} 欄"
@@ -6634,6 +8216,7 @@ preview.sheet_more_cols:
   uk: "Показано лише перші стовпці: %{cols}"
   sk: "Zobrazené sú prvé stĺpce: %{cols}"
   cs: "Zobrazeno prvních sloupců: %{cols}"
+  ar: "عرض أول %{cols} أعمدة"
 preview.sheet_empty:
   en: This sheet is empty
   zh-TW: 這個工作表是空的
@@ -6652,6 +8235,7 @@ preview.sheet_empty:
   uk: Цей аркуш порожній
   sk: Tento hárok je prázdny
   cs: Tento list je prázdný
+  ar: "ورقة العمل هذه فارغة"
 preview.sheets:
   en: Sheets
   zh-TW: 工作表
@@ -6670,6 +8254,7 @@ preview.sheets:
   uk: Аркуші
   sk: Hárky
   cs: Listy
+  ar: "أوراق العمل"
 preview.slides:
   en: Slides
   zh-TW: 投影片
@@ -6688,6 +8273,7 @@ preview.slides:
   uk: Слайди
   sk: Snímky
   cs: Snímky
+  ar: "الشرائح"
 preview.slide_of:
   en: "Slide %{page} of %{pages}"
   zh-TW: "第 %{page} 張投影片，共 %{pages} 張"
@@ -6706,6 +8292,7 @@ preview.slide_of:
   uk: Слайд %{page} із %{pages}
   sk: Snímka %{page} z %{pages}
   cs: Snímek %{page} z %{pages}
+  ar: "الشريحة %{page} من %{pages}"
 preview.prev_slide:
   en: Previous slide
   zh-TW: 上一張投影片
@@ -6724,6 +8311,7 @@ preview.prev_slide:
   uk: Попередній слайд
   sk: Predchádzajúca snímka
   cs: Předchozí snímek
+  ar: "الشريحة السابقة"
 preview.next_slide:
   en: Next slide
   zh-TW: 下一張投影片
@@ -6742,6 +8330,7 @@ preview.next_slide:
   uk: Наступний слайд
   sk: Nasledujúca snímka
   cs: Další snímek
+  ar: "الشريحة التالية"
 preview.slide_n:
   en: "Slide %{n}"
   zh-TW: "第 %{n} 張投影片"
@@ -6760,6 +8349,7 @@ preview.slide_n:
   uk: Слайд %{n}
   sk: Snímka %{n}
   cs: Snímek %{n}
+  ar: "الشريحة %{n}"
 preview.slide_no_text:
   en: No text on this slide
   zh-TW: 這張投影片沒有文字
@@ -6778,6 +8368,7 @@ preview.slide_no_text:
   uk: На цьому слайді немає тексту
   sk: Na tejto snímke nie je žiadny text
   cs: Na tomto snímku není žádný text
+  ar: "لا يوجد نص في هذه الشريحة"
 preview.ql_key_move:
   en: Previous / next
   zh-TW: 上一個／下一個
@@ -6796,6 +8387,7 @@ preview.ql_key_move:
   uk: Попередній / наступний
   sk: Predchádzajúca / nasledujúca
   cs: Předchozí / další
+  ar: "السابق / التالي"
 preview.ql_key_pages:
   en: Pages
   zh-TW: 翻頁
@@ -6814,6 +8406,7 @@ preview.ql_key_pages:
   uk: Сторінки
   sk: Strany
   cs: Stránky
+  ar: "الصفحات"
 preview.ql_key_play:
   en: Play / pause
   zh-TW: 播放／暫停
@@ -6832,6 +8425,7 @@ preview.ql_key_play:
   uk: Відтворити / призупинити
   sk: Prehrať / pozastaviť
   cs: Přehrát / pozastavit
+  ar: "تشغيل / إيقاف مؤقت"
 preview.ql_key_seek:
   en: Back / forward 5 s
   zh-TW: 倒轉／快轉 5 秒
@@ -6850,6 +8444,7 @@ preview.ql_key_seek:
   uk: Назад / вперед на 5 с
   sk: Späť / dopredu o 5 s
   cs: Zpět / vpřed o 5 s
+  ar: "للخلف / للأمام 5 s"
 preview.ql_key_fullscreen:
   en: Full screen
   zh-TW: 全螢幕
@@ -6868,6 +8463,7 @@ preview.ql_key_fullscreen:
   uk: На весь екран
   sk: Celá obrazovka
   cs: Celá obrazovka
+  ar: "ملء الشاشة"
 preview.video_fullscreen:
   en: Full screen
   zh-TW: 全螢幕
@@ -6886,6 +8482,7 @@ preview.video_fullscreen:
   uk: На весь екран
   sk: Celá obrazovka
   cs: Celá obrazovka
+  ar: "ملء الشاشة"
 preview.video_exit_fullscreen:
   en: Exit full screen
   zh-TW: 結束全螢幕
@@ -6904,6 +8501,7 @@ preview.video_exit_fullscreen:
   uk: Вийти з повноекранного режиму
   sk: Ukončiť celú obrazovku
   cs: Ukončit celou obrazovku
+  ar: "الخروج من وضع ملء الشاشة"
 preview.video_play:
   en: Play
   zh-TW: 播放
@@ -6922,6 +8520,7 @@ preview.video_play:
   uk: Відтворити
   sk: Prehrať
   cs: Přehrát
+  ar: "تشغيل"
 preview.video_pause:
   en: Pause
   zh-TW: 暫停
@@ -6940,6 +8539,7 @@ preview.video_pause:
   uk: Pause
   sk: Pozastaviť
   cs: Pozastavit
+  ar: "إيقاف مؤقت"
 preview.video_mute:
   en: Mute
   zh-TW: 靜音
@@ -6958,6 +8558,7 @@ preview.video_mute:
   uk: Вимкнути звук
   sk: Stlmiť
   cs: Ztlumit
+  ar: "كتم الصوت"
 preview.video_unmute:
   en: Unmute
   zh-TW: 取消靜音
@@ -6976,6 +8577,7 @@ preview.video_unmute:
   uk: Увімкнути звук
   sk: Zrušiť stlmenie
   cs: Zrušit ztlumení
+  ar: "إلغاء كتم الصوت"
 preview.video_cant_play:
   en: This video can't be played here.
   zh-TW: 這部影片無法在這裡播放。
@@ -6994,6 +8596,7 @@ preview.video_cant_play:
   uk: Це відео не можна відтворити тут.
   sk: Toto video sa tu nedá prehrať.
   cs: Toto video zde nelze přehrát.
+  ar: "لا يمكن تشغيل هذا الفيديو هنا."
 preview.no_preview:
   en: No preview available
   zh-TW: 無法預覽
@@ -7012,6 +8615,7 @@ preview.no_preview:
   uk: Попередній перегляд недоступний
   sk: Ukážka nie je k dispozícii
   cs: Náhled není k dispozici
+  ar: "لا تتوفر معاينة"
 preview.position:
   en: "%{index} of %{total}"
   zh-TW: "%{index} / %{total}"
@@ -7030,6 +8634,7 @@ preview.position:
   uk: "%{index} із %{total}"
   sk: "%{index} z %{total}"
   cs: "%{index} z %{total}"
+  ar: "%{index} من %{total}"
 preview.prev_item:
   en: Previous item
   zh-TW: 上一個項目
@@ -7048,6 +8653,7 @@ preview.prev_item:
   uk: Попередній елемент
   sk: Predchádzajúca položka
   cs: Předchozí položka
+  ar: "العنصر السابق"
 preview.next_item:
   en: Next item
   zh-TW: 下一個項目
@@ -7066,6 +8672,7 @@ preview.next_item:
   uk: Наступний елемент
   sk: Nasledujúca položka
   cs: Další položka
+  ar: "العنصر التالي"
 preview.zoom_fit:
   en: Fit
   zh-TW: 符合視窗
@@ -7084,6 +8691,7 @@ preview.zoom_fit:
   uk: Вмістити
   sk: Prispôsobiť
   cs: Přizpůsobit
+  ar: "ملاءمة"
 preview.zoom_tip:
   en: Switch between fit and actual size (the wheel zooms too)
   zh-TW: 在符合視窗與實際大小間切換（也可用滾輪縮放）
@@ -7102,6 +8710,7 @@ preview.zoom_tip:
   uk: Перемикання між вписуванням у вікно та фактичним розміром (масштабувати можна й коліщатком)
   sk: Prepnúť medzi prispôsobením a skutočnou veľkosťou (približuje aj koliesko myši)
   cs: Přepnout mezi přizpůsobením a skutečnou velikostí (zvětšovat lze i kolečkem)
+  ar: "التبديل بين الملاءمة والحجم الفعلي (يمكنك التكبير والتصغير باستخدام عجلة الفأرة أيضًا)"
 preview.doc_zoom_tip:
   en: Back to 100% (Ctrl+wheel or Ctrl+= and Ctrl+- zoom)
   zh-TW: 回到 100%（以 Ctrl+滾輪或 Ctrl+= 與 Ctrl+- 縮放）
@@ -7120,6 +8729,7 @@ preview.doc_zoom_tip:
   uk: "Повернути 100% (масштабування: Ctrl+коліщатко або Ctrl+= і Ctrl+-)"
   sk: Späť na 100 % (približuje Ctrl+koliesko alebo Ctrl+= a Ctrl+-)
   cs: Zpět na 100 % (Ctrl+kolečko nebo Ctrl+= a Ctrl+- mění zvětšení)
+  ar: "العودة إلى 100% (التكبير والتصغير باستخدام Ctrl+عجلة الفأرة أو Ctrl+= وCtrl+-)"
 preview.pages_n_one:
   en: "1 page"
   zh-TW: "%{count} 頁"
@@ -7138,6 +8748,7 @@ preview.pages_n_one:
   uk: 1 сторінка
   sk: 1 strana
   cs: 1 stránka
+  ar: "صفحة واحدة"
 preview.pages_n_other:
   en: "%{count} pages"
   zh-TW: "%{count} 頁"
@@ -7156,6 +8767,83 @@ preview.pages_n_other:
   uk: "Сторінки: %{count}"
   sk: "Strany: %{count}"
   cs: "Stránky: %{count}"
+  ar: "%{count} صفحات"
+preview.pages_n_zero:
+  en: "1 page"
+  zh-TW: "頁"
+  zh-CN: "页"
+  de: "1 Seite"
+  es: "1 página"
+  pt-BR: "1 página"
+  ja: "1 ページ"
+  ru: "1 страница"
+  fr: "1 page"
+  ko: "1페이지"
+  th: "1 หน้า"
+  vi: "trang"
+  it: "1 pagina"
+  pl: "1 strona"
+  uk: "1 сторінка"
+  sk: "1 strana"
+  cs: "1 stránka"
+  ar: "لا صفحات"
+preview.pages_n_two:
+  en: "%{count} pages"
+  zh-TW: "%{count} 頁"
+  zh-CN: "%{count} 页"
+  de: "%{count} Seiten"
+  es: "%{count} páginas"
+  pt-BR: "%{count} páginas"
+  ja: "%{count} ページ"
+  ru: "Страниц: %{count}"
+  fr: "%{count} pages"
+  ko: "%{count}페이지"
+  th: "%{count} หน้า"
+  vi: "%{count} trang"
+  it: "%{count} pagine"
+  pl: "Strony: %{count}"
+  uk: "Сторінки: %{count}"
+  sk: "Strany: %{count}"
+  cs: "Stránky: %{count}"
+  ar: "%{count} صفحتان"
+preview.pages_n_few:
+  en: "%{count} pages"
+  zh-TW: "%{count} 頁"
+  zh-CN: "%{count} 页"
+  de: "%{count} Seiten"
+  es: "%{count} páginas"
+  pt-BR: "%{count} páginas"
+  ja: "%{count} ページ"
+  ru: "Страниц: %{count}"
+  fr: "%{count} pages"
+  ko: "%{count}페이지"
+  th: "%{count} หน้า"
+  vi: "%{count} trang"
+  it: "%{count} pagine"
+  pl: "Strony: %{count}"
+  uk: "Сторінки: %{count}"
+  sk: "Strany: %{count}"
+  cs: "Stránky: %{count}"
+  ar: "%{count} صفحات"
+preview.pages_n_many:
+  en: "%{count} pages"
+  zh-TW: "%{count} 頁"
+  zh-CN: "%{count} 页"
+  de: "%{count} Seiten"
+  es: "%{count} páginas"
+  pt-BR: "%{count} páginas"
+  ja: "%{count} ページ"
+  ru: "Страниц: %{count}"
+  fr: "%{count} pages"
+  ko: "%{count}페이지"
+  th: "%{count} หน้า"
+  vi: "%{count} trang"
+  it: "%{count} pagine"
+  pl: "Strony: %{count}"
+  uk: "Сторінки: %{count}"
+  sk: "Strany: %{count}"
+  cs: "Stránky: %{count}"
+  ar: "%{count} صفحة"
 preview.slides_n_one:
   en: "1 slide"
   zh-TW: "%{count} 張投影片"
@@ -7174,6 +8862,7 @@ preview.slides_n_one:
   uk: 1 слайд
   sk: 1 snímka
   cs: 1 snímek
+  ar: "شريحة واحدة"
 preview.slides_n_other:
   en: "%{count} slides"
   zh-TW: "%{count} 張投影片"
@@ -7192,6 +8881,83 @@ preview.slides_n_other:
   uk: "Слайди: %{count}"
   sk: "Snímky: %{count}"
   cs: "Snímky: %{count}"
+  ar: "%{count} شرائح"
+preview.slides_n_zero:
+  en: "1 slide"
+  zh-TW: "張投影片"
+  zh-CN: "张幻灯片"
+  de: "1 Folie"
+  es: "1 diapositiva"
+  pt-BR: "1 slide"
+  ja: "1 枚のスライド"
+  ru: "1 слайд"
+  fr: "1 diapositive"
+  ko: "슬라이드 1개"
+  th: "1 สไลด์"
+  vi: "trang chiếu"
+  it: "1 diapositiva"
+  pl: "1 slajd"
+  uk: "1 слайд"
+  sk: "1 snímka"
+  cs: "1 snímek"
+  ar: "لا شرائح"
+preview.slides_n_two:
+  en: "%{count} slides"
+  zh-TW: "%{count} 張投影片"
+  zh-CN: "%{count} 张幻灯片"
+  de: "%{count} Folien"
+  es: "%{count} diapositivas"
+  pt-BR: "%{count} slides"
+  ja: "%{count} 枚のスライド"
+  ru: "Слайдов: %{count}"
+  fr: "%{count} diapositives"
+  ko: "슬라이드 %{count}개"
+  th: "%{count} สไลด์"
+  vi: "%{count} trang chiếu"
+  it: "%{count} diapositive"
+  pl: "Slajdy: %{count}"
+  uk: "Слайди: %{count}"
+  sk: "Snímky: %{count}"
+  cs: "Snímky: %{count}"
+  ar: "%{count} شريحتان"
+preview.slides_n_few:
+  en: "%{count} slides"
+  zh-TW: "%{count} 張投影片"
+  zh-CN: "%{count} 张幻灯片"
+  de: "%{count} Folien"
+  es: "%{count} diapositivas"
+  pt-BR: "%{count} slides"
+  ja: "%{count} 枚のスライド"
+  ru: "Слайдов: %{count}"
+  fr: "%{count} diapositives"
+  ko: "슬라이드 %{count}개"
+  th: "%{count} สไลด์"
+  vi: "%{count} trang chiếu"
+  it: "%{count} diapositive"
+  pl: "Slajdy: %{count}"
+  uk: "Слайди: %{count}"
+  sk: "Snímky: %{count}"
+  cs: "Snímky: %{count}"
+  ar: "%{count} شرائح"
+preview.slides_n_many:
+  en: "%{count} slides"
+  zh-TW: "%{count} 張投影片"
+  zh-CN: "%{count} 张幻灯片"
+  de: "%{count} Folien"
+  es: "%{count} diapositivas"
+  pt-BR: "%{count} slides"
+  ja: "%{count} 枚のスライド"
+  ru: "Слайдов: %{count}"
+  fr: "%{count} diapositives"
+  ko: "슬라이드 %{count}개"
+  th: "%{count} สไลด์"
+  vi: "%{count} trang chiếu"
+  it: "%{count} diapositive"
+  pl: "Slajdy: %{count}"
+  uk: "Слайди: %{count}"
+  sk: "Snímky: %{count}"
+  cs: "Snímky: %{count}"
+  ar: "%{count} شريحة"
 preview.sheets_n_one:
   en: "1 sheet"
   zh-TW: "%{count} 個工作表"
@@ -7210,6 +8976,7 @@ preview.sheets_n_one:
   uk: 1 аркуш
   sk: 1 hárok
   cs: 1 list
+  ar: "ورقة واحدة"
 preview.sheets_n_other:
   en: "%{count} sheets"
   zh-TW: "%{count} 個工作表"
@@ -7228,6 +8995,83 @@ preview.sheets_n_other:
   uk: "Аркуші: %{count}"
   sk: "Hárky: %{count}"
   cs: "Listy: %{count}"
+  ar: "%{count} أوراق"
+preview.sheets_n_zero:
+  en: "1 sheet"
+  zh-TW: "個工作表"
+  zh-CN: "个工作表"
+  de: "1 Blatt"
+  es: "1 hoja"
+  pt-BR: "1 planilha"
+  ja: "1 枚のシート"
+  ru: "1 лист"
+  fr: "1 feuille"
+  ko: "시트 1개"
+  th: "1 ชีต"
+  vi: "trang tính"
+  it: "1 foglio"
+  pl: "1 arkusz"
+  uk: "1 аркуш"
+  sk: "1 hárok"
+  cs: "1 list"
+  ar: "لا أوراق"
+preview.sheets_n_two:
+  en: "%{count} sheets"
+  zh-TW: "%{count} 個工作表"
+  zh-CN: "%{count} 个工作表"
+  de: "%{count} Blätter"
+  es: "%{count} hojas"
+  pt-BR: "%{count} planilhas"
+  ja: "%{count} 枚のシート"
+  ru: "Листов: %{count}"
+  fr: "%{count} feuilles"
+  ko: "시트 %{count}개"
+  th: "%{count} ชีต"
+  vi: "%{count} trang tính"
+  it: "%{count} fogli"
+  pl: "Arkusze: %{count}"
+  uk: "Аркуші: %{count}"
+  sk: "Hárky: %{count}"
+  cs: "Listy: %{count}"
+  ar: "%{count} ورقتان"
+preview.sheets_n_few:
+  en: "%{count} sheets"
+  zh-TW: "%{count} 個工作表"
+  zh-CN: "%{count} 个工作表"
+  de: "%{count} Blätter"
+  es: "%{count} hojas"
+  pt-BR: "%{count} planilhas"
+  ja: "%{count} 枚のシート"
+  ru: "Листов: %{count}"
+  fr: "%{count} feuilles"
+  ko: "시트 %{count}개"
+  th: "%{count} ชีต"
+  vi: "%{count} trang tính"
+  it: "%{count} fogli"
+  pl: "Arkusze: %{count}"
+  uk: "Аркуші: %{count}"
+  sk: "Hárky: %{count}"
+  cs: "Listy: %{count}"
+  ar: "%{count} أوراق"
+preview.sheets_n_many:
+  en: "%{count} sheets"
+  zh-TW: "%{count} 個工作表"
+  zh-CN: "%{count} 个工作表"
+  de: "%{count} Blätter"
+  es: "%{count} hojas"
+  pt-BR: "%{count} planilhas"
+  ja: "%{count} 枚のシート"
+  ru: "Листов: %{count}"
+  fr: "%{count} feuilles"
+  ko: "시트 %{count}개"
+  th: "%{count} ชีต"
+  vi: "%{count} trang tính"
+  it: "%{count} fogli"
+  pl: "Arkusze: %{count}"
+  uk: "Аркуші: %{count}"
+  sk: "Hárky: %{count}"
+  cs: "Listy: %{count}"
+  ar: "%{count} ورقة"
 tabs.drop_new_window:
   en: Release to open in a new window
   zh-TW: 放開以在新視窗開啟
@@ -7246,6 +9090,7 @@ tabs.drop_new_window:
   uk: Відпустіть, щоб відкрити в новому вікні
   sk: Uvoľnením otvoríte v novom okne
   cs: Uvolněním otevřete v novém okně
+  ar: "أفلِت لفتح نافذة جديدة"
 tabs.drop_into_window:
   en: Release to move to this window
   zh-TW: 放開以移到這個視窗
@@ -7264,7 +9109,9 @@ tabs.drop_into_window:
   uk: Відпустіть, щоб перемістити в це вікно
   sk: Uvoľnením presuniete do tohto okna
   cs: Uvolněním přesunete do tohoto okna
+  ar: "أفلِت للنقل إلى هذه النافذة"
 tabs.all:
+  ar: "كل علامات التبويب"
   en: All tabs
   zh-TW: 所有分頁
   zh-CN: 所有标签页

@@ -33,6 +33,8 @@ pub enum AccessKeys {
 pub enum Plural {
     /// A text for exactly one (`..._one`) and one for any other number (`..._other`).
     OneOther,
+    /// Arabic CLDR categories: zero, one, two, few, many and other.
+    Arabic,
     /// No plural forms: `..._one` and `..._other` carry the same text.
     Single,
 }
@@ -78,6 +80,19 @@ pub struct Lang {
 ///
 /// `cargo xtask i18n add <code> ...` writes a new entry above the marker line.
 pub const LANGS: &[Lang] = &[
+    Lang {
+        code: "ar",
+        native: "العربية",
+        system: &["ar"],
+        system_scripts: &[],
+        keys: AccessKeys::InWord,
+        plural: Plural::Arabic,
+        text_locale: Some(TextLocale {
+            tag: "ar-SA",
+            bare_counts: true,
+        }),
+        readme: false,
+    },
     Lang {
         code: "zh-TW",
         native: "繁體中文",

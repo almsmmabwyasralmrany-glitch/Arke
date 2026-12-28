@@ -2,23 +2,41 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 // Additional terms under section 7 of the license: see NOTICE.
 
-//! Singular and plural forms for counted messages ("1 item", "2 items").
+//! Singular and plural forms for counted messages ("1 item").
 //!
-//! A counted message has two locale keys, `<key>_one` and `<key>_other`. English needs both;
-//! Chinese has no plural forms, so both keys carry the same text there. Use [`tn!`] instead of
-//! `t!` for these keys so the form always follows the number shown.
+//! A counted message has locale keys selected by the language. English uses `<key>_one` and
+//! `<key>_other`; Arabic uses the six CLDR categories. Use [`tn!`] instead of `t!` for counted
+//! keys so the form always follows the number shown.
 
-/// Locale key for `count`: `<key>_one` for exactly one, `<key>_other` otherwise (including zero,
-/// as in "0 items").
+/// Locale key for a counted message, using Arabic's six CLDR categories when Arabic is active.
 pub(crate) fn plural_key(key: &str, count: usize) -> String {
-    let form = if count == 1 { "one" } else { "other" };
+    plural_key_for(key, count, rust_i18n::locale().as_ref())
+}
+
+fn plural_key_for(key: &str, count: usize, locale: &str) -> String {
+    let form = if locale == "ar" {
+        match count {
+            0 => "zero",
+            1 => "one",
+            2 => "two",
+            _ => match count % 100 {
+                3..=10 => "few",
+                11..=99 => "many",
+                _ => "other",
+            },
+        }
+    } else if count == 1 {
+        "one"
+    } else {
+        "other"
+    };
     format!("{key}_{form}")
 }
 
-/// `t!` for a counted message: picks `<key>_one` or `<key>_other` by `count` (a `usize`) and passes
+/// `t!` for a counted message: picks the locale-specific form by `count` (a `usize`) and passes
 /// it, with digit grouping, as `%{count}`. Other `name = value` arguments are passed through.
 ///
-/// `tn!("extract.done", n)` reads `extract.done_one` or `extract.done_other`.
+/// `tn!("extract.done", n)` reads the appropriate plural key for the active locale.
 macro_rules! tn {
     ($key:literal, $count:expr $(, $name:ident = $value:expr)* $(,)?) => {{
         let count: usize = $count;
@@ -27,12 +45,11 @@ macro_rules! tn {
             count = arke_core::format::format_count(count)
             $(, $name = $value)*
         )
-    }};
+    }}
 }
 
 #[cfg(test)]
 mod tests {
-
     use super::plural_key;
 
     #[test]
@@ -41,6 +58,29 @@ mod tests {
         assert_eq!(plural_key("extract.done", 0), "extract.done_other");
         assert_eq!(plural_key("extract.done", 2), "extract.done_other");
         assert_eq!(plural_key("extract.done", 21), "extract.done_other");
+    }
+
+    #[test]
+    fn arabic_uses_all_six_cldr_categories() {
+        let cases = [
+            (0, "zero"),
+            (1, "one"),
+            (2, "two"),
+            (3, "few"),
+            (10, "few"),
+            (11, "many"),
+            (99, "many"),
+            (100, "other"),
+            (102, "other"),
+            (103, "few"),
+            (111, "many"),
+        ];
+        for (count, form) in cases {
+            assert_eq!(
+                super::plural_key_for("files", count, "ar"),
+                format!("files_{form}")
+            );
+        }
     }
 
     #[test]
@@ -53,7 +93,6 @@ mod tests {
         let zh = |n: usize| tn!("extract.done", n, locale = "zh-TW").into_owned();
         assert_eq!(zh(1), "已解壓縮 1 個檔案");
         assert_eq!(zh(3), "已解壓縮 3 個檔案");
-        // Extra arguments are passed through.
         let compressed = tn!("compress.done", 1, name = "a.zip", locale = "en");
         assert_eq!(compressed, "Compressed 1 file into “a.zip”");
     }

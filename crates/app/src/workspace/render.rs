@@ -527,14 +527,13 @@ impl Workspace {
         } else {
             left.into_any_element()
         };
-        div()
-            .relative()
-            .flex()
-            .flex_1()
-            .min_h_0()
-            .child(left)
-            .child(content)
-            .when(!gone, |d| d.children(self.render_sidebar_edge(cx)))
+        let body = div().relative().flex().flex_1().min_h_0();
+        let body = if crate::rtl::enabled() {
+            body.child(content).child(left)
+        } else {
+            body.child(left).child(content)
+        };
+        body.when(!gone, |d| d.children(self.render_sidebar_edge(cx)))
             .into_any_element()
     }
 

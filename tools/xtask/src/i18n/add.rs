@@ -174,6 +174,7 @@ fn entry(new: &NewLang) -> String {
     };
     let plural = match new.plural {
         Plural::OneOther => "Plural::OneOther",
+        Plural::Arabic => "Plural::Arabic",
         Plural::Single => "Plural::Single",
     };
     let text_locale = match &new.text_locale {
@@ -238,6 +239,9 @@ fn preface(new: &NewLang, glossary: &[(String, String)]) -> String {
     let plural = match new.plural {
         Plural::OneOther => {
             "`..._one` is the text for exactly one, `..._other` for every other number (0 too)"
+        }
+        Plural::Arabic => {
+            "Arabic CLDR forms: `..._zero`, `..._one`, `..._two`, `..._few`, `..._many`, `..._other`"
         }
         Plural::Single => {
             "one form for every number: the same text under `..._one` and `..._other`, with \
